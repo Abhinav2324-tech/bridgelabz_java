@@ -60,3 +60,4 @@
 | 21-10-2026 | Reviewed the Address Book App structure. | None |
 | 22-10-2026 | Practiced working on the Address Book App. | None |
 | 23-10-2026 | Reviewed HTTP and HTTPS request flows. | None |
+| 24-10-2026 | Practiced REST requests with Postman and curl. | None |
