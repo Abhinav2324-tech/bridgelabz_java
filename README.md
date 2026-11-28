@@ -63,3 +63,4 @@
 | 24-10-2026 | Practiced writing a small REST client that reads data from a public API and displays the response. | None |
 | 26-10-2026 | Practiced structuring an HTML5 page and building a form with labels and inputs. Reviewed how the DOM represents the page. | None |
 | 27-10-2026 | Practiced using Flexbox and media queries to make a photo gallery and card layout adapt to different screen sizes. | None |
+| 28-10-2026 | Practiced JavaScript data types, conditions, loops, arrays, and forEach using an Employee Wage exercise. | None |
