@@ -13,7 +13,7 @@
     <p class="error" role="alert">${requestScope.errorMessage}</p>
     <form action="${pageContext.request.contextPath}/LoginServlet" method="post">
         <label for="user">Name</label>
-        <input id="user" name="user" autocomplete="username" required>
+        <input id="user" name="user" autocomplete="username" minlength="3" required>
         <label for="pwd">Password</label>
         <input id="pwd" name="pwd" type="password" autocomplete="current-password" required>
         <button type="submit">Log in</button>

@@ -27,6 +27,10 @@ public class LoginServlet extends HttpServlet {
         response.setHeader("Cache-Control", "no-store");
         String name = request.getParameter("user");
         String password = request.getParameter("pwd");
+        if (!RegistrationRules.validName(name)) {
+            showError(request, response, HttpServletResponse.SC_BAD_REQUEST, RegistrationRules.NAME_MESSAGE);
+            return;
+        }
         if (!DEMO_NAME.equals(name) || !DEMO_PASSWORD.equals(password)) {
             showError(request, response, HttpServletResponse.SC_UNAUTHORIZED,
                     "The name or password is incorrect.");
