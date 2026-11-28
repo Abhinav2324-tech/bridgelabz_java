@@ -80,3 +80,4 @@
 | 13-11-2026 | Practiced defining workflow and activity interfaces and connecting them in a reminder workflow. | None |
 | 14-11-2026 | Practiced setting retries and timeouts for a reminder activity. Reviewed how a workflow can resume after a worker restarts. | None |
 | 16-11-2026 | Studied how signals change workflow state and queries read it. Reviewed when a child workflow can handle part of a larger process. | None |
+| 17-11-2026 | Understood how the React virtual DOM relates to rendering. Practiced breaking a page into reusable components. | None |
