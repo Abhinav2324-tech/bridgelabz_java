@@ -13,6 +13,7 @@
     <nav aria-label="Exercises">
         <a href="FirstServlet">Open the first servlet</a>
         <a href="login.html">Log in</a>
+        <a href="register">Create an account</a>
     </nav>
 </main>
 </body>

@@ -10,9 +10,6 @@ import java.io.IOException;
 
 @WebServlet({"/LoginServlet", "/login.html"})
 public class LoginServlet extends HttpServlet {
-    private static final String DEMO_NAME = "Narayan";
-    private static final String DEMO_PASSWORD = "BridgeLabz1!";
-
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
@@ -35,13 +32,13 @@ public class LoginServlet extends HttpServlet {
             showError(request, response, HttpServletResponse.SC_BAD_REQUEST, RegistrationRules.PASSWORD_MESSAGE);
             return;
         }
-        if (!DEMO_NAME.equals(name) || !DEMO_PASSWORD.equals(password)) {
+        if (!AccountStore.INSTANCE.matches(name, password)) {
             showError(request, response, HttpServletResponse.SC_UNAUTHORIZED,
                     "The name or password is incorrect.");
             return;
         }
 
-        request.setAttribute("displayName", DEMO_NAME);
+        request.setAttribute("displayName", name.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"));
         request.getRequestDispatcher("/WEB-INF/LoginSuccess.jsp").forward(request, response);
     }
 

@@ -10,6 +10,7 @@
 <body>
 <main>
     <h1>Log in</h1>
+    <p class="notice" role="status">${param.registered eq '1' ? 'Account created. You can now log in.' : ''}</p>
     <p class="error" role="alert">${requestScope.errorMessage}</p>
     <form action="${pageContext.request.contextPath}/LoginServlet" method="post">
         <label for="user">Name</label>
@@ -18,7 +19,10 @@
         <input id="pwd" name="pwd" type="password" autocomplete="current-password" required>
         <button type="submit">Log in</button>
     </form>
-    <a href="${pageContext.request.contextPath}/">Back to exercises</a>
+    <nav aria-label="Account options">
+        <a href="${pageContext.request.contextPath}/register">Create an account</a>
+        <a href="${pageContext.request.contextPath}/">Back to exercises</a>
+    </nav>
 </main>
 </body>
 </html>

@@ -23,4 +23,4 @@ input, button { font: inherit; padding: .6rem .75rem; border-radius: .35rem; }
 input { border: 1px solid #728794; margin-bottom: .5rem; }
 button { justify-self: start; color: white; background: #145b75; border: 1px solid #145b75; cursor: pointer; }
 .error { color: #982e29; }
-.error:empty { display: none; }
+.error:empty, .notice:empty { display: none; }
