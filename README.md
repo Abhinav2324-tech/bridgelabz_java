@@ -57,3 +57,4 @@
 | 17-10-2026 | Practiced SQL joins and reviewed indexing. | None |
 | 19-10-2026 | Practiced SQL stored procedures and triggers. | None |
 | 20-10-2026 | Practiced database connectivity using Java JDBC. | None |
+| 21-10-2026 | Reviewed the Address Book App structure. | None |
