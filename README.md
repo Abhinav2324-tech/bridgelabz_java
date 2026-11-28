@@ -59,3 +59,4 @@
 | 20-10-2026 | Practiced database connectivity using Java JDBC. | None |
 | 21-10-2026 | Reviewed the Address Book App structure. | None |
 | 22-10-2026 | Practiced working on the Address Book App. | None |
+| 23-10-2026 | Reviewed HTTP and HTTPS request flows. | None |
