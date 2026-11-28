@@ -47,3 +47,4 @@
 | 06-10-2026 | Practiced validating CSV headers and required fields, and handled missing or invalid values in data rows. | None |
 | 07-10-2026 | Understood the JSON object and array structure. Practiced reading, writing, and parsing JSON data. | None |
 | 08-10-2026 | Practiced checking required fields and value types with JSON Schema using sample data. | None |
+| 09-10-2026 | Understood functional interfaces and practiced writing lambda expressions for filtering and sorting collections. | None |
