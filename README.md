@@ -49,3 +49,4 @@
 | 08-10-2026 | Practiced validating JSON with JSON Schema. | None |
 | 09-10-2026 | Understood and practiced Java lambda expressions. | None |
 | 10-10-2026 | Practiced Java streams, collections, and generics. | None |
+| 12-10-2026 | Reviewed key features introduced in Java 17. | None |
