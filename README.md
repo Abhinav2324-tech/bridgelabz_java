@@ -90,3 +90,4 @@
 | 25-11-2026 | Practiced using lists and tuples in Python. | None |
 | 26-11-2026 | Practiced using dictionaries and sets in Python. | None |
 | 27-11-2026 | Practiced creating Python classes and objects. | None |
+| 28-11-2026 | Practiced inheritance and polymorphism in Python. | None |
