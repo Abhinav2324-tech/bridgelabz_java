@@ -69,3 +69,4 @@
 | 31-10-2026 | Understood Spring Core and dependency injection. | None |
 | 02-11-2026 | Practiced REST request handling with Spring Boot. | None |
 | 03-11-2026 | Practiced Spring persistence with JPA and H2. | None |
+| 04-11-2026 | Reviewed the Employee Payroll App structure. | None |
