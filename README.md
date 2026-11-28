@@ -46,3 +46,4 @@
 | 05-10-2026 | Practiced reading and writing CSV files. | None |
 | 06-10-2026 | Practiced parsing and validating CSV data. | None |
 | 07-10-2026 | Understood and practiced JSON data handling. | None |
+| 08-10-2026 | Practiced validating JSON with JSON Schema. | None |
