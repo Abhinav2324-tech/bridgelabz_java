@@ -64,3 +64,4 @@
 | 26-10-2026 | Practiced HTML forms and DOM basics. | None |
 | 27-10-2026 | Practiced CSS Flexbox and media queries. | None |
 | 28-10-2026 | Practiced JavaScript data types and arrays. | None |
+| 29-10-2026 | Practiced JavaScript objects, classes, and exceptions. | None |
