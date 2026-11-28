@@ -60,3 +60,4 @@
 | 21-10-2026 | Practiced connecting Java to MySQL with JDBC and running prepared statements for basic Address Book operations. | None |
 | 22-10-2026 | Understood the HTTP request-response cycle, headers, payloads, and status codes. Studied the difference between HTTP and HTTPS. | None |
 | 23-10-2026 | Practiced sending GET, POST, PUT, and DELETE requests with Postman and curl. Checked the response headers, status codes, and bodies. | None |
+| 24-10-2026 | Practiced writing a small REST client that reads data from a public API and displays the response. | None |
