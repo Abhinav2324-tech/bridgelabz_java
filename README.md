@@ -66,3 +66,4 @@
 | 28-10-2026 | Practiced JavaScript data types and arrays. | None |
 | 29-10-2026 | Practiced JavaScript objects, classes, and exceptions. | None |
 | 30-10-2026 | Studied Java servlets and Tomcat basics. | None |
+| 31-10-2026 | Understood Spring Core and dependency injection. | None |
