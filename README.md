@@ -70,3 +70,4 @@
 | 02-11-2026 | Practiced mapping REST endpoints and handling path variables, request parameters, and JSON bodies in a Contacts example. | None |
 | 03-11-2026 | Practiced setting up a Spring Boot project with Maven and organizing Address Book endpoints into controller and service classes. | None |
 | 04-11-2026 | Practiced using JPA entities and repositories with an H2 database to add, read, update, and delete Address Book records. | None |
+| 05-11-2026 | Practiced accessing data with Spring JDBC. Reviewed Spring bean scopes and used logging and Postman to check API behavior. | None |
