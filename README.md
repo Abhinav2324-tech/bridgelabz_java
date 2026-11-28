@@ -82,3 +82,4 @@
 | 16-11-2026 | Studied how signals change workflow state and queries read it. Reviewed when a child workflow can handle part of a larger process. | None |
 | 17-11-2026 | Understood how the React virtual DOM relates to rendering. Practiced breaking a page into reusable components. | None |
 | 18-11-2026 | Practiced passing data through props and updating state in an Address Book form. | None |
+| 19-11-2026 | Practiced handling form input and showing validation messages or empty states in the Address Book UI. | None |
