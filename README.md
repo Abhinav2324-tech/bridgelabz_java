@@ -47,3 +47,4 @@
 | 06-10-2026 | Practiced parsing and validating CSV data. | None |
 | 07-10-2026 | Understood and practiced JSON data handling. | None |
 | 08-10-2026 | Practiced validating JSON with JSON Schema. | None |
+| 09-10-2026 | Understood and practiced Java lambda expressions. | None |
