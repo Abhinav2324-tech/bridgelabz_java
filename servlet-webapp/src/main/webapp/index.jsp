@@ -1,4 +1,4 @@
-<%@ page contentType="text/html;charset=UTF-8" %>
+<%@ page contentType="text/html;charset=UTF-8" session="false" %>
 <!doctype html>
 <html lang="en">
 <head>
@@ -12,6 +12,7 @@
     <h1>BridgeLabz Servlet Web App</h1>
     <nav aria-label="Exercises">
         <a href="FirstServlet">Open the first servlet</a>
+        <a href="login.html">Log in</a>
     </nav>
 </main>
 </body>
