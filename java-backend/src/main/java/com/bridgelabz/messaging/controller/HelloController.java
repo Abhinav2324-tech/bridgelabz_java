@@ -1,12 +1,17 @@
 package com.bridgelabz.messaging.controller;
 
+import com.bridgelabz.messaging.dto.User;
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import static org.springframework.http.MediaType.APPLICATION_JSON_VALUE;
 import static org.springframework.http.MediaType.TEXT_PLAIN_VALUE;
 
 @RestController
@@ -25,6 +30,11 @@ public class HelloController {
     @GetMapping("/param/{name}")
     public String helloByPath(@PathVariable @NotBlank String name) {
         return greeting(name);
+    }
+
+    @PostMapping(path = "/post", consumes = APPLICATION_JSON_VALUE)
+    public String helloByBody(@Valid @RequestBody User user) {
+        return greeting(user.firstName() + " " + user.lastName());
     }
 
     private String greeting(String name) {
