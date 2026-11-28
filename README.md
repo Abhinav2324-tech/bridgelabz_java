@@ -75,3 +75,4 @@
 | 07-11-2026 | Practiced the JWT login flow for a Spring Boot application and reviewed how tokens are checked on protected requests. | None |
 | 09-11-2026 | Practiced organizing registration and login alongside the create and delete operations for notes in the fundooNotes example. | None |
 | 10-11-2026 | Practiced pinning, archiving, and moving notes to trash. Reviewed how search, filters, and labels help organize notes. | None |
+| 11-11-2026 | Practiced handling common REST errors in one place and returning consistent responses with useful log messages. | None |
