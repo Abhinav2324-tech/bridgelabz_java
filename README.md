@@ -55,3 +55,4 @@
 | 15-10-2026 | Practiced MySQL DDL and DML commands. | None |
 | 16-10-2026 | Studied ER diagrams and database normalization. | None |
 | 17-10-2026 | Practiced SQL joins and reviewed indexing. | None |
+| 19-10-2026 | Practiced SQL stored procedures and triggers. | None |
