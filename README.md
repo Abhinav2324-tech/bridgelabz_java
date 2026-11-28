@@ -77,3 +77,4 @@
 | 10-11-2026 | Practiced pinning, archiving, and moving notes to trash. Reviewed how search, filters, and labels help organize notes. | None |
 | 11-11-2026 | Practiced handling common REST errors in one place and returning consistent responses with useful log messages. | None |
 | 12-11-2026 | Understood durable execution and the difference between workflows and activities. Reviewed how workers and task queues coordinate work. | None |
+| 13-11-2026 | Practiced defining workflow and activity interfaces and connecting them in a reminder workflow. | None |
