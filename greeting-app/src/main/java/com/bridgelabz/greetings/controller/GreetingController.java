@@ -3,12 +3,16 @@ package com.bridgelabz.greetings.controller;
 import com.bridgelabz.greetings.dto.GreetingResponse;
 import com.bridgelabz.greetings.dto.GreetingRequest;
 import com.bridgelabz.greetings.service.GreetingService;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
+
+import java.net.URI;
 
 @RestController
 @RequestMapping("/greetings")
@@ -26,7 +30,10 @@ public class GreetingController {
     }
 
     @PostMapping
-    public GreetingResponse create(@RequestBody(required = false) GreetingRequest request) {
-        return greetingService.preview(request);
+    public ResponseEntity<GreetingResponse> create(@RequestBody(required = false) GreetingRequest request) {
+        GreetingResponse greeting = greetingService.create(request);
+        URI location = ServletUriComponentsBuilder.fromCurrentRequest()
+                .path("/{id}").buildAndExpand(greeting.id()).toUri();
+        return ResponseEntity.created(location).body(greeting);
     }
 }

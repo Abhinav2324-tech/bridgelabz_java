@@ -1,4 +1,7 @@
 package com.bridgelabz.greetings.dto;
 
-public record GreetingResponse(String message) {
+import com.fasterxml.jackson.annotation.JsonInclude;
+
+@JsonInclude(JsonInclude.Include.NON_NULL)
+public record GreetingResponse(Long id, String message) {
 }
