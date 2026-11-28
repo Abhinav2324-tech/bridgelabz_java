@@ -81,3 +81,4 @@
 | 14-11-2026 | Continued work on the Fundoo Notes backend. | None |
 | 16-11-2026 | Understood Temporal workflows, activities, and workers. | None |
 | 17-11-2026 | Reviewed Temporal retries, timeouts, and signals. | None |
+| 18-11-2026 | Studied React components and virtual DOM. | None |
