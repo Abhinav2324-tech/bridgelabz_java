@@ -62,3 +62,4 @@
 | 23-10-2026 | Reviewed HTTP and HTTPS request flows. | None |
 | 24-10-2026 | Practiced REST requests with Postman and curl. | None |
 | 26-10-2026 | Practiced HTML forms and DOM basics. | None |
+| 27-10-2026 | Practiced CSS Flexbox and media queries. | None |
