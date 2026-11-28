@@ -2,6 +2,7 @@ package com.bridgelabz.messaging.controller;
 
 import jakarta.validation.constraints.NotBlank;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -18,6 +19,11 @@ public class HelloController {
 
     @GetMapping("/query")
     public String helloByQuery(@RequestParam @NotBlank String name) {
+        return greeting(name);
+    }
+
+    @GetMapping("/param/{name}")
+    public String helloByPath(@PathVariable @NotBlank String name) {
         return greeting(name);
     }
 
