@@ -82,3 +82,4 @@
 | 16-11-2026 | Understood Temporal workflows, activities, and workers. | None |
 | 17-11-2026 | Reviewed Temporal retries, timeouts, and signals. | None |
 | 18-11-2026 | Studied React components and virtual DOM. | None |
+| 19-11-2026 | Practiced using React props and state. | None |
