@@ -89,3 +89,4 @@
 | 24-11-2026 | Continued work on the Fundoo Notes frontend. | None |
 | 25-11-2026 | Practiced using lists and tuples in Python. | None |
 | 26-11-2026 | Practiced using dictionaries and sets in Python. | None |
+| 27-11-2026 | Practiced creating Python classes and objects. | None |
