@@ -83,3 +83,4 @@
 | 17-11-2026 | Understood how the React virtual DOM relates to rendering. Practiced breaking a page into reusable components. | None |
 | 18-11-2026 | Practiced passing data through props and updating state in an Address Book form. | None |
 | 19-11-2026 | Practiced handling form input and showing validation messages or empty states in the Address Book UI. | None |
+| 20-11-2026 | Practiced using Bootstrap and a grid layout to organize form fields and employee cards in a responsive React page. | None |
