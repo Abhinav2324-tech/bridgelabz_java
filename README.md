@@ -71,3 +71,4 @@
 | 03-11-2026 | Practiced setting up a Spring Boot project with Maven and organizing Address Book endpoints into controller and service classes. | None |
 | 04-11-2026 | Practiced using JPA entities and repositories with an H2 database to add, read, update, and delete Address Book records. | None |
 | 05-11-2026 | Practiced accessing data with Spring JDBC. Reviewed Spring bean scopes and used logging and Postman to check API behavior. | None |
+| 06-11-2026 | Studied authentication and authorization in Spring Security. Practiced distinguishing public endpoints from protected endpoints. | None |
