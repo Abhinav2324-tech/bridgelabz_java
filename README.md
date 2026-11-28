@@ -43,3 +43,4 @@
 | 30-09-2026 | Understood about JUnit and implemented and practiced writing different type of test cases. | None |
 | 01-10-2026 | Understood about TDD concept. | None |
 | 03-10-2026 | Studied and understood various design patterns. | None |
+| 05-10-2026 | Understood and implemented problems on CSV data handling, including reading, writing, and parsing CSV files. | None |
