@@ -73,3 +73,4 @@
 | 05-11-2026 | Practiced working on the Employee Payroll App. | None |
 | 06-11-2026 | Reviewed the Ocean Fleet App structure. | None |
 | 07-11-2026 | Continued work on the Ocean Fleet App. | None |
+| 09-11-2026 | Reviewed the Hospital Management App structure. | None |
