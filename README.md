@@ -45,3 +45,4 @@
 | 03-10-2026 | Studied and understood various design patterns. | None |
 | 05-10-2026 | Practiced reading and writing CSV files. | None |
 | 06-10-2026 | Practiced parsing and validating CSV data. | None |
+| 07-10-2026 | Understood and practiced JSON data handling. | None |
