@@ -65,3 +65,4 @@
 | 27-10-2026 | Practiced using Flexbox and media queries to make a photo gallery and card layout adapt to different screen sizes. | None |
 | 28-10-2026 | Practiced JavaScript data types, conditions, loops, arrays, and forEach using an Employee Wage exercise. | None |
 | 29-10-2026 | Used objects and classes to organize the Employee Wage exercise. Practiced handling invalid input with exceptions. | None |
+| 30-10-2026 | Understood how Tomcat runs servlets. Practiced handling a request and returning a response in a simple greeting example. | None |
