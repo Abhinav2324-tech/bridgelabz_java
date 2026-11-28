@@ -56,3 +56,4 @@
 | 16-10-2026 | Studied ER diagrams and database normalization. | None |
 | 17-10-2026 | Practiced SQL joins and reviewed indexing. | None |
 | 19-10-2026 | Practiced SQL stored procedures and triggers. | None |
+| 20-10-2026 | Practiced database connectivity using Java JDBC. | None |
