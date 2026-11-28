@@ -78,3 +78,4 @@
 | 11-11-2026 | Practiced handling common REST errors in one place and returning consistent responses with useful log messages. | None |
 | 12-11-2026 | Understood durable execution and the difference between workflows and activities. Reviewed how workers and task queues coordinate work. | None |
 | 13-11-2026 | Practiced defining workflow and activity interfaces and connecting them in a reminder workflow. | None |
+| 14-11-2026 | Practiced setting retries and timeouts for a reminder activity. Reviewed how a workflow can resume after a worker restarts. | None |
