@@ -53,3 +53,4 @@
 | 13-10-2026 | Understood how to create threads with the Thread class and Runnable interface. Studied the Java thread lifecycle and its states. | None |
 | 14-10-2026 | Practiced the producer-consumer problem and studied how synchronization helps a Singleton work safely across multiple threads. | None |
 | 15-10-2026 | Understood MySQL, relational databases, and SQL DDL. Practiced creating and altering tables for a candidate management database. | None |
+| 16-10-2026 | Practiced inserting, updating, and deleting records. Connected candidate hiring and onboarding tables using primary and foreign keys. | None |
