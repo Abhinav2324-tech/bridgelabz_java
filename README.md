@@ -55,3 +55,4 @@
 | 15-10-2026 | Understood MySQL, relational databases, and SQL DDL. Practiced creating and altering tables for a candidate management database. | None |
 | 16-10-2026 | Practiced inserting, updating, and deleting records. Connected candidate hiring and onboarding tables using primary and foreign keys. | None |
 | 17-10-2026 | Practiced drawing an ER diagram and applying 1NF, 2NF, 3NF, and 4NF to reduce duplication in the database. | None |
+| 19-10-2026 | Practiced using joins to combine data from related tables and studied when table indexes help queries. | None |
