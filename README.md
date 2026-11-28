@@ -83,3 +83,4 @@
 | 17-11-2026 | Reviewed Temporal retries, timeouts, and signals. | None |
 | 18-11-2026 | Studied React components and virtual DOM. | None |
 | 19-11-2026 | Practiced using React props and state. | None |
+| 20-11-2026 | Practiced layouts with React and Bootstrap. | None |
