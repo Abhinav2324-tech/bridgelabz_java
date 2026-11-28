@@ -61,3 +61,4 @@
 | 22-10-2026 | Practiced working on the Address Book App. | None |
 | 23-10-2026 | Reviewed HTTP and HTTPS request flows. | None |
 | 24-10-2026 | Practiced REST requests with Postman and curl. | None |
+| 26-10-2026 | Practiced HTML forms and DOM basics. | None |
