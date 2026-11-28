@@ -67,3 +67,4 @@
 | 29-10-2026 | Used objects and classes to organize the Employee Wage exercise. Practiced handling invalid input with exceptions. | None |
 | 30-10-2026 | Understood how Tomcat runs servlets. Practiced handling a request and returning a response in a simple greeting example. | None |
 | 31-10-2026 | Understood Spring beans and dependency injection. Practiced separating a controller from the service it uses. | None |
+| 02-11-2026 | Practiced mapping REST endpoints and handling path variables, request parameters, and JSON bodies in a Contacts example. | None |
