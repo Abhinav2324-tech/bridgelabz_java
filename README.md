@@ -51,3 +51,4 @@
 | 10-10-2026 | Practiced Java streams, collections, and generics. | None |
 | 12-10-2026 | Reviewed key features introduced in Java 17. | None |
 | 13-10-2026 | Practiced creating threads with Thread and Runnable. | None |
+| 14-10-2026 | Understood thread states and synchronization basics. | None |
