@@ -54,3 +54,4 @@
 | 14-10-2026 | Understood thread states and synchronization basics. | None |
 | 15-10-2026 | Practiced MySQL DDL and DML commands. | None |
 | 16-10-2026 | Studied ER diagrams and database normalization. | None |
+| 17-10-2026 | Practiced SQL joins and reviewed indexing. | None |
