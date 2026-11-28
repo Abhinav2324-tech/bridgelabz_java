@@ -6,6 +6,7 @@ import com.bridgelabz.greetings.dto.UpdateGreetingRequest;
 import com.bridgelabz.greetings.service.GreetingService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -55,5 +56,11 @@ public class GreetingController {
     @PutMapping("/{id}")
     public GreetingResponse update(@PathVariable long id, @Valid @RequestBody UpdateGreetingRequest request) {
         return greetingService.update(id, request.message());
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> delete(@PathVariable long id) {
+        greetingService.delete(id);
+        return ResponseEntity.noContent().build();
     }
 }

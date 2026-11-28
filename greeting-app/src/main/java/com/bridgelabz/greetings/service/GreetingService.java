@@ -52,6 +52,13 @@ public class GreetingService {
         return new GreetingResponse(id, updatedMessage);
     }
 
+    @Transactional
+    public void delete(long id) {
+        if (repository.deleteGreeting(id) == 0) {
+            throw notFound(id);
+        }
+    }
+
     private static String messageFor(GreetingRequest request) {
         if (request == null) {
             return "Hello World";

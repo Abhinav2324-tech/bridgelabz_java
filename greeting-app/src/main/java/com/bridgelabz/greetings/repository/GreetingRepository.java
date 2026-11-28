@@ -10,4 +10,8 @@ public interface GreetingRepository extends JpaRepository<Greeting, Long> {
     @Modifying
     @Query("update Greeting greeting set greeting.message = :message where greeting.id = :id")
     int updateMessage(@Param("id") long id, @Param("message") String message);
+
+    @Modifying
+    @Query("delete from Greeting greeting where greeting.id = :id")
+    int deleteGreeting(@Param("id") long id);
 }
