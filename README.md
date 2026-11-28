@@ -85,3 +85,4 @@
 | 19-11-2026 | Practiced using React props and state. | None |
 | 20-11-2026 | Practiced layouts with React and Bootstrap. | None |
 | 21-11-2026 | Practiced React tables and conditional rendering. | None |
+| 23-11-2026 | Reviewed the Fundoo Notes frontend structure. | None |
