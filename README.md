@@ -89,3 +89,4 @@
 | 24-11-2026 | Practiced searching and sorting Address Book contacts by different fields while keeping the original contact list intact. | None |
 | 25-11-2026 | Revised Python lists and tuples. Practiced indexing, slicing, and iterating over lists of student marks. | None |
 | 26-11-2026 | Practiced using dictionaries to store subject marks and sets to track unique student IDs in a class results exercise. | None |
+| 27-11-2026 | Practiced creating contact objects and adding and displaying them in a simple Python Address Book. | None |
