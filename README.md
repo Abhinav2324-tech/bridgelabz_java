@@ -86,3 +86,4 @@
 | 20-11-2026 | Practiced using Bootstrap and a grid layout to organize form fields and employee cards in a responsive React page. | None |
 | 21-11-2026 | Practiced displaying Employee Payroll records in a React table and using stable keys for the displayed rows. | None |
 | 23-11-2026 | Practiced building the login and contact entry forms. Added checks to prevent duplicate contact entries in the practice UI. | None |
+| 24-11-2026 | Practiced searching and sorting Address Book contacts by different fields while keeping the original contact list intact. | None |
