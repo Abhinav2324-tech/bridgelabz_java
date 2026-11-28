@@ -51,3 +51,4 @@
 | 10-10-2026 | Practiced using filter, map, and reduce with number lists. Used collectors to turn stream results back into collections. | None |
 | 12-10-2026 | Revised Java 8 collection updates and generics, and studied the key Java 17 features covered in the maker plan. | None |
 | 13-10-2026 | Understood how to create threads with the Thread class and Runnable interface. Studied the Java thread lifecycle and its states. | None |
+| 14-10-2026 | Practiced the producer-consumer problem and studied how synchronization helps a Singleton work safely across multiple threads. | None |
