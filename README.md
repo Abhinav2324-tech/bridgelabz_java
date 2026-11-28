@@ -73,3 +73,4 @@
 | 05-11-2026 | Practiced accessing data with Spring JDBC. Reviewed Spring bean scopes and used logging and Postman to check API behavior. | None |
 | 06-11-2026 | Studied authentication and authorization in Spring Security. Practiced distinguishing public endpoints from protected endpoints. | None |
 | 07-11-2026 | Practiced the JWT login flow for a Spring Boot application and reviewed how tokens are checked on protected requests. | None |
+| 09-11-2026 | Practiced organizing registration and login alongside the create and delete operations for notes in the fundooNotes example. | None |
