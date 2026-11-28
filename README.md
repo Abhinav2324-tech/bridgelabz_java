@@ -45,3 +45,4 @@
 | 03-10-2026 | Studied and understood various design patterns. | None |
 | 05-10-2026 | Understood and implemented problems on CSV data handling, including reading, writing, and parsing CSV files. | None |
 | 06-10-2026 | Practiced validating CSV headers and required fields, and handled missing or invalid values in data rows. | None |
+| 07-10-2026 | Understood the JSON object and array structure. Practiced reading, writing, and parsing JSON data. | None |
