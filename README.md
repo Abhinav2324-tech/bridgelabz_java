@@ -78,3 +78,4 @@
 | 11-11-2026 | Understood JWT authentication in Spring Security. | None |
 | 12-11-2026 | Practiced Spring Boot exception handling and logging. | None |
 | 13-11-2026 | Reviewed the Fundoo Notes backend structure. | None |
+| 14-11-2026 | Continued work on the Fundoo Notes backend. | None |
