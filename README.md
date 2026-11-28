@@ -87,3 +87,4 @@
 | 21-11-2026 | Practiced React tables and conditional rendering. | None |
 | 23-11-2026 | Reviewed the Fundoo Notes frontend structure. | None |
 | 24-11-2026 | Continued work on the Fundoo Notes frontend. | None |
+| 25-11-2026 | Practiced using lists and tuples in Python. | None |
