@@ -4,8 +4,10 @@ import com.bridgelabz.greetings.dto.GreetingResponse;
 import com.bridgelabz.greetings.dto.GreetingRequest;
 import com.bridgelabz.greetings.model.Greeting;
 import com.bridgelabz.greetings.repository.GreetingRepository;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
@@ -26,6 +28,12 @@ public class GreetingService {
         return toResponse(repository.save(new Greeting(messageFor(request))));
     }
 
+    public GreetingResponse find(long id) {
+        return repository.findById(id)
+                .map(GreetingService::toResponse)
+                .orElseThrow(() -> notFound(id));
+    }
+
     private static String messageFor(GreetingRequest request) {
         if (request == null) {
             return "Hello World";
@@ -39,5 +47,9 @@ public class GreetingService {
 
     private static GreetingResponse toResponse(Greeting greeting) {
         return new GreetingResponse(greeting.getId(), greeting.getMessage());
+    }
+
+    private static ResponseStatusException notFound(long id) {
+        return new ResponseStatusException(HttpStatus.NOT_FOUND, "Greeting " + id + " was not found");
     }
 }
