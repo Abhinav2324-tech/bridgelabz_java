@@ -2,11 +2,14 @@ package com.bridgelabz.greetings.controller;
 
 import com.bridgelabz.greetings.dto.GreetingResponse;
 import com.bridgelabz.greetings.dto.GreetingRequest;
+import com.bridgelabz.greetings.dto.UpdateGreetingRequest;
 import com.bridgelabz.greetings.service.GreetingService;
+import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -47,5 +50,10 @@ public class GreetingController {
     @GetMapping
     public List<GreetingResponse> list() {
         return greetingService.list();
+    }
+
+    @PutMapping("/{id}")
+    public GreetingResponse update(@PathVariable long id, @Valid @RequestBody UpdateGreetingRequest request) {
+        return greetingService.update(id, request.message());
     }
 }

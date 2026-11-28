@@ -7,6 +7,7 @@ import com.bridgelabz.greetings.repository.GreetingRepository;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.StringUtils;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -40,6 +41,15 @@ public class GreetingService {
         return repository.findAll(Sort.by("id")).stream()
                 .map(GreetingService::toResponse)
                 .toList();
+    }
+
+    @Transactional
+    public GreetingResponse update(long id, String message) {
+        String updatedMessage = message.strip();
+        if (repository.updateMessage(id, updatedMessage) == 0) {
+            throw notFound(id);
+        }
+        return new GreetingResponse(id, updatedMessage);
     }
 
     private static String messageFor(GreetingRequest request) {
