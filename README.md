@@ -57,3 +57,4 @@
 | 17-10-2026 | Practiced drawing an ER diagram and applying 1NF, 2NF, 3NF, and 4NF to reduce duplication in the database. | None |
 | 19-10-2026 | Practiced using joins to combine data from related tables and studied when table indexes help queries. | None |
 | 20-10-2026 | Practiced creating a stored procedure for a repeated database operation and a trigger that runs when a record changes. | None |
+| 21-10-2026 | Practiced connecting Java to MySQL with JDBC and running prepared statements for basic Address Book operations. | None |
