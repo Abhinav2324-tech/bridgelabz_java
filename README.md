@@ -65,3 +65,4 @@
 | 27-10-2026 | Practiced CSS Flexbox and media queries. | None |
 | 28-10-2026 | Practiced JavaScript data types and arrays. | None |
 | 29-10-2026 | Practiced JavaScript objects, classes, and exceptions. | None |
+| 30-10-2026 | Studied Java servlets and Tomcat basics. | None |
