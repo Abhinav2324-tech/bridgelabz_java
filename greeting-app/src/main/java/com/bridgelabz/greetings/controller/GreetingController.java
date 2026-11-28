@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
 import java.net.URI;
+import java.util.List;
 
 @RestController
 @RequestMapping("/greetings")
@@ -41,5 +42,10 @@ public class GreetingController {
     @GetMapping("/{id}")
     public GreetingResponse find(@PathVariable long id) {
         return greetingService.find(id);
+    }
+
+    @GetMapping
+    public List<GreetingResponse> list() {
+        return greetingService.list();
     }
 }

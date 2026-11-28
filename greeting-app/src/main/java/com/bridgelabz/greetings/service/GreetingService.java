@@ -4,11 +4,13 @@ import com.bridgelabz.greetings.dto.GreetingResponse;
 import com.bridgelabz.greetings.dto.GreetingRequest;
 import com.bridgelabz.greetings.model.Greeting;
 import com.bridgelabz.greetings.repository.GreetingRepository;
+import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 import org.springframework.web.server.ResponseStatusException;
 
+import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -32,6 +34,12 @@ public class GreetingService {
         return repository.findById(id)
                 .map(GreetingService::toResponse)
                 .orElseThrow(() -> notFound(id));
+    }
+
+    public List<GreetingResponse> list() {
+        return repository.findAll(Sort.by("id")).stream()
+                .map(GreetingService::toResponse)
+                .toList();
     }
 
     private static String messageFor(GreetingRequest request) {
