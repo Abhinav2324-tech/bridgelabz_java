@@ -10,6 +10,7 @@ import java.util.List;
 
 public class SearchWordPositions {
     static List<Integer> positions(String text, String word) {
+        // Handle the word empty-value check before processing the input.
         if (word.isEmpty()) {
             throw new IllegalArgumentException("Search word must not be empty");
         }
@@ -28,6 +29,7 @@ public class SearchWordPositions {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter the text and the search word on separate lines: ");
             System.out.println("Positions: " + positions(input.nextLine(), input.nextLine()));

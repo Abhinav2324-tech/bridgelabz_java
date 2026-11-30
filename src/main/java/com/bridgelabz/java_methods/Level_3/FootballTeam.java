@@ -1,8 +1,12 @@
+/*
+ * Stores player heights in an array and summarizes the team's measurements.
+ */
 package com.bridgelabz.java_methods.Level_3;
 
 public class FootballTeam {
     public int findSum(int[] heights) {
         int sum = 0;
+        // Add each qualifying value to the running total.
         for (int i = 0; i < heights.length; i++) {
             sum += heights[i];
         }
@@ -10,11 +14,13 @@ public class FootballTeam {
     }
 
     public double findMean(int[] heights) {
+        // Look up the sum used by this operation.
         double mean = (double) findSum(heights) / heights.length;
         return mean;
     }
 
     public int findShortest(int[] heights) {
+        // Search the supplied values for the shortest.
         int shortest = heights[0];
         for (int i = 1; i < heights.length; i++) {
             if (heights[i] < shortest) {
@@ -25,6 +31,7 @@ public class FootballTeam {
     }
 
     public int findTallest(int[] heights) {
+        // Search the supplied values for the tallest.
         int tallest = heights[0];
         for (int i = 1; i < heights.length; i++) {
             if (heights[i] > tallest) {
@@ -36,6 +43,7 @@ public class FootballTeam {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         int[] heights = new int[11];
         for (int i = 0; i < heights.length; i++) {
             heights[i] = 150 + (int) (Math.random() * 101);

@@ -1,3 +1,7 @@
+/*
+ * Raises each digit to the number of digits and compares their sum with the
+ * original number.
+ */
 package com.bridgelabz.java_control_flows.Level_3;
 
 /*
@@ -12,6 +16,7 @@ import java.util.Scanner;
 public class ArmstrongNumber {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -20,8 +25,10 @@ public class ArmstrongNumber {
         int originalNumber = number;
         int sum = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (originalNumber != 0) {
 
+            // Use the remainder to find the amount left after making whole groups.
             int remainder = originalNumber % 10;
 
             sum = sum + (remainder * remainder * remainder);

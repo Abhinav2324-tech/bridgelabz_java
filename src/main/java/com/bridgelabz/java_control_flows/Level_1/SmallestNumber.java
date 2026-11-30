@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class SmallestNumber {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         int number1;
         System.out.println("Enter number1:");

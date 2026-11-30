@@ -1,3 +1,7 @@
+/*
+ * Implements the character frequency exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_3;
 /*
  * This program finds the frequency of each character in a given string using nested loops.
@@ -12,6 +16,7 @@ public class CharacterFrequency {
 
     public static String[] findFrequency(String text) {
 
+        // Count the number of occurrences for each distinct value.
         char[] characters = text.toCharArray();
         int[] frequency = new int[characters.length];
 
@@ -52,6 +57,7 @@ public class CharacterFrequency {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

@@ -9,6 +9,7 @@ import java.util.Scanner;
  */
 public class PerimeterOfRectangle {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the length:");
@@ -17,6 +18,7 @@ public class PerimeterOfRectangle {
         System.out.println("Enter the width:");
         double width = input.nextDouble();
 
+        // Calculate the perimeter from the values prepared above.
         double perimeter = 2 * (length + width);
 
         System.out.println("The perimeter of the rectangle is " + perimeter);

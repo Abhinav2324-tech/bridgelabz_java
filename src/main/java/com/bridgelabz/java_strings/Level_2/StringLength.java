@@ -1,3 +1,7 @@
+/*
+ * Implements the string length exercise and shows how its operations process
+ * the input.
+ */
 package com.bridgelabz.java_strings.Level_2;
 /*
  * This program finds the length of a string without using the built-in length() method.
@@ -12,6 +16,7 @@ public class StringLength {
 
     public static int findLength(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         int count = 0;
 
         try {
@@ -27,6 +32,7 @@ public class StringLength {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a string:");

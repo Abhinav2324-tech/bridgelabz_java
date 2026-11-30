@@ -24,6 +24,7 @@ public class TriangleSidesMethods {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter three side lengths: ");
             System.out.println(classify(input.nextInt(), input.nextInt(), input.nextInt()));

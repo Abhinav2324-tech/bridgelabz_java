@@ -1,3 +1,7 @@
+/*
+ * Analyzes a number using digit sums, digit frequencies, and the Harshad
+ * test.
+ */
 package com.bridgelabz.java_methods.Level_3;
 
 /*
@@ -13,9 +17,11 @@ public class NumberChecker2 {
 
     public static int countDigits(int number) {
 
+        // Remove one decimal digit at a time while counting how many are present.
         int count = 0;
         int temp = number;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (temp != 0) {
             count++;
             temp = temp / 10;
@@ -26,9 +32,11 @@ public class NumberChecker2 {
 
     public static int[] getDigits(int number) {
 
+        // Extract the decimal digits into an array for later checks.
         int count = countDigits(number);
         int[] digits = new int[count];
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         for (int i = count - 1; i >= 0; i--) {
             digits[i] = number % 10;
             number = number / 10;
@@ -39,6 +47,7 @@ public class NumberChecker2 {
 
     public static int findSum(int[] digits) {
 
+        // Search the supplied values for the sum.
         int sum = 0;
 
         for (int i = 0; i < digits.length; i++) {
@@ -50,6 +59,7 @@ public class NumberChecker2 {
 
     public static double findSumOfSquares(int[] digits) {
 
+        // Square every value before adding it to the running total.
         double sumOfSquares = 0;
 
         for (int i = 0; i < digits.length; i++) {
@@ -61,6 +71,7 @@ public class NumberChecker2 {
 
     public static boolean isHarshad(int number, int[] digits) {
 
+        // Check divisibility using the sum of the original number's digits.
         int sum = findSum(digits);
 
         return number % sum == 0;
@@ -68,6 +79,7 @@ public class NumberChecker2 {
 
     public static int[][] findFrequency(int[] digits) {
 
+        // Count the number of occurrences for each distinct value.
         int[][] frequency = new int[10][2];
 
         for (int i = 0; i < 10; i++) {
@@ -83,6 +95,7 @@ public class NumberChecker2 {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");

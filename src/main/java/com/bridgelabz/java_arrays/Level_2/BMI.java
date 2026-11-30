@@ -1,3 +1,7 @@
+/*
+ * Calculates body mass index from the supplied height and weight and reports
+ * the corresponding category.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program calculates the Body Mass Index (BMI) of multiple persons.
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class BMI {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the number of persons:");
@@ -21,9 +26,11 @@ public class BMI {
         double[] bmi = new double[number];
         String[] status = new String[number];
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < number; i++) {
 
             System.out.println("Enter weight of person " + (i + 1) + " in kg:");
+            // Store the input value in the array at the current position.
             weight[i] = input.nextDouble();
 
             System.out.println("Enter height of person " + (i + 1) + " in cm:");

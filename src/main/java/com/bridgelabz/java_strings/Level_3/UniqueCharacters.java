@@ -1,3 +1,7 @@
+/*
+ * Implements the unique characters exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_3;
 /*
  * This program finds the unique characters present in a given string.
@@ -12,6 +16,7 @@ public class UniqueCharacters {
 
     public static int findLength(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         int count = 0;
 
         try {
@@ -27,6 +32,7 @@ public class UniqueCharacters {
 
     public static char[] findUniqueCharacters(String text) {
 
+        // Look up the length used by this operation.
         int length = findLength(text);
 
         char[] unique = new char[length];
@@ -61,6 +67,7 @@ public class UniqueCharacters {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a string:");

@@ -10,6 +10,7 @@ public class TrigonometricFunctions {
 
     public double[] calculateTrigonometricFunctions(double angle) {
 
+        // Use the supplied values to calculate the trigonometric functions.
         double radians = Math.toRadians(angle);
 
         double sine = Math.sin(radians);
@@ -23,6 +24,7 @@ public class TrigonometricFunctions {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter angle in degrees:");

@@ -1,3 +1,7 @@
+/*
+ * Implements the palindrome check exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_3;
 /*
  * This program checks whether a given text is a palindrome using three different methods.
@@ -17,6 +21,7 @@ public class PalindromeCheck {
 
         while (start < end) {
 
+            // Reject the match as soon as the compared characters differ.
             if (text.charAt(start) != text.charAt(end)) {
                 return false;
             }
@@ -34,6 +39,7 @@ public class PalindromeCheck {
             return true;
         }
 
+        // Reject the match as soon as the compared characters differ.
         if (text.charAt(start) != text.charAt(end)) {
             return false;
         }
@@ -43,6 +49,7 @@ public class PalindromeCheck {
 
     public static char[] reverseString(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         char[] reverse = new char[text.length()];
 
         for (int i = 0; i < text.length(); i++) {
@@ -54,6 +61,7 @@ public class PalindromeCheck {
 
     public static boolean checkPalindromeArray(String text) {
 
+        // Evaluate whether the palindrome array satisfies the conditions below.
         char[] original = text.toCharArray();
         char[] reverse = reverseString(text);
 
@@ -69,6 +77,7 @@ public class PalindromeCheck {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

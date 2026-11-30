@@ -1,3 +1,7 @@
+/*
+ * Produces FizzBuzz labels using divisibility checks for multiples of three
+ * and five.
+ */
 package com.bridgelabz.java_arrays.Level_1;
 /*
  * This program performs the FizzBuzz operation for numbers from 1 to a user-entered number.
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class FizzBuzz {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a positive number:");
@@ -26,6 +31,7 @@ public class FizzBuzz {
         String[] result = new String[number];
 
 
+        // Use the remainder to identify the values that satisfy the divisibility check.
         for (int i = 1; i <= number; i++) {
 
             if (i % 3 == 0 && i % 5 == 0) {

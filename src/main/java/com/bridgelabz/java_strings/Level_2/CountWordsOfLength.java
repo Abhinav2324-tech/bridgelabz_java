@@ -8,6 +8,7 @@ import java.util.Scanner;
 
 public class CountWordsOfLength {
     static int count(String text, int length) {
+        // Reject the invalid input before it reaches the calculation.
         if (length <= 0) {
             throw new IllegalArgumentException("Word length must be positive");
         }
@@ -22,6 +23,7 @@ public class CountWordsOfLength {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter a line and a word length: ");
             String text = input.nextLine();

@@ -1,3 +1,6 @@
+/*
+ * Compares the ages and heights of Amar, Akbar, and Anthony.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program finds the youngest and tallest among Amar, Akbar, and Anthony.
@@ -12,6 +15,7 @@ import java.util.Scanner;
 public class AmarAkbarAnthony {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         String[] names = {"Amar", "Akbar", "Anthony"};
@@ -19,8 +23,10 @@ public class AmarAkbarAnthony {
         double[] heights = new double[3];
 
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < 3; i++) {
             System.out.println("Enter age of " + names[i] + ":");
+            // Store the input value in the array at the current position.
             ages[i] = input.nextInt();
 
             System.out.println("Enter height of " + names[i] + ":");

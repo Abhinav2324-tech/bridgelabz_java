@@ -1,3 +1,7 @@
+/*
+ * Classifies entered numbers using their sign or parity as required by the
+ * exercise.
+ */
 package com.bridgelabz.java_methods.Level_2;
 import java.util.Scanner;
 
@@ -21,10 +25,13 @@ public class NumberCheck {
     }
 
     public static void main(String[] args) {
+// Open the console input used by this example.
 Scanner input=new Scanner(System.in);
 int[] numbers=new int[5];
+// Read each input value into its corresponding array position.
 for(int i=0;i<numbers.length;i++){
     System.out.println("Enter the number "+(i+1)+":");
+    // Store the input value in the array at the current position.
     numbers[i]=input.nextInt();
 }
 NumberCheck obj=new NumberCheck();

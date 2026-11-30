@@ -7,6 +7,7 @@ import java.util.Scanner;
  */
 public class Calculator {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         float number1;
         System.out.println("Enter the number 1:");

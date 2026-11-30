@@ -25,6 +25,7 @@ public class DaysInCalendarMonth {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter month number and year: ");
             System.out.println("Days: " + daysInMonth(input.nextInt(), input.nextInt()));

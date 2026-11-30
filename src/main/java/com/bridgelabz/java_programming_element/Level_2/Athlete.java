@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class Athlete {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double side1,side2,side3;
         System.out.println("Enter side 1 of triangle:");
@@ -17,6 +18,7 @@ public class Athlete {
         System.out.println("Enter side 3 of triangle:");
         side3=input.nextDouble();
         double distance=5000;
+        // Calculate the perimeter from the values prepared above.
         double perimeter=side1+side2+side3;
         double rounds=(int)Math.ceil(distance/perimeter);
         System.out.println("The total number of rounds the athlete will run is "+rounds+" to complete 5 km");

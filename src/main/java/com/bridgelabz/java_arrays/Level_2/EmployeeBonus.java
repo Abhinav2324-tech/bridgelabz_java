@@ -1,3 +1,7 @@
+/*
+ * Calculates annual bonuses for employees and summarizes the old and new
+ * salary amounts.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program calculates the bonus for 10 employees based on their years of service.
@@ -12,6 +16,7 @@ import java.util.Scanner;
 public class EmployeeBonus {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         double[] salary = new double[10];
@@ -24,9 +29,11 @@ public class EmployeeBonus {
         double totalNewSalary = 0;
 
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < 10; i++) {
 
             System.out.println("Enter salary of employee " + (i + 1) + ":");
+            // Store the input value in the array at the current position.
             salary[i] = input.nextDouble();
 
             System.out.println("Enter years of service:");

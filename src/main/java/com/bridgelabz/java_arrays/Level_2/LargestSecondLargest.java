@@ -1,3 +1,7 @@
+/*
+ * Finds the largest and second-largest digit values from the extracted
+ * digits.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 
 /*
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class LargestSecondLargest {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -20,6 +25,7 @@ public class LargestSecondLargest {
         int[] digits = new int[maxDigit];
         int index = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (number != 0) {
 
             digits[index] = number % 10;

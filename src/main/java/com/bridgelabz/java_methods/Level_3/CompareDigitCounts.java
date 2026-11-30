@@ -10,6 +10,7 @@ import java.util.Arrays;
 
 public class CompareDigitCounts {
     static int[] frequencies(int value) {
+        // Reject the invalid input before it reaches the calculation.
         if (value < 0) {
             throw new IllegalArgumentException("Number must be nonnegative");
         }
@@ -27,6 +28,7 @@ public class CompareDigitCounts {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter two nonnegative integers: ");
             System.out.println("Same digits: " + sameDigits(input.nextInt(), input.nextInt()));

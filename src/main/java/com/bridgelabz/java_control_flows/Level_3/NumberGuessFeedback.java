@@ -19,15 +19,19 @@ public class NumberGuessFeedback {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter the secret value and number of attempts: ");
             int secret = input.nextInt();
             int count = input.nextInt();
+            // Reject the invalid input before it reaches the calculation.
             if (count < 0) {
                 throw new IllegalArgumentException("Attempt count must be nonnegative");
             }
             int[] attempts = new int[count];
+            // Read each input value into its corresponding array position.
             for (int index = 0; index < count; index++) {
+                // Store the input value in the array at the current position.
                 attempts[index] = input.nextInt();
             }
             int result = guess(secret, attempts);

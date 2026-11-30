@@ -24,6 +24,7 @@ public class SavingsGoalMonths {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter opening balance, monthly deposit and goal: ");
             int opening = input.nextInt();

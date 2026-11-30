@@ -19,6 +19,7 @@ public class FirstMismatchPosition {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter two lines: ");
             System.out.println("First mismatch: " + mismatch(input.nextLine(), input.nextLine()));

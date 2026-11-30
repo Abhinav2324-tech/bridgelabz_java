@@ -10,6 +10,7 @@ public class SumNaturalNumbers {
 
     public int findSum(int number) {
 
+        // Search the supplied values for the sum.
         int sum = 0;
 
         for (int i = 1; i <= number; i++) {
@@ -21,6 +22,7 @@ public class SumNaturalNumbers {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");

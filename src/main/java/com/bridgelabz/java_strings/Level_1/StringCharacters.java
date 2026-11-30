@@ -1,3 +1,7 @@
+/*
+ * Implements the string characters exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_1;
 /*
  * This program returns all the characters of a string using a user-defined method.
@@ -12,6 +16,7 @@ public class StringCharacters {
 
     public static char[] getCharacters(String text) {
 
+        // Copy the characters one at a time from the input string.
         char[] characters = new char[text.length()];
 
         for (int i = 0; i < text.length(); i++) {
@@ -23,6 +28,7 @@ public class StringCharacters {
 
     public static boolean compareArrays(char[] array1, char[] array2) {
 
+        // Check that both arrays contain the same values in the same positions.
         if (array1.length != array2.length) {
             return false;
         }
@@ -38,6 +44,7 @@ public class StringCharacters {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a string:");

@@ -1,3 +1,7 @@
+/*
+ * Implements the vowel consonant count exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_2;
 /*
  * This program finds the number of vowels and consonants in a given string.
@@ -12,6 +16,7 @@ public class VowelConsonantCount {
 
     public static String checkCharacter(char ch) {
 
+        // Evaluate whether the character satisfies the conditions below.
         if (ch >= 'A' && ch <= 'Z') {
             ch = (char) (ch + 32);
         }
@@ -31,6 +36,7 @@ public class VowelConsonantCount {
 
     public static int[] findVowelsAndConsonants(String text) {
 
+        // Check the character before continuing with the operation.
         int vowels = 0;
         int consonants = 0;
 
@@ -51,6 +57,7 @@ public class VowelConsonantCount {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

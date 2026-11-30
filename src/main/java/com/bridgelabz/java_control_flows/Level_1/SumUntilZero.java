@@ -10,6 +10,7 @@ import java.util.Scanner;
 public class SumUntilZero {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         double total = 0.0;
@@ -17,6 +18,7 @@ public class SumUntilZero {
         System.out.println("Enter a number:");
         double number = input.nextDouble();
 
+        // Keep reading while the exercise's input condition allows another value.
         while (number != 0) {
             total = total + number;
 

@@ -1,9 +1,14 @@
+/*
+ * Checks the year using the divisible-by-four, century, and four-hundred-
+ * year rules.
+ */
 package com.bridgelabz.java_methods.Level_2;
 import java.util.Scanner;
 
 public class LeapYear {
     public boolean checkLeapYear(int year){
         if(year>=1582){
+            // Return success immediately when the comparison finds a match.
             if((year%4==0&&year%100!=0)||(year%400==0)) {
                 return true;
             }
@@ -12,6 +17,7 @@ public class LeapYear {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the year:");
         int year=input.nextInt();

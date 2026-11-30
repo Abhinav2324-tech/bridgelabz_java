@@ -9,6 +9,7 @@ import java.util.Scanner;
 public class MatrixRowTotals {
     static long total(int[] scores) {
         long sum = 0;
+        // Visit each score in the scores.
         for (int score : scores) {
             sum += score;
         }
@@ -33,6 +34,7 @@ public class MatrixRowTotals {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter student count and subject count, then the marks: ");
             int students = input.nextInt();
@@ -41,8 +43,11 @@ public class MatrixRowTotals {
                 throw new IllegalArgumentException("Counts must be positive");
             }
             int[][] marks = new int[students][subjects];
+            // Visit each row in the marks.
             for (int[] row : marks) {
+                // Read each input value into its corresponding array position.
                 for (int subject = 0; subject < subjects; subject++) {
+                    // Store the input value in the array at the current position.
                     row[subject] = input.nextInt();
                 }
             }

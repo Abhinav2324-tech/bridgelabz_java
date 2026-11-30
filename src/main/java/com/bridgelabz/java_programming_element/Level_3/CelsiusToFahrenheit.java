@@ -8,11 +8,13 @@ import java.util.Scanner;
  */
 public class CelsiusToFahrenheit {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter temperature in Celsius:");
         double celsius = input.nextDouble();
 
+        // Calculate the fahrenheit from the values prepared above.
         double fahrenheit = (celsius * 9.0 / 5.0) + 32;
 
         System.out.println("Temperature in Fahrenheit is " + fahrenheit);

@@ -13,6 +13,7 @@ public class CompareStringsIgnoringCase {
         }
         // Compare one matching position at a time with the same capitalization.
         for (int index = 0; index < first.length(); index++) {
+            // Reject the match as soon as the compared characters differ.
             if (Character.toLowerCase(first.charAt(index)) != Character.toLowerCase(second.charAt(index))) {
                 return false;
             }
@@ -21,6 +22,7 @@ public class CompareStringsIgnoringCase {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter two lines: ");
             System.out.println("Match: " + same(input.nextLine(), input.nextLine()));

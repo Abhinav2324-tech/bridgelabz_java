@@ -10,6 +10,7 @@ public class SignOfNumber {
 
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
         int n;
         System.out.println("Enter the number");

@@ -9,6 +9,7 @@ import java.util.Scanner;
 public class Travel {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the name:");
@@ -32,6 +33,7 @@ public class Travel {
         System.out.println("Enter minutes from " + fromCity + " to " + viaCity + ":");
         int minutesFromToVia = input.nextInt();
 
+        // Calculate the time from to via from the values prepared above.
         int timeFromToVia = hoursFromToVia * 60 + minutesFromToVia;
 
         System.out.println("Enter distance from " + viaCity + " to " + toCity + ":");
@@ -43,9 +45,12 @@ public class Travel {
         System.out.println("Enter minutes from " + viaCity + " to " + toCity + ":");
         int minutesViaToFinalCity = input.nextInt();
 
+        // Calculate the time via to final city from the values prepared above.
         int timeViaToFinalCity = hoursViaToFinalCity * 60 + minutesViaToFinalCity;
 
+        // Calculate the total distance from the values prepared above.
         double totalDistance = distanceFromToVia + distanceViaToFinalCity;
+        // Calculate the total time from the values prepared above.
         int totalTime = timeFromToVia + timeViaToFinalCity;
 
         System.out.println("The Total Distance travelled by " + name +

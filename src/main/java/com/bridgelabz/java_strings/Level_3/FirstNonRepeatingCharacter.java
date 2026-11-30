@@ -1,3 +1,7 @@
+/*
+ * Implements the first non repeating character exercise and shows how its
+ * operations process the input.
+ */
 package com.bridgelabz.java_strings.Level_3;
 /*
  * This program finds the first non-repeating character in a given string.
@@ -12,6 +16,7 @@ public class FirstNonRepeatingCharacter {
 
     public static char findFirstNonRepeating(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         int[] frequency = new int[256];
 
         for (int i = 0; i < text.length(); i++) {
@@ -30,6 +35,7 @@ public class FirstNonRepeatingCharacter {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

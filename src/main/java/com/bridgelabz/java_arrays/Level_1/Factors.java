@@ -1,3 +1,7 @@
+/*
+ * Collects the factors of the entered number and displays them from an
+ * array.
+ */
 package com.bridgelabz.java_arrays.Level_1;
 /*
  * This program finds all the factors of a number entered by the user.
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class Factors {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -21,8 +26,10 @@ public class Factors {
         int index = 0;
 
 
+        // Use the remainder to identify the values that satisfy the divisibility check.
         for (int i = 1; i <= number; i++) {
 
+            // Store this divisor because it leaves no remainder.
             if (number % i == 0) {
 
                 // Increase array size if it is full

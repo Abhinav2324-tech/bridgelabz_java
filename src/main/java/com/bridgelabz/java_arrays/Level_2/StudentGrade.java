@@ -1,3 +1,7 @@
+/*
+ * Calculates percentages from subject marks and assigns grades using score
+ * thresholds.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program takes marks of students in Physics, Chemistry, and Maths.
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class StudentGrade {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter number of students:");
@@ -23,9 +28,11 @@ public class StudentGrade {
         double[] percentage = new double[number];
         String[] grade = new String[number];
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < number; i++) {
 
             System.out.println("Enter Physics marks of student " + (i + 1) + ":");
+            // Store the input value in the array at the current position.
             physics[i] = input.nextInt();
 
             System.out.println("Enter Chemistry marks:");

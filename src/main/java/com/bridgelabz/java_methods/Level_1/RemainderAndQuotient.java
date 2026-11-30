@@ -9,7 +9,9 @@ import java.util.Scanner;
 
 public class RemainderAndQuotient {
     public int[] findRemainderAndQuotient(int number,int divisor){
+        // Use integer division to calculate how many whole groups fit.
         int quotient=number/divisor;
+        // Use the remainder to find the amount left after making whole groups.
         int remainder=number%divisor;
 
         int[] result={quotient,remainder};
@@ -17,6 +19,7 @@ public class RemainderAndQuotient {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the number:");
         int number=input.nextInt();

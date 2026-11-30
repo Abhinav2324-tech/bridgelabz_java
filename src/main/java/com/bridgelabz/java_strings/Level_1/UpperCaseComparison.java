@@ -1,3 +1,7 @@
+/*
+ * Implements the upper case comparison exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_1;
 /*
  * This program converts a complete text to uppercase using ASCII values.
@@ -12,6 +16,7 @@ public class UpperCaseComparison {
 
     public static String convertToUpperCase(String text) {
 
+        // Apply the conversion formula for to upper case.
         String result = "";
 
         for (int i = 0; i < text.length(); i++) {
@@ -36,6 +41,7 @@ public class UpperCaseComparison {
 
         for (int i = 0; i < str1.length(); i++) {
 
+            // Reject the match as soon as the compared characters differ.
             if (str1.charAt(i) != str2.charAt(i)) {
                 return false;
             }
@@ -46,6 +52,7 @@ public class UpperCaseComparison {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

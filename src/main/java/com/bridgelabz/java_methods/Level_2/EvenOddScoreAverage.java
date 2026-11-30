@@ -21,6 +21,7 @@ public class EvenOddScoreAverage {
     }
 
     static void display(String group, double average) {
+        // Print the fields that describe the current object.
         if (Double.isNaN(average)) {
             System.out.println(group + ": no scores");
         } else {
@@ -29,14 +30,18 @@ public class EvenOddScoreAverage {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter score count followed by the scores: ");
             int count = input.nextInt();
+            // Reject the invalid input before it reaches the calculation.
             if (count < 0) {
                 throw new IllegalArgumentException("Count must be nonnegative");
             }
             int[] scores = new int[count];
+            // Read each input value into its corresponding array position.
             for (int index = 0; index < count; index++) {
+                // Store the input value in the array at the current position.
                 scores[index] = input.nextInt();
             }
             display("Even", average(scores, true));

@@ -8,10 +8,12 @@ import java.util.Scanner;
  */
 public class SimpleInterest {
     public double calculateSimpleInterest(double principal,double rate,double time){
+        // Use the supplied values to calculate the simple interest.
         return (principal*rate*time)/100;
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the principal:");
         double principal=input.nextDouble();

@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class Chocolates {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double numberOfChildren;
         System.out.println("Enter the number of children:");

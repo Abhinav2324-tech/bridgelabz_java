@@ -8,6 +8,7 @@ package com.bridgelabz.java_control_flows.Level_1;
 public class SpringSeason {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         int month = Integer.parseInt(args[0]);
         int day = Integer.parseInt(args[1]);
 

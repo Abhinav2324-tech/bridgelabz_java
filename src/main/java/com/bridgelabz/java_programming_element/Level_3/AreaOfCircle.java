@@ -7,11 +7,13 @@ import java.util.Scanner;
  */
 public class AreaOfCircle {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the radius:");
         double radius = input.nextDouble();
 
+        // Multiply pi by the square of the radius to calculate the area.
         double area = Math.PI * radius * radius;
 
         System.out.println("The area of the circle is " + area);

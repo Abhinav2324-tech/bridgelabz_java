@@ -4,6 +4,7 @@ We use '/' for distribuitedPens & '%' for remainingPens
  */
 public class Pen {
     public static void main(String[] args){
+        // Run the sample and display the result at the command line.
         int pens=14;
         int students=3;
         double distributedPens=pens/students;//WE used '/' to calculate no. of pens each student recieve.

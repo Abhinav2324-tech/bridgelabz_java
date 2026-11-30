@@ -17,6 +17,7 @@ public class SumNaturalNumbers {
         return number*(number+1)/2 ;
     }
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter a natural number:");
         int number=input.nextInt();

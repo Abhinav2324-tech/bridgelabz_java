@@ -8,6 +8,7 @@ import java.util.Scanner;
 
 public class StrongDigitNumber {
     static boolean isStrong(int number) {
+        // Evaluate the conditions together before returning the decision.
         if (number < 0) {
             return false;
         }
@@ -15,8 +16,10 @@ public class StrongDigitNumber {
         int sum = 0;
         // A do-while loop processes the digit zero when the number is zero.
         do {
+            // Take the remainder after dividing by ten to isolate the final digit.
             int digit = remaining % 10;
             int factorial = 1;
+            // Multiply the running product by the factor for this step.
             for (int factor = 2; factor <= digit; factor++) {
                 factorial *= factor;
             }
@@ -27,6 +30,7 @@ public class StrongDigitNumber {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter a number: ");
             System.out.println("Strong number: " + isStrong(input.nextInt()));

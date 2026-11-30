@@ -1,3 +1,7 @@
+/*
+ * Implements the split text exercise and shows how its operations process
+ * the input.
+ */
 package com.bridgelabz.java_strings.Level_2;
 /*
  * This program splits a complete text into words without using the built-in split() method.
@@ -12,6 +16,7 @@ public class SplitText {
 
     public static int findLength(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         int count = 0;
 
         try {
@@ -27,6 +32,7 @@ public class SplitText {
 
     public static String[] splitText(String text) {
 
+        // Look up the length used by this operation.
         int length = findLength(text);
         int wordCount = 1;
 
@@ -69,6 +75,7 @@ public class SplitText {
 
     public static boolean compareArrays(String[] array1, String[] array2) {
 
+        // Check that both arrays contain the same values in the same positions.
         if (array1.length != array2.length) {
             return false;
         }
@@ -84,6 +91,7 @@ public class SplitText {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

@@ -11,6 +11,7 @@ import java.util.Map;
 
 public class RepeatedWordCounts {
     static Map<String, Integer> repeats(String text) {
+        // Look up the or default used by this operation.
         Map<String, Integer> counts = new LinkedHashMap<>();
         // Split on nonletters so punctuation does not become part of a word.
         for (String word : text.toLowerCase(Locale.ROOT).split("[^a-z]+")) {
@@ -23,6 +24,7 @@ public class RepeatedWordCounts {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter a sentence: ");
             System.out.println(repeats(input.nextLine()));

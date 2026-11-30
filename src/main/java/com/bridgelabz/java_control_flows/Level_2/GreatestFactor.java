@@ -9,6 +9,7 @@ import java.util.Scanner;
 public class GreatestFactor {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -16,8 +17,10 @@ public class GreatestFactor {
 
         int greatestFactor = 1;
 
+        // Use the remainder to identify the values that satisfy the divisibility check.
         for (int i = number - 1; i >= 1; i--) {
 
+            // Use the zero remainder to identify an exact divisor.
             if (number % i == 0) {
                 greatestFactor = i;
                 break;

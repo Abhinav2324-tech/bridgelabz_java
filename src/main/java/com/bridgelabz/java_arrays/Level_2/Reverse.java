@@ -1,3 +1,6 @@
+/*
+ * Reverses the sequence used in the exercise and prints the new order.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 
 /*
@@ -12,6 +15,7 @@ import java.util.Scanner;
 public class Reverse {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -20,6 +24,7 @@ public class Reverse {
         int temp = number;
         int count = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (temp != 0) {
             count++;
             temp = temp / 10;

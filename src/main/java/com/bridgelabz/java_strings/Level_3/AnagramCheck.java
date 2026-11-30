@@ -1,3 +1,7 @@
+/*
+ * Implements the anagram check exercise and shows how its operations process
+ * the input.
+ */
 package com.bridgelabz.java_strings.Level_3;
 /*
  * This program checks whether two given texts are anagrams.
@@ -12,6 +16,7 @@ public class AnagramCheck {
 
     public static boolean isAnagram(String text1, String text2) {
 
+        // Evaluate the conditions together before returning the decision.
         if (text1.length() != text2.length()) {
             return false;
         }
@@ -35,6 +40,7 @@ public class AnagramCheck {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter first text:");

@@ -1,3 +1,7 @@
+/*
+ * Implements the substring comparison exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_1;
 /*
  * This program creates a substring from a given string using the charAt() method.
@@ -12,6 +16,7 @@ public class SubstringComparison {
 
     public static String createSubstring(String text, int start, int end) {
 
+        // Create substring using the current state and supplied values.
         String result = "";
 
         for (int i = start; i < end; i++) {
@@ -28,6 +33,7 @@ public class SubstringComparison {
         }
 
         for (int i = 0; i < str1.length(); i++) {
+            // Reject the match as soon as the compared characters differ.
             if (str1.charAt(i) != str2.charAt(i)) {
                 return false;
             }
@@ -38,6 +44,7 @@ public class SubstringComparison {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a string:");

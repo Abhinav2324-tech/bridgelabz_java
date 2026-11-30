@@ -1,3 +1,7 @@
+/*
+ * Uses matrix rows to hold each person's input measurements, BMI value, and
+ * result.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program calculates the BMI of multiple persons using a 2D array.
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class BMI2DArray {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the number of persons:");
@@ -19,9 +24,11 @@ public class BMI2DArray {
         double[][] personData = new double[number][3];
         String[] weightStatus = new String[number];
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < number; i++) {
 
             System.out.println("Enter weight of person " + (i + 1) + " in kg:");
+            // Store the input value in the array at the current position.
             personData[i][0] = input.nextDouble();
 
             if (personData[i][0] <= 0) {
@@ -31,6 +38,7 @@ public class BMI2DArray {
             }
 
             System.out.println("Enter height of person " + (i + 1) + " in cm:");
+            // Store the input value in the array at the current position.
             personData[i][1] = input.nextDouble();
 
             if (personData[i][1] <= 0) {

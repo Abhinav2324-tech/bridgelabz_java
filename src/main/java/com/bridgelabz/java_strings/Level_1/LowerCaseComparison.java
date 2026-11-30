@@ -1,3 +1,7 @@
+/*
+ * Implements the lower case comparison exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_1;
 
 /*
@@ -13,6 +17,7 @@ public class LowerCaseComparison {
 
     public static String convertToLowerCase(String text) {
 
+        // Apply the conversion formula for to lower case.
         String result = "";
 
         for (int i = 0; i < text.length(); i++) {
@@ -37,6 +42,7 @@ public class LowerCaseComparison {
 
         for (int i = 0; i < str1.length(); i++) {
 
+            // Reject the match as soon as the compared characters differ.
             if (str1.charAt(i) != str2.charAt(i)) {
                 return false;
             }
@@ -47,6 +53,7 @@ public class LowerCaseComparison {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

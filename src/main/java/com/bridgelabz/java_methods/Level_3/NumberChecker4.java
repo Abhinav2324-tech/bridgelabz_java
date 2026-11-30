@@ -1,3 +1,7 @@
+/*
+ * Reverses and compares decimal digits to check palindrome and duck number
+ * properties.
+ */
 package com.bridgelabz.java_methods.Level_3;
 /*
  * This program creates a NumberChecker utility class using static methods.
@@ -12,8 +16,10 @@ public class NumberChecker4 {
 
     public static int countDigits(int number) {
 
+        // Remove one decimal digit at a time while counting how many are present.
         int count = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (number != 0) {
             count++;
             number = number / 10;
@@ -24,9 +30,11 @@ public class NumberChecker4 {
 
     public static int[] getDigits(int number) {
 
+        // Extract the decimal digits into an array for later checks.
         int count = countDigits(number);
         int[] digits = new int[count];
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         for (int i = count - 1; i >= 0; i--) {
             digits[i] = number % 10;
             number = number / 10;
@@ -37,6 +45,7 @@ public class NumberChecker4 {
 
     public static int[] reverseDigits(int[] digits) {
 
+        // Copy the digits from the far end of the array to reverse their order.
         int[] reverse = new int[digits.length];
 
         for (int i = 0; i < digits.length; i++) {
@@ -48,6 +57,7 @@ public class NumberChecker4 {
 
     public static boolean compareArrays(int[] array1, int[] array2) {
 
+        // Check that both arrays contain the same values in the same positions.
         if (array1.length != array2.length) {
             return false;
         }
@@ -63,6 +73,7 @@ public class NumberChecker4 {
 
     public static boolean isPalindrome(int[] digits) {
 
+        // Evaluate the conditions together before returning the decision.
         int[] reverse = reverseDigits(digits);
 
         return compareArrays(digits, reverse);
@@ -70,7 +81,9 @@ public class NumberChecker4 {
 
     public static boolean isDuckNumber(int[] digits) {
 
+        // Look for a zero digit inside the supplied number.
         for (int i = 1; i < digits.length; i++) {
+            // Return success immediately when the comparison finds a match.
             if (digits[i] == 0) {
                 return true;
             }
@@ -81,6 +94,7 @@ public class NumberChecker4 {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");

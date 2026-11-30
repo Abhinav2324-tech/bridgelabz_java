@@ -8,11 +8,13 @@ import java.util.Scanner;
  */
 public class NaturalNumber {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         int number;
         System.out.println("Enter the number:");
         number=input.nextInt();
         if(number>0){
+            // Calculate the sum from the values prepared above.
             double sum=number*(number+1)/2.0;
             System.out.println("The sum of "+number+" natural numbers is "+sum);
         }

@@ -1,3 +1,6 @@
+/*
+ * Separates the values in the range into even and odd arrays for display.
+ */
 package com.bridgelabz.java_arrays.Level_1;
 /*
  * This program stores odd and even numbers in separate arrays.
@@ -11,6 +14,7 @@ import java.util.Scanner;
 public class OddEvenArray {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -30,8 +34,10 @@ public class OddEvenArray {
         int oddIndex = 0;
 
 
+        // Use the remainder to identify the values that satisfy the divisibility check.
         for (int i = 1; i <= number; i++) {
 
+            // Handle the even case when division by two leaves no remainder.
             if (i % 2 == 0) {
                 even[evenIndex] = i;
                 evenIndex++;

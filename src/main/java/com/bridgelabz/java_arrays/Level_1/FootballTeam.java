@@ -8,13 +8,17 @@ import java.util.Scanner;
  */
 public class FootballTeam {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double[] heights=new double[11];
         double sum=0;
+        // Read each input value into its corresponding array position.
         for(int i=0;i<heights.length;i++){
             System.out.println("Enter the height of the player "+(i+1));
+            // Store the input value in the array at the current position.
             heights[i]=input.nextDouble();
         }
+        // Add each qualifying value to the running total.
         for(int i=0;i<heights.length;i++){
             sum+=heights[i];
         }

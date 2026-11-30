@@ -32,6 +32,7 @@ public class CommonLettersOfTwoWords {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter two words: ");
             System.out.println("Common letters: " + common(input.next(), input.next()));

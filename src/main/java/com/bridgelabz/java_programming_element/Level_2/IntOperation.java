@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class IntOperation {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter value of a:");

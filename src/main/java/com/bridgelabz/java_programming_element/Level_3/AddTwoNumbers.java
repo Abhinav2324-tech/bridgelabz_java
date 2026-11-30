@@ -7,6 +7,7 @@ import java.util.Scanner;
  */
 public class AddTwoNumbers {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter first number:");
@@ -15,6 +16,7 @@ public class AddTwoNumbers {
         System.out.println("Enter second number:");
         double number2 = input.nextDouble();
 
+        // Calculate the sum from the values prepared above.
         double sum = number1 + number2;
 
         System.out.println("The sum is " + sum);

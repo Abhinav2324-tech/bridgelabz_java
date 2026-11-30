@@ -8,6 +8,7 @@ import java.util.Scanner;
 
 public class RepeatedDigitSum {
     static int reduce(int number) {
+        // Reject the invalid input before it reaches the calculation.
         if (number < 0) {
             throw new IllegalArgumentException("Number must be nonnegative");
         }
@@ -15,6 +16,7 @@ public class RepeatedDigitSum {
         // Each outer pass replaces the current number with one full digit sum.
         while (number >= 10) {
             int sum = 0;
+            // Process the last decimal digit, then divide by ten to move to the next one.
             while (number > 0) {
                 sum += number % 10;
                 number /= 10;
@@ -27,6 +29,7 @@ public class RepeatedDigitSum {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter a nonnegative number: ");
             int result = reduce(input.nextInt());

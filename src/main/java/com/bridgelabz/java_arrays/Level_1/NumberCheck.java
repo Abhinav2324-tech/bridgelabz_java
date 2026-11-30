@@ -8,10 +8,13 @@ import java.util.Scanner;
  */
 public class NumberCheck {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
         int[] nums = new int[5];
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < nums.length; i++) {
             System.out.println("Enter the number " + (i + 1) + " : ");
+            // Store the input value in the array at the current position.
             nums[i] = input.nextInt();
         }
         for (int i = 0; i < nums.length; i++) {

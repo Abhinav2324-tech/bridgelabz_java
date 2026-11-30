@@ -17,6 +17,7 @@ public class NullPointerExceptionDemo {
 
     public static void handleException() {
 
+        // Handle the exception action and pass its result to the caller.
         String text = null;
 
         try {
@@ -29,6 +30,7 @@ public class NullPointerExceptionDemo {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         try {
             generateException();
         }

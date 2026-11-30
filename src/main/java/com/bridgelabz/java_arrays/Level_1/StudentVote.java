@@ -9,10 +9,13 @@ import java.util.Scanner;
  */
 public class StudentVote {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         int[] age=new int[5];
+        // Read each input value into its corresponding array position.
         for(int i=0;i<age.length;i++){
             System.out.println("Enter age of student "+(i+1)+":");
+            // Store the input value in the array at the current position.
             age[i]=input.nextInt();
         }
         for(int i=0;i<age.length;i++){

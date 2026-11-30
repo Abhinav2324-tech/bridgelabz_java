@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class SimpleInterest {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double principal;
         double rate;

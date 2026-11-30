@@ -8,6 +8,7 @@ import java.util.Scanner;
 
 public class TravelTimeMethods {
     static long minutes(double kilometers, double speed) {
+        // Reject non-finite input before applying the calculation.
         if (!Double.isFinite(kilometers) || !Double.isFinite(speed) || kilometers < 0 || speed <= 0) {
             throw new IllegalArgumentException("Enter a nonnegative distance and positive speed");
         }
@@ -20,6 +21,7 @@ public class TravelTimeMethods {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter distance in km and speed in km/h: ");
             long duration = minutes(input.nextDouble(), input.nextDouble());

@@ -28,6 +28,7 @@ public class CharacterTypeTotals {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter a line: ");
             int[] totals = count(input.nextLine());

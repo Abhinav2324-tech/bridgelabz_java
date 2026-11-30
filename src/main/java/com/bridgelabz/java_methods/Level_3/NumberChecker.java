@@ -1,3 +1,7 @@
+/*
+ * Extracts the digits of a number for Armstrong, duck number, and digit-
+ * extreme checks.
+ */
 package com.bridgelabz.java_methods.Level_3;
 /*
  * This program creates a NumberChecker utility class with static methods.
@@ -12,8 +16,10 @@ public class NumberChecker {
 
     public static int countDigits(int number) {
 
+        // Remove one decimal digit at a time while counting how many are present.
         int count = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (number != 0) {
             count++;
             number = number / 10;
@@ -24,9 +30,11 @@ public class NumberChecker {
 
     public static int[] getDigits(int number) {
 
+        // Extract the decimal digits into an array for later checks.
         int count = countDigits(number);
         int[] digits = new int[count];
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         for (int i = count - 1; i >= 0; i--) {
             digits[i] = number % 10;
             number = number / 10;
@@ -37,7 +45,9 @@ public class NumberChecker {
 
     public static boolean isDuckNumber(int[] digits) {
 
+        // Look for a zero digit inside the supplied number.
         for (int i = 1; i < digits.length; i++) {
+            // Return success immediately when the comparison finds a match.
             if (digits[i] == 0) {
                 return true;
             }
@@ -48,6 +58,7 @@ public class NumberChecker {
 
     public static boolean isArmstrong(int number, int[] digits) {
 
+        // Compare the sum of the powered digits with the original number.
         int sum = 0;
         int power = digits.length;
 
@@ -60,6 +71,7 @@ public class NumberChecker {
 
     public static int[] findLargest(int[] digits) {
 
+        // Search the supplied values for the largest.
         int largest = Integer.MIN_VALUE;
         int secondLargest = Integer.MIN_VALUE;
 
@@ -79,6 +91,7 @@ public class NumberChecker {
 
     public static int[] findSmallest(int[] digits) {
 
+        // Search the supplied values for the smallest.
         int smallest = Integer.MAX_VALUE;
         int secondSmallest = Integer.MAX_VALUE;
 
@@ -98,6 +111,7 @@ public class NumberChecker {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");

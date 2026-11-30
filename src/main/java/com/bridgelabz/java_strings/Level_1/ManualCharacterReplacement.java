@@ -18,6 +18,7 @@ public class ManualCharacterReplacement {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter text, the old character and the new character: ");
             String text = input.nextLine();

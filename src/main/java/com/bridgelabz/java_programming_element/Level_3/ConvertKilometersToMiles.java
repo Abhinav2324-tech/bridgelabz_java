@@ -9,11 +9,13 @@ import java.util.Scanner;
  */
 public class ConvertKilometersToMiles {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the distance in kilometers:");
         double kilometers = input.nextDouble();
 
+        // Calculate the miles from the values prepared above.
         double miles = kilometers * 0.621371;
 
         System.out.println("The distance in miles is " + miles);

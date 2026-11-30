@@ -1,3 +1,7 @@
+/*
+ * Implements the string comparison exercise and shows how its operations
+ * process the input.
+ */
 package com.bridgelabz.java_strings.Level_1;
 /*
  * This program compares two strings using the charAt() method.
@@ -17,6 +21,7 @@ public class StringComparison {
 
         for (int i = 0; i < str1.length(); i++) {
 
+            // Reject the match as soon as the compared characters differ.
             if (str1.charAt(i) != str2.charAt(i)) {
                 return false;
             }
@@ -27,6 +32,7 @@ public class StringComparison {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter first string:");

@@ -9,6 +9,7 @@ import java.util.Scanner;
  */
 public class SmallestAndLargest {
     public static int[] findSmallestAndLargest(int number1, int number2, int number3){
+        // Search the supplied values for the smallest and largest.
         int smallest=number1;
         int largest=number1;
         if(number2<smallest)
@@ -25,6 +26,7 @@ public class SmallestAndLargest {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter number1:");
         int number1=input.nextInt();

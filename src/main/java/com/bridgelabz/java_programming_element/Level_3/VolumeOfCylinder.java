@@ -8,6 +8,7 @@ import java.util.Scanner;
  */
 public class VolumeOfCylinder {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the radius:");
@@ -16,6 +17,7 @@ public class VolumeOfCylinder {
         System.out.println("Enter the height:");
         double height = input.nextDouble();
 
+        // Calculate the volume from the values prepared above.
         double volume = Math.PI * radius * radius * height;
 
         System.out.println("The volume of the cylinder is " + volume);

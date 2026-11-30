@@ -1,3 +1,7 @@
+/*
+ * Uses a matrix of marks to calculate and display grades for multiple
+ * students.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program takes marks of students in Physics, Chemistry, and Maths
@@ -11,6 +15,7 @@ import java.util.Scanner;
 public class StudentGrade2D {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter number of students:");
@@ -20,9 +25,11 @@ public class StudentGrade2D {
         double[] percentage = new double[number];
         String[] grade = new String[number];
 
+        // Read each input value into its corresponding array position.
         for (int i = 0; i < number; i++) {
 
             System.out.println("Enter Physics marks of student " + (i + 1) + ":");
+            // Store the input value in the array at the current position.
             marks[i][0] = input.nextInt();
 
             System.out.println("Enter Chemistry marks:");

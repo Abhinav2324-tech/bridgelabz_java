@@ -1,3 +1,7 @@
+/*
+ * Implements the trim string exercise and shows how its operations process
+ * the input.
+ */
 package com.bridgelabz.java_strings.Level_2;
 /*
  * This program removes the leading and trailing spaces from a given string
@@ -12,6 +16,7 @@ public class TrimString {
 
     public static int[] findTrimIndexes(String text) {
 
+        // Walk the string by position to examine each character needed for the result.
         int start = 0;
         int end = text.length() - 1;
 
@@ -28,6 +33,7 @@ public class TrimString {
 
     public static String createSubstring(String text, int start, int end) {
 
+        // Create substring using the current state and supplied values.
         String result = "";
 
         for (int i = start; i < end; i++) {
@@ -44,6 +50,7 @@ public class TrimString {
         }
 
         for (int i = 0; i < str1.length(); i++) {
+            // Reject the match as soon as the compared characters differ.
             if (str1.charAt(i) != str2.charAt(i)) {
                 return false;
             }
@@ -54,6 +61,7 @@ public class TrimString {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter the text:");

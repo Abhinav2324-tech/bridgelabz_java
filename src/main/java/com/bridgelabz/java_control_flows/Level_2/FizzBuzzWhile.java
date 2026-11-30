@@ -9,6 +9,7 @@ import java.util.Scanner;
 public class FizzBuzzWhile {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a positive integer:");
@@ -18,6 +19,7 @@ public class FizzBuzzWhile {
 
             int i = 0;
 
+            // Use the remainder to identify the values that satisfy the divisibility check.
             while (i <= number) {
 
                 if (i % 3 == 0 && i % 5 == 0) {

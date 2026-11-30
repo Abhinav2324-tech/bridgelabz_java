@@ -1,3 +1,6 @@
+/*
+ * Applies the requested arithmetic operation to the supplied numbers.
+ */
 package com.bridgelabz.java_control_flows.Level_3;
 /*
  * This program creates a simple calculator using a switch-case statement.
@@ -11,6 +14,7 @@ import java.util.Scanner;
 public class Calculator {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter first number:");
@@ -22,6 +26,7 @@ public class Calculator {
         System.out.println("Enter operator (+, -, *, /):");
         String op = input.next();
 
+        // Choose the branch that matches the op.
         switch (op) {
 
             case "+":

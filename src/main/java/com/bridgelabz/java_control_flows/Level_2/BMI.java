@@ -10,12 +10,14 @@ import java.util.Scanner;
  */
 public class BMI {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the weight of the person:");
         double weight=input.nextDouble();
         System.out.println("Enter the height of the person in cm:");
         double heightCm=input.nextDouble();
         double heightMetres=heightCm/100.0;
+        // Calculate the bmi from the values prepared above.
         double BMI=weight/(heightMetres*heightMetres);
         String status;
         if(BMI<=18.4)

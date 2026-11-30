@@ -8,6 +8,7 @@ import java.util.Scanner;
 
 public class GradeReportMethods {
     static double average(int first, int second, int third) {
+        // Validate all three marks and divide their total by three.
         int total = 0;
         for (int mark : new int[]{first, second, third}) {
             if (mark < 0 || mark > 100) {
@@ -30,6 +31,7 @@ public class GradeReportMethods {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter three marks: ");
             double result = average(input.nextInt(), input.nextInt(), input.nextInt());

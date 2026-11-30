@@ -7,6 +7,7 @@ import java.util.Scanner;
  */
 public class KmToMiles {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double km;
         double miles;

@@ -1,3 +1,6 @@
+/*
+ * Counts decimal digits by repeatedly removing the final digit.
+ */
 package com.bridgelabz.java_control_flows.Level_3;
 /*
  * This program counts the number of digits in an integer.
@@ -11,6 +14,7 @@ import java.util.Scanner;
 public class CountDigits {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -18,6 +22,7 @@ public class CountDigits {
 
         int count = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (number != 0) {
             number = number / 10;
             count++;

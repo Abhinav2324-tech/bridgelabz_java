@@ -7,6 +7,7 @@ import java.util.Scanner;
  */
 public class Square {
     public static void main(String[] args){
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         double perimeter;
         System.out.println("Enter the perimeter of the square:");

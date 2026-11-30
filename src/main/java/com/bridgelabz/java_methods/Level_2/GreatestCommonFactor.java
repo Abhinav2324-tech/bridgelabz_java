@@ -13,6 +13,7 @@ public class GreatestCommonFactor {
         }
         // Each remainder replaces the smaller part of the problem.
         while (b != 0) {
+            // Use the remainder to find the amount left after making whole groups.
             int remainder = a % b;
             a = b;
             b = remainder;
@@ -25,6 +26,7 @@ public class GreatestCommonFactor {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         try (Scanner input = new Scanner(System.in)) {
             System.out.print("Enter two positive integers: ");
             int a = input.nextInt();

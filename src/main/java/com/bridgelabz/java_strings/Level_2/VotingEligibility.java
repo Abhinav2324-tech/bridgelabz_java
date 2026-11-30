@@ -21,6 +21,7 @@ public class VotingEligibility {
 
     public static String[][] checkVotingEligibility(int[] ages) {
 
+        // Evaluate whether the voting eligibility satisfies the conditions below.
         String[][] result = new String[ages.length][2];
 
         for (int i = 0; i < ages.length; i++) {
@@ -43,6 +44,7 @@ public class VotingEligibility {
 
     public static void displayResult(String[][] result) {
 
+        // Send the selected text and values to the console.
         System.out.println("Age\tCan Vote");
 
         for (int i = 0; i < result.length; i++) {
@@ -52,6 +54,7 @@ public class VotingEligibility {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         int[] ages = generateAges(10);
 
         String[][] result = checkVotingEligibility(ages);

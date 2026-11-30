@@ -1,3 +1,6 @@
+/*
+ * Extracts digits into an array to compare their values.
+ */
 package com.bridgelabz.java_arrays.Level_2;
 /*
  * This program takes a number as input and stores all its digits in an array.
@@ -11,6 +14,7 @@ import java.util.Scanner;
 public class DigitOperations {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a number:");
@@ -20,6 +24,7 @@ public class DigitOperations {
         int[] digits = new int[maxDigit];
         int index = 0;
 
+        // Process the last decimal digit, then divide by ten to move to the next one.
         while (number != 0) {
 
             if (index == maxDigit) {
