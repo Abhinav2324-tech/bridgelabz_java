@@ -11,6 +11,7 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 
 public class UpdateJsonProductStock {
     static String sell(String document, int sold) throws IOException {
+        // Look up the tree used by this operation.
         var mapper = new ObjectMapper();
         var node = mapper.readTree(document);
         if (!(node instanceof ObjectNode product)) {
@@ -26,6 +27,7 @@ public class UpdateJsonProductStock {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         String result = sell("{\"name\":\"Pen\",\"stock\":8,\"price\":10}", 3);
         var product = new ObjectMapper().readTree(result);
         assert product.path("stock").intValue() == 5 && product.path("price").intValue() == 10;

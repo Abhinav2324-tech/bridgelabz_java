@@ -1,9 +1,13 @@
+/*
+ * Writes sample student records and their header to a CSV file.
+ */
 package com.bridgelabz.java_csv;
 import java.io.*;
 
 public class Write{
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         try {
             BufferedWriter bw = new BufferedWriter(
                     new FileWriter("employees.csv")
@@ -32,6 +36,7 @@ public class Write{
             System.out.println("CSV file created successfully");
 
         } catch (IOException e) {
+            // Handle file or stream errors raised by the preceding operation.
             e.printStackTrace();
         }
     }

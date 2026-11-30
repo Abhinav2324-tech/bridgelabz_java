@@ -13,6 +13,7 @@ import java.util.Map;
 
 public class CountJsonOrdersByStatus {
     static Map<String, Integer> count(String document) throws IOException {
+        // Look up the tree used by this operation.
         var orders = new ObjectMapper().readTree(document);
         if (!orders.isArray()) {
             throw new IllegalArgumentException("Expected an order array");
@@ -31,6 +32,7 @@ public class CountJsonOrdersByStatus {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         var result = count("[{\"status\":\"open\"},{\"status\":\"closed\"},{\"status\":\"open\"}]");
         assert result.equals(Map.of("open", 2, "closed", 1));
         System.out.println(result);

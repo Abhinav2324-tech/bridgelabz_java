@@ -9,6 +9,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class JsonContactWithAddress {
     static String label(String document) throws IOException {
+        // Look up the tree used by this operation.
         var contact = new ObjectMapper().readTree(document);
         var name = contact.path("name");
         if (!name.isTextual()) {
@@ -20,6 +21,7 @@ public class JsonContactWithAddress {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         String result = label("{\"name\":\"Anu\",\"address\":{\"city\":\"Pune\"}}");
         assert result.equals("Anu - Pune") && label("{\"name\":\"Ravi\"}").endsWith("City not entered");
         System.out.println(result);

@@ -12,9 +12,11 @@ import java.util.List;
 
 public class CsvPassReportFile {
     static void writeReport(Path input, Path target, int passMark) throws IOException {
+        // Look up the line used by this operation.
         if (Files.exists(target) && Files.isSameFile(input, target)) {
             throw new IllegalArgumentException("Choose a different destination");
         }
+        // Keep the file resource in this block so it is closed when processing ends.
         try (var writer = Files.newBufferedWriter(target)) {
             writer.write("name,marks");
             writer.newLine();
@@ -41,6 +43,7 @@ public class CsvPassReportFile {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Path file = Files.createTempFile("students-", ".csv");
         try {
             Files.writeString(file, "id,name,department,marks\n1,Anu,CS,78\n2,Ravi,EE,49\n3,Mira,CS,92\n4,Dev,EE,65\n");

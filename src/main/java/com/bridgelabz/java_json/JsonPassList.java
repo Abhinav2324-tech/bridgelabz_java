@@ -12,6 +12,7 @@ import java.util.List;
 
 public class JsonPassList {
     static List<String> passing(String document, int passMark) throws IOException {
+        // Look up the tree used by this operation.
         var students = new ObjectMapper().readTree(document);
         if (!students.isArray()) {
             throw new IllegalArgumentException("Expected a JSON array");
@@ -32,6 +33,7 @@ public class JsonPassList {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         var result = passing("[{\"name\":\"Anu\",\"marks\":78},{\"name\":\"Ravi\",\"marks\":49}]", 50);
         assert result.equals(List.of("Anu"));
         System.out.println(result);

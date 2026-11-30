@@ -13,7 +13,9 @@ import java.util.List;
 
 public class CsvStudentsByDepartment {
     static List<String> names(Path file, String department) throws IOException {
+        // Look up the line used by this operation.
         List<String> students = new ArrayList<>();
+        // Keep the file resource in this block so it is closed when processing ends.
         try (var reader = Files.newBufferedReader(file)) {
             reader.readLine();
             String row;
@@ -26,6 +28,7 @@ public class CsvStudentsByDepartment {
                 if (fields.length != 4) {
                     throw new IOException("Expected id,name,department,marks: " + row);
                 }
+                // Use the comparison result to select the matching case.
                 if (fields[2].strip().equalsIgnoreCase(department)) {
                     students.add(fields[1].strip());
                 }
@@ -35,6 +38,7 @@ public class CsvStudentsByDepartment {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Path file = Files.createTempFile("students-", ".csv");
         try {
             Files.writeString(file, "id,name,department,marks\n1,Anu,CS,78\n2,Ravi,EE,49\n3,Mira,CS,92\n4,Dev,EE,65\n");

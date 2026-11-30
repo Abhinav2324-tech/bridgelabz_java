@@ -9,6 +9,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class JsonStudentDetails {
     static String details(String document) throws IOException {
+        // Look up the tree used by this operation.
         var student = new ObjectMapper().readTree(document);
         var name = student.path("name");
         var department = student.path("department");
@@ -21,6 +22,7 @@ public class JsonStudentDetails {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         String result = details("{\"name\":\"Mira\",\"department\":\"CS\",\"marks\":92}");
         assert result.equals("Mira (CS): 92");
         System.out.println(result);

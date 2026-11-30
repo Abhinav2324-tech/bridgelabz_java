@@ -1,3 +1,6 @@
+/*
+ * Demonstrates the intended conversion of a car object to JSON.
+ */
 package com.bridgelabz.java_json;
 class Car {
 
@@ -6,6 +9,7 @@ class Car {
     public int price;
 
     public Car(String brand, String model, int price) {
+        // Store the values needed by the car.
         this.brand = brand;
         this.model = model;
         this.price = price;
@@ -15,6 +19,7 @@ class Car {
 public class Main {
     public static void main(String[] args) throws Exception {
 
+        // Run the sample and display the result at the command line.
         ObjectMapper mapper = new ObjectMapper();
 
         Car car = new Car("Toyota", "Innova", 2500000);
