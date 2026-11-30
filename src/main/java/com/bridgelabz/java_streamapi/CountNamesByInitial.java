@@ -18,6 +18,7 @@ public class CountNamesByInitial {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = count(List.of("Anu", "amit", "Mira", " Ravi ", " "));
         assert result.equals(Map.of('A', 2L, 'M', 1L, 'R', 1L));
         System.out.println(result);

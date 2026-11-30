@@ -1,3 +1,6 @@
+/*
+ * Coordinates a producer and consumer thread using a shared buffer.
+ */
 package com.bridgelabz.java_multithreading;
 
 import java.util.*;
@@ -43,6 +46,7 @@ class Producer implements Runnable {
     private SharedQueue sharedQueue;
 
     public Producer(SharedQueue sharedQueue) {
+        // Store the values needed by the producer.
         this.sharedQueue = sharedQueue;
     }
 
@@ -53,6 +57,7 @@ class Producer implements Runnable {
                 sharedQueue.produce(i);
             }
         } catch (InterruptedException e) {
+            // Restore the interrupted status so calling code can observe the interruption.
             Thread.currentThread().interrupt();
             System.out.println("Producer interrupted");
         }
@@ -64,6 +69,7 @@ class Consumer implements Runnable {
     private SharedQueue sharedQueue;
 
     public Consumer(SharedQueue sharedQueue) {
+        // Store the values needed by the consumer.
         this.sharedQueue = sharedQueue;
     }
 
@@ -74,6 +80,7 @@ class Consumer implements Runnable {
                 sharedQueue.consume();
             }
         } catch (InterruptedException e) {
+            // Restore the interrupted status so calling code can observe the interruption.
             Thread.currentThread().interrupt();
             System.out.println("Consumer interrupted");
         }
@@ -83,6 +90,7 @@ class Consumer implements Runnable {
 public class ProducerConsumer {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         SharedQueue sharedQueue = new SharedQueue();
 
         Thread producer = new Thread(
@@ -93,16 +101,19 @@ public class ProducerConsumer {
                 new Consumer(sharedQueue)
         );
 
+        // Start the worker so its task runs in a separate thread.
         producer.start();
         consumer.start();
 
         try {
+            // Wait for this thread to finish before using its result.
             producer.join();
             consumer.join();
 
             System.out.println("All tasks processed");
 
         } catch (InterruptedException e) {
+            // Restore the interrupted status so calling code can observe the interruption.
             producer.interrupt();
             consumer.interrupt();
             Thread.currentThread().interrupt();

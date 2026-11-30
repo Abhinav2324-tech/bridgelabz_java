@@ -19,6 +19,7 @@ public class FindEligibleCoupon {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var deadline = LocalDate.of(2026, 6, 30);
         var coupon = new Coupon(2500, deadline);
         var coupons = Map.of("SAVE", coupon);

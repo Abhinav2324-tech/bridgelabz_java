@@ -19,6 +19,7 @@ public class ApplyScoreAdjustment {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var marks = List.of(48, 75, 99);
         var result = adjust(marks, mark -> Math.min(100, mark + 5));
         assert result.equals(List.of(53, 80, 100));

@@ -42,6 +42,7 @@ public class TransportPassFactory {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Pass day = create("Daily");
         Pass week = create("weekly");
         assert day.days() == 1 && week.days() == 7 && week.cost() == 250;

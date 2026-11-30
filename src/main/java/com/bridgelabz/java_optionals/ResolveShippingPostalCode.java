@@ -18,6 +18,7 @@ public class ResolveShippingPostalCode {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var profiles = Map.of("C1", new Profile(new Address(" 500001 ")),
                 "C2", new Profile(null), "C3", new Profile(new Address(" ")));
         var result = postalCode(profiles, "C1");

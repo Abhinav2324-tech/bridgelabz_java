@@ -1,3 +1,6 @@
+/*
+ * Applies the requested arithmetic operation to the supplied numbers.
+ */
 package com.bridgelabz.java_tdd;
 
 public class Calculator {
@@ -16,6 +19,7 @@ public class Calculator {
 
     public int divide(int a, int b) {
 
+        // Reject the invalid input before it reaches the calculation.
         if (b == 0) {
             throw new ArithmeticException("Cannot divide by zero");
         }

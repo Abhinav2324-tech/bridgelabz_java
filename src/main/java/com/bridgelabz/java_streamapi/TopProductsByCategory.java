@@ -14,6 +14,7 @@ public class TopProductsByCategory {
     record Sale(String category, String product, long units) {}
 
     static Map<String, List<String>> topProducts(List<Sale> sales, int limit) {
+        // Reject the invalid input before it reaches the calculation.
         if (limit < 0) {
             throw new IllegalArgumentException("Expected a nonnegative limit");
         }
@@ -30,6 +31,7 @@ public class TopProductsByCategory {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var sales = List.of(new Sale("Books", "Atlas", 5), new Sale("Books", "Atlas", 7),
                 new Sale("Books", "Algebra", 12), new Sale("Books", "Biology", 8),
                 new Sale("Games", "Chess", 9));

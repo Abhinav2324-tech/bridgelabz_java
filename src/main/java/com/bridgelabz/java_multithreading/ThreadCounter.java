@@ -1,3 +1,6 @@
+/*
+ * Coordinates two threads so they print odd and even numbers in sequence.
+ */
 package com.bridgelabz.java_multithreading;
 import java.util.*;
 
@@ -7,17 +10,20 @@ class Counter {
     private int limit;
 
     public Counter(int limit) {
+        // Store the values needed by the counter.
         this.limit = limit;
     }
 
     public synchronized void printNumbers(int remainder) {
 
+        // Check whose turn it is before printing and advancing the shared counter.
         while (count <= limit) {
 
             while (count <= limit && count % 2 != remainder) {
                 try {
                     wait();
                 } catch (InterruptedException e) {
+                    // Restore the interrupted status so calling code can observe the interruption.
                     Thread.currentThread().interrupt();
                     notifyAll();
                     return;
@@ -43,6 +49,7 @@ class Counter {
 public class ThreadCounter {
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner sc = new Scanner(System.in);
 
         try {
@@ -64,9 +71,11 @@ public class ThreadCounter {
                     () -> counter.printNumbers(0), "Thread 2"
             );
 
+            // Start the worker so its task runs in a separate thread.
             t1.start();
             t2.start();
 
+            // Wait for this thread to finish before using its result.
             t1.join();
             t2.join();
 
@@ -75,6 +84,7 @@ public class ThreadCounter {
         } catch (InputMismatchException e) {
             System.out.println("Invalid input! Enter an integer.");
         } catch (InterruptedException e) {
+            // Restore the interrupted status so calling code can observe the interruption.
             Thread.currentThread().interrupt();
             System.out.println("Main thread interrupted");
         } finally {

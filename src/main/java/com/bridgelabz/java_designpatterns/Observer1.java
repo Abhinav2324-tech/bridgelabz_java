@@ -1,3 +1,6 @@
+/*
+ * Registers observers and notifies them when the observed object changes.
+ */
 package com.bridgelabz.java_designpatterns;
 import java.util.*;
 
@@ -10,6 +13,7 @@ class Subscriber implements Observer {
     private String name;
 
     public Subscriber(String name) {
+        // Store the values needed by the subscriber.
         this.name = name;
     }
 
@@ -33,6 +37,7 @@ class YouTubeChannel {
 
     public void uploadVideo(String videoName) {
 
+        // Visit each observer in the subscribers.
         for (Observer observer : subscribers) {
             observer.update("New video: " + videoName);
         }
@@ -42,6 +47,7 @@ class YouTubeChannel {
 public class Observer1 {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         YouTubeChannel channel = new YouTubeChannel();
 
         Observer s1 = new Subscriber("Rahul");

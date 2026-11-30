@@ -18,13 +18,16 @@ public class PrintTwoDocuments {
     }
 
     public static void main(String[] args) throws InterruptedException {
+        // Run the sample and display the result at the command line.
         Printer printer = new Printer();
         Runnable report = () -> printer.print("Report", "Title", "Total");
         Runnable memo = () -> printer.print("Memo", "Subject", "Note");
         Thread first = new Thread(report);
         Thread second = new Thread(memo);
+        // Start the worker so its task runs in a separate thread.
         first.start();
         second.start();
+        // Wait for this thread to finish before using its result.
         first.join();
         second.join();
         var lines = printer.output;

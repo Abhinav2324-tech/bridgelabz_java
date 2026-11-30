@@ -1,9 +1,13 @@
+/*
+ * Provides the simple string operations used by the companion unit tests.
+ */
 package com.bridgelabz.java_tdd;
 
 public class StringService {
 
     public String toUpperCase(String text) {
 
+        // Reject the operation when the text is missing.
         if (text == null) {
             throw new IllegalArgumentException("Text cannot be null");
         }
@@ -13,6 +17,7 @@ public class StringService {
 
     public int getLength(String text) {
 
+        // Reject the operation when the text is missing.
         if (text == null) {
             throw new IllegalArgumentException("Text cannot be null");
         }
@@ -22,6 +27,7 @@ public class StringService {
 
     public String reverse(String text) {
 
+        // Reject the operation when the text is missing.
         if (text == null) {
             throw new IllegalArgumentException("Text cannot be null");
         }

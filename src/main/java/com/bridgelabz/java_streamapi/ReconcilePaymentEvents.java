@@ -29,6 +29,7 @@ public class ReconcilePaymentEvents {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var settled = new Payment("p2", "A", 720, 2, Status.SETTLED);
         var events = List.of(new Payment("p1", "A", 500, 3, Status.REVERSED), settled,
                 new Payment("p1", "A", 500, 2, Status.SETTLED), settled,

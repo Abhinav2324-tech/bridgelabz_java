@@ -19,6 +19,7 @@ public class BuildGreetingLabels {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var names = List.of("Anu", "Ravi");
         var formal = label(names, name -> "Hello, " + name + ".");
         var shortForm = label(names, name -> "Hi " + name);

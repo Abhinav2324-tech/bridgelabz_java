@@ -17,6 +17,7 @@ public class PrintNamesWithConsumer {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         List<String> lines = new ArrayList<>();
         show(List.of("Anu", "Mira"), (number, name) -> lines.add(number + ". " + name));
         assert lines.equals(List.of("1. Anu", "2. Mira"));

@@ -10,6 +10,7 @@ public class CountPassingInTwoClasses {
         int passed;
 
         Classroom(int... marks) {
+            // Store the values needed by the classroom.
             this.marks = marks;
         }
 
@@ -24,12 +25,15 @@ public class CountPassingInTwoClasses {
     }
 
     public static void main(String[] args) throws InterruptedException {
+        // Run the sample and display the result at the command line.
         Classroom first = new Classroom(45, 70, 85);
         Classroom second = new Classroom(50, 38, 65, 90);
         Thread roomA = new Thread(first);
         Thread roomB = new Thread(second);
+        // Start the worker so its task runs in a separate thread.
         roomA.start();
         roomB.start();
+        // Wait for this thread to finish before using its result.
         roomA.join();
         roomB.join();
         assert first.passed == 2 && second.passed == 3;

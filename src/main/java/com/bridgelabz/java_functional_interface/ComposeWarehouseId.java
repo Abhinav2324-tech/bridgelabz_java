@@ -18,6 +18,7 @@ public class ComposeWarehouseId {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var formatter = keyFormatter();
         var result = formatter.apply("  west   shelf  7 ");
         assert result.equals("WEST-SHELF-7");

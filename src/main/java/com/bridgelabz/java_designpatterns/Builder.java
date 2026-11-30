@@ -1,3 +1,6 @@
+/*
+ * Builds an object step by step with a separate builder.
+ */
 package com.bridgelabz.java_designpatterns;
 class User {
 
@@ -6,12 +9,14 @@ class User {
     private String email;
 
     private User(Builder builder) {
+        // Store the values needed by the user.
         this.name = builder.name;
         this.age = builder.age;
         this.email = builder.email;
     }
 
     public void display() {
+        // Print the fields that describe the current object.
         System.out.println(name + " " + age + " " + email);
     }
 
@@ -45,6 +50,7 @@ class User {
 public class Builder {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         User user = new User.Builder()
                 .setName("Rahul")
                 .setAge(21)

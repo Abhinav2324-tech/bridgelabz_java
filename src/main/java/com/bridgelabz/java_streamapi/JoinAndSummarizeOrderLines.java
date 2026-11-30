@@ -31,6 +31,7 @@ public class JoinAndSummarizeOrderLines {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var orders = List.of(new Order("North", List.of(new Line("P1", 3), new Line("X", 1))),
                 new Order("North", List.of(new Line("X", 2), new Line("P2", 2))),
                 new Order("South", List.of()));

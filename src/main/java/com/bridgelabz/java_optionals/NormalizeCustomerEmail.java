@@ -18,6 +18,7 @@ public class NormalizeCustomerEmail {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = preferredEmail(null, "  ", "bad address", "  Learner@Example.org ", "other@example.org");
         assert result.equals("learner@example.org");
         assert preferredEmail().equals("email unavailable");

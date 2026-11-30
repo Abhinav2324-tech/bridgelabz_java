@@ -26,6 +26,7 @@ public class RouteTemperatureReadings {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = hotSensors(List.of(new Reading("C", 41), new Reading("B", 29),
                 new Reading("A", 40), new Reading("C", 45)), 40);
         assert result.equals(List.of("A", "C"));

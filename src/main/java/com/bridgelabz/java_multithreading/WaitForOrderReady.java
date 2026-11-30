@@ -20,6 +20,7 @@ public class WaitForOrderReady {
     }
 
     public static void main(String[] args) throws InterruptedException {
+        // Run the sample and display the result at the command line.
         var order = new WaitForOrderReady();
         boolean[] collected = {false};
         Thread customer = new Thread(() -> {
@@ -27,12 +28,15 @@ public class WaitForOrderReady {
                 order.waitUntilReady();
                 collected[0] = true;
             } catch (InterruptedException interrupted) {
+                // Restore the interrupted status so calling code can observe the interruption.
                 Thread.currentThread().interrupt();
             }
         });
         Thread kitchen = new Thread(order::markReady);
+        // Start the worker so its task runs in a separate thread.
         customer.start();
         kitchen.start();
+        // Wait for this thread to finish before using its result.
         kitchen.join();
         customer.join();
         assert collected[0];

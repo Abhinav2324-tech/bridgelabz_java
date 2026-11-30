@@ -10,6 +10,7 @@ import java.util.Set;
 
 public class AddBusinessDays {
     static LocalDate deadline(LocalDate start, int days, Set<LocalDate> holidays) {
+        // Reject the invalid input before it reaches the calculation.
         if (days < 0) {
             throw new IllegalArgumentException("Expected a nonnegative business-day count");
         }
@@ -27,6 +28,7 @@ public class AddBusinessDays {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var friday = LocalDate.of(2026, 5, 29);
         var holidays = Set.of(LocalDate.of(2026, 6, 1));
         var result = deadline(friday, 2, holidays);

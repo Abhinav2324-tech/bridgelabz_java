@@ -15,10 +15,12 @@ public class ComposeUsernameValidation {
 
         // and short-circuits when an earlier rule fails, while negate excludes reserved names.
         var accepted = lengthIsValid.and(formatIsValid).and(isReserved.negate());
+        // Collect the processed values into the list returned by this operation.
         return candidates.stream().filter(accepted).toList();
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = validNames(List.of("a", "root", "ravi_2", "Asha", "maya9", "_team", "admin"));
         assert result.equals(List.of("ravi_2", "maya9"));
         System.out.println(result);

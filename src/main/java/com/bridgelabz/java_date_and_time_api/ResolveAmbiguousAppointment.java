@@ -12,7 +12,9 @@ import java.util.Optional;
 
 public class ResolveAmbiguousAppointment {
     static Optional<ZonedDateTime> schedule(LocalDateTime local, ZoneId zone, boolean preferLater) {
+        // Look up the valid offsets used by this operation.
         var offsets = zone.getRules().getValidOffsets(local);
+        // Handle the offsets empty-value check before processing the input.
         if (offsets.isEmpty()) {
             return Optional.empty();
         }
@@ -23,6 +25,7 @@ public class ResolveAmbiguousAppointment {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var zone = ZoneId.of("America/New_York");
         var repeated = LocalDateTime.of(2026, 11, 1, 1, 30);
         var result = schedule(repeated, zone, true).orElseThrow();

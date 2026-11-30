@@ -16,6 +16,7 @@ public class CompareShiftAcrossDaylightSaving {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var zone = ZoneId.of("America/New_York");
         var springStart = LocalDateTime.of(2026, 3, 7, 22, 0).atZone(zone);
         var springEnd = LocalDateTime.of(2026, 3, 8, 6, 0).atZone(zone);

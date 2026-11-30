@@ -13,6 +13,7 @@ public class SortProductsByPriceStream {
         final int price;
 
         Product(String name, int price) {
+            // Store the values needed by the product.
             this.name = name;
             this.price = price;
         }
@@ -27,6 +28,7 @@ public class SortProductsByPriceStream {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = affordable(List.of(new Product("Ruler", 30), new Product("Pen", 30),
                 new Product("Bag", 200), new Product("Eraser", 20)), 50);
         assert result.equals(List.of("Eraser", "Pen", "Ruler"));

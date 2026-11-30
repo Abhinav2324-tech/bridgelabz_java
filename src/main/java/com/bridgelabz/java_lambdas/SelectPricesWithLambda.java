@@ -21,6 +21,7 @@ public class SelectPricesWithLambda {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = select(List.of(50, 100, 200, 220, 300), price -> price >= 100 && price <= 220);
         assert result.equals(List.of(100, 200, 220));
         System.out.println(result);

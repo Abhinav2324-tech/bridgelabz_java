@@ -1,3 +1,7 @@
+/*
+ * Uses lambdas to supply different arithmetic operations through one
+ * interface.
+ */
 package com.bridgelabz.java_lambdas;
 
 @FunctionalInterface
@@ -8,6 +12,7 @@ interface Calculator {
 public class Operation {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Calculator add = (a, b) -> a + b;
         Calculator sub = (a, b) -> a - b;
         Calculator mul = (a, b) -> a * b;

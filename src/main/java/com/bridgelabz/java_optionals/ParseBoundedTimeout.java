@@ -8,6 +8,7 @@ import java.util.Optional;
 
 public class ParseBoundedTimeout {
     static Optional<Integer> parseInteger(String text) {
+        // Parse int using the supplied values.
         try {
             return Optional.of(Integer.parseInt(text));
         } catch (NumberFormatException exception) {
@@ -23,6 +24,7 @@ public class ParseBoundedTimeout {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = timeoutSeconds(" 90 ");
         assert result.orElseThrow() == 90;
         assert timeoutSeconds("9999999999999").isEmpty();

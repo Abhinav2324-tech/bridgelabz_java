@@ -15,6 +15,7 @@ public class ChooseCachedQuote {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var calls = new AtomicInteger();
         IntSupplier freshQuote = () -> {
             calls.incrementAndGet();

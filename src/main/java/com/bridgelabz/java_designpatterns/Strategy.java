@@ -1,3 +1,6 @@
+/*
+ * Selects a payment behavior at runtime using a common strategy interface.
+ */
 package com.bridgelabz.java_designpatterns;
 
 interface PaymentStrategy {
@@ -35,6 +38,7 @@ class ShoppingCart {
 public class Strategy {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         ShoppingCart cart = new ShoppingCart();
 
         cart.setPaymentStrategy(new CreditCardPayment());

@@ -23,6 +23,7 @@ public class KeepBestShipment {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var best = new Estimate("A", 24, 700);
         var other = new Estimate("B", 12, 300);
         var result = cheapestFastest(List.of(new Estimate("A", 36, 500),

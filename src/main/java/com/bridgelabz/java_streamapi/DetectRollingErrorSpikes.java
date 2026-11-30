@@ -16,6 +16,7 @@ public class DetectRollingErrorSpikes {
             throw new IllegalArgumentException("Expected nonnegative timestamps and positive window and threshold");
         }
 
+        // Collect the processed values into the list returned by this operation.
         var ordered = requests.stream().sorted(Comparator.comparingLong(Request::second)).toList();
         int[] prefix = new int[ordered.size() + 1];
         boolean[] crossesThreshold = new boolean[ordered.size()];
@@ -33,12 +34,14 @@ public class DetectRollingErrorSpikes {
             crossesThreshold[right] = previousErrors < limit && currentErrors >= limit;
         }
 
+        // Collect the processed values into the list returned by this operation.
         return IntStream.range(0, ordered.size())
                 .filter(index -> crossesThreshold[index])
                 .mapToObj(index -> ordered.get(index).second()).toList();
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var requests = List.of(new Request(21, true), new Request(1, true), new Request(2, true),
                 new Request(11, false), new Request(20, true), new Request(22, true));
         var result = spikes(requests, 5, 2);

@@ -30,6 +30,7 @@ public class RetryCheckedOperation {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         var calls = new AtomicInteger();
         var result = retry(3, () -> {
             if (calls.incrementAndGet() < 3) {
@@ -42,6 +43,7 @@ public class RetryCheckedOperation {
             retry(1, () -> { throw new IOException("Still unavailable"); });
             throw new AssertionError("Expected the final IOException");
         } catch (IOException exception) {
+            // Handle file or stream errors raised by the preceding operation.
             assert exception.getMessage().equals("Still unavailable");
         }
         System.out.println(result);

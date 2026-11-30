@@ -13,6 +13,7 @@ public class FanOutOrderEvents {
     record Event(String orderId, String status) {}
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var auditLog = new ArrayList<String>();
         var statusCounts = new HashMap<String, Integer>();
         Consumer<Event> audit = event -> auditLog.add(event.orderId() + " " + event.status());

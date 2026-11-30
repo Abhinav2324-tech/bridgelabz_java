@@ -13,6 +13,7 @@ public class SumOrdersOverMinimum {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         long result = total(List.of(50, 120, 180, 100, 90), 100);
         assert result == 400 && total(List.of(50, 90), 100) == 0;
         System.out.println("Eligible total: " + result);

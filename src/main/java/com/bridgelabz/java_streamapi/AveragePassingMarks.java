@@ -14,6 +14,7 @@ public class AveragePassingMarks {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         double result = average(List.of(40, 50, 70, 90), 50);
         assert result == 70 && average(List.of(40), 50) == 0;
         System.out.println("Average passing mark: " + result);

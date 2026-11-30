@@ -25,6 +25,7 @@ public class RegisterShippingPolicy {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         ShippingPolicy byItem = (subtotal, items) -> 199L + 35L * items;
         var policy = byItem.freeFrom(5000);
         var result = quote(policy, 4500, 3);

@@ -17,6 +17,7 @@ public class BuildInvoiceLine {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var formatter = invoiceLine();
         var result = formatter.apply(349L, 3);
         assert result.equals("1047 cents");

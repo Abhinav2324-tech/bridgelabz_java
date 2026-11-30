@@ -20,6 +20,7 @@ public class GroupEventsByLocalDate {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var before = Instant.parse("2026-08-19T18:29:59Z");
         var midnight = Instant.parse("2026-08-19T18:30:00Z");
         var after = midnight.plusSeconds(1);

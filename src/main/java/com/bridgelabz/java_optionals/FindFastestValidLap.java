@@ -17,6 +17,7 @@ public class FindFastestValidLap {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = fastest(List.of(new Lap(90500, false), new Lap(87000, true),
                 new Lap(89000, false), new Lap(0, false)));
         assert result.orElseThrow() == 89000;

@@ -14,6 +14,7 @@ public class DistinctWordLengths {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = lengths(List.of(" book ", "pen", "  ", "bag", "paper"));
         assert result.equals(List.of(3, 4, 5));
         System.out.println(result);

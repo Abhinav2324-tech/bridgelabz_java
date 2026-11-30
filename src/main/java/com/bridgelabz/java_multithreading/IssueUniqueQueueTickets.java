@@ -13,6 +13,7 @@ public class IssueUniqueQueueTickets {
     }
 
     public static void main(String[] args) throws InterruptedException {
+        // Run the sample and display the result at the command line.
         var counter = new IssueUniqueQueueTickets();
         int[][] issued = new int[2][3];
         Thread first = new Thread(() -> {
@@ -25,12 +26,16 @@ public class IssueUniqueQueueTickets {
                 issued[1][index] = counter.issue();
             }
         });
+        // Start the worker so its task runs in a separate thread.
         first.start();
         second.start();
+        // Wait for this thread to finish before using its result.
         first.join();
         second.join();
         var unique = new java.util.HashSet<Integer>();
+        // Visit each tickets in the issued.
         for (int[] tickets : issued) {
+            // Visit each ticket in the tickets.
             for (int ticket : tickets) {
                 unique.add(ticket);
             }

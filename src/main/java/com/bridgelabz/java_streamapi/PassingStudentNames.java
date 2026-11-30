@@ -12,6 +12,7 @@ public class PassingStudentNames {
         final int mark;
 
         Student(String name, int mark) {
+            // Store the values needed by the student.
             this.name = name;
             this.mark = mark;
         }
@@ -24,6 +25,7 @@ public class PassingStudentNames {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = passing(List.of(new Student("Ravi", 80), new Student("Anu", 50), new Student("Mira", 49)), 50);
         assert result.equals(List.of("Anu", "Ravi"));
         System.out.println(result);

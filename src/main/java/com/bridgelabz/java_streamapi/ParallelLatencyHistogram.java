@@ -11,6 +11,7 @@ import java.util.stream.Stream;
 
 public class ParallelLatencyHistogram {
     static Collector<Integer, TreeMap<Integer, Long>, OptionalInt> percentile95() {
+        // Look up the value used by this operation.
         return Collector.of(TreeMap::new,
                 (counts, latency) -> counts.merge(latency, 1L, Long::sum),
                 (left, right) -> {
@@ -34,8 +35,10 @@ public class ParallelLatencyHistogram {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var latencies = Stream.concat(Stream.generate(() -> 45).limit(95),
                 Stream.generate(() -> 500).limit(5)).toList();
+        // Collect the processed values into the list returned by this operation.
         var result = latencies.parallelStream().collect(percentile95());
         assert result.orElseThrow() == 45;
         assert result.equals(latencies.stream().collect(percentile95()));

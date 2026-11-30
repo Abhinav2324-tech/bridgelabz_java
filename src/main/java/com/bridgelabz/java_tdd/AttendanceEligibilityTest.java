@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Assertions;
 
 public class AttendanceEligibilityTest {
     static boolean eligible(int attended, int classes) {
+        // Exercise eligible and check the expected outcome.
         if (classes <= 0 || attended < 0 || attended > classes) {
             throw new IllegalArgumentException("Invalid attendance counts");
         }
@@ -18,6 +19,7 @@ public class AttendanceEligibilityTest {
 
     @Test
     void distinguishesTheBoundary() {
+        // Exercise distinguishes the boundary and check the expected outcome.
         Assertions.assertTrue(eligible(15, 20));
         Assertions.assertFalse(eligible(14, 20));
         Assertions.assertTrue(eligible(20, 20));
@@ -25,6 +27,7 @@ public class AttendanceEligibilityTest {
 
     @Test
     void rejectsInvalidCounts() {
+        // Check that the code rejects invalid counts.
         Assertions.assertThrows(IllegalArgumentException.class, () -> eligible(5, 0));
         Assertions.assertThrows(IllegalArgumentException.class, () -> eligible(8, 7));
     }

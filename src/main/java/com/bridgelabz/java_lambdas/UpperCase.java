@@ -1,3 +1,6 @@
+/*
+ * Uses a lambda to convert a list of names to uppercase.
+ */
 package com.bridgelabz.java_lambdas;
 
 import java.util.function.Function;
@@ -5,6 +8,7 @@ import java.util.function.Function;
 public class UpperCase {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Function<String, String> uppercase =
                 str -> str.toUpperCase();
 

@@ -22,6 +22,7 @@ public class DeliveryFeeStrategy {
     }
 
     static long quote(int subtotal, DeliveryFee method) {
+        // Reject the invalid input before it reaches the calculation.
         if (subtotal < 0) {
             throw new IllegalArgumentException("Invalid subtotal");
         }
@@ -30,6 +31,7 @@ public class DeliveryFeeStrategy {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         long standard = quote(600, new Standard());
         long express = quote(600, new Express());
         assert standard == 600 && express == 675;

@@ -16,6 +16,7 @@ public class RequireRegisteredDevice {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var registry = Map.of("D1", "gateway-1");
         var result = hostname(registry, "D1");
         assert result.equals("gateway-1");

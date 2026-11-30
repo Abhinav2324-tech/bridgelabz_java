@@ -19,6 +19,7 @@ public class SortNamesByLength {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var names = sort(List.of("Mira", "Anu", "Ravi", "Jo"));
         assert names.equals(List.of("Jo", "Anu", "Mira", "Ravi"));
         System.out.println(names);

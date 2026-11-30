@@ -16,6 +16,7 @@ public class ApplyScoreAdjustments {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         IntUnaryOperator bonus = score -> Math.addExact(score, 8);
         IntUnaryOperator penalty = score -> Math.subtractExact(score, 3);
         var result = adjust(new int[] {-30, 62, 99}, bonus.andThen(penalty));

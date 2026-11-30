@@ -21,6 +21,7 @@ public class ResolveWarehouseStock {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = findStock("A", Map.of("A", 0), () -> Map.of("A", 12),
                 () -> { throw new AssertionError("Supplier should not be queried"); });
         assert result.orElseThrow() == 12;

@@ -1,3 +1,6 @@
+/*
+ * Uses a factory to choose and create a concrete implementation.
+ */
 package com.bridgelabz.java_designpatterns;
 interface Notification {
     void send();
@@ -35,6 +38,7 @@ class SMSFactory extends NotificationFactory {
 public class Factory {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         NotificationFactory factory = new EmailFactory();
 
         Notification notification = factory.createNotification();

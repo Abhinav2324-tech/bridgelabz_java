@@ -17,6 +17,7 @@ public class AssembleVerifiedContact {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var emails = Map.of("A", "a@example.org", "B", "b@example.org");
         var phones = Map.of("A", "+919876543210", "C", "+919876543211");
         var result = contact("A", emails, phones);
