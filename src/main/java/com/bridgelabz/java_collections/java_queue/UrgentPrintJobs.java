@@ -26,6 +26,7 @@ public class UrgentPrintJobs {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var printer = new UrgentPrintJobs();
         printer.add("Notes", false);
         printer.add("Report", true);

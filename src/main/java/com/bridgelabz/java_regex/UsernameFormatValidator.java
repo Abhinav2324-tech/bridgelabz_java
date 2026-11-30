@@ -16,6 +16,7 @@ public class UsernameFormatValidator {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         assert valid("Anu_21") && !valid("1Anu_21");
         System.out.println("Anu_21" + ": " + valid("Anu_21"));
         System.out.println("1Anu_21" + ": " + valid("1Anu_21"));

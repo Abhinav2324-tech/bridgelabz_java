@@ -24,6 +24,7 @@ public class AlternateCounterQueues {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Queue<String> first = new ArrayDeque<>(List.of("A1", "A2", "A3"));
         Queue<String> second = new ArrayDeque<>(List.of("B1", "B2"));
         var result = combine(first, second);

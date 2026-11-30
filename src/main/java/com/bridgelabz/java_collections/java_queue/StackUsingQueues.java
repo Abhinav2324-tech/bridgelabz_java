@@ -1,3 +1,6 @@
+/*
+ * Implements last-in, first-out stack operations with queues.
+ */
 package com.bridgelabz.java_collections.java_queue;
 import java.util.LinkedList;
 import java.util.Queue;
@@ -25,6 +28,7 @@ class StackUsingQueues {
 
     public int pop() {
 
+        // Handle the q1 empty-value check before processing the input.
         if (q1.isEmpty()) {
             System.out.println("Stack is empty");
             return -1;
@@ -35,6 +39,7 @@ class StackUsingQueues {
 
     public int top() {
 
+        // Handle the q1 empty-value check before processing the input.
         if (q1.isEmpty()) {
             System.out.println("Stack is empty");
             return -1;
@@ -48,6 +53,7 @@ public class Main {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         StackUsingQueues stack = new StackUsingQueues();
 
         stack.push(1);

@@ -10,8 +10,10 @@ import java.nio.file.Path;
 
 public class CountFileLinesAndWords {
     static int[] count(Path path) throws IOException {
+        // Look up the line used by this operation.
         int lines = 0;
         int words = 0;
+        // Keep the file resource in this block so it is closed when processing ends.
         try (var reader = Files.newBufferedReader(path)) {
             String line;
             // Process one line at a time without keeping the whole file in memory.
@@ -26,6 +28,7 @@ public class CountFileLinesAndWords {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Path sample = Files.createTempFile("exercise-", ".txt");
         try {
             Files.writeString(sample, "One two\n\nThree four five\n");

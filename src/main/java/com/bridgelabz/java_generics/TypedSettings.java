@@ -13,6 +13,7 @@ import java.util.function.Predicate;
 public class TypedSettings {
     public record Key<T>(String name, Class<T> type, T defaultValue, Predicate<? super T> validator) {
         public Key {
+            // Store the values needed by the key.
             Objects.requireNonNull(name);
             Objects.requireNonNull(type);
             Objects.requireNonNull(validator);
@@ -39,6 +40,7 @@ public class TypedSettings {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Key<Integer> retryLimit = new Key<>("retries", Integer.class, 3, limit -> limit >= 0);
         Key<String> retryLabel = new Key<>("retries", String.class, "default", label -> !label.isBlank());
         TypedSettings settings = new TypedSettings();

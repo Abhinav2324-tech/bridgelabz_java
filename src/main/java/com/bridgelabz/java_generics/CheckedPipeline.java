@@ -19,6 +19,7 @@ public class CheckedPipeline {
     }
 
     private static Integer readPort(String input) throws IOException {
+        // Parse int using the supplied values.
         try {
             int port = Integer.parseInt(input);
             if (port < 1 || port > 65535) {
@@ -32,6 +33,7 @@ public class CheckedPipeline {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Stage<String, String, IOException> trim = String::trim;
         Stage<Number, StringBuilder, IOException> address = port -> new StringBuilder("localhost:").append(port);
         Stage<String, CharSequence, IOException> endpoint = trim.then(CheckedPipeline::readPort).then(address);
@@ -42,6 +44,7 @@ public class CheckedPipeline {
             endpoint.apply(" invalid ");
             throw new AssertionError("Expected an IOException from the port parser");
         } catch (IOException expected) {
+            // Handle file or stream errors raised by the preceding operation.
             assert expected.getCause() instanceof NumberFormatException;
         }
         System.out.println(result);

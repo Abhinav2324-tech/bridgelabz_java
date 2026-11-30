@@ -22,6 +22,7 @@ public class FindOrderNumbers {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = find("ORD-10004 and ORD-10005; skip ORD-100055");
         assert result.equals(List.of("ORD-10004", "ORD-10005"));
         System.out.println(result);

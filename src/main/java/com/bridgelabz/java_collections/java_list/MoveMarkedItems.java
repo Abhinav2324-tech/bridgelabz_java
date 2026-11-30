@@ -24,6 +24,7 @@ public class MoveMarkedItems {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = reorder(List.of(4, -2, 0, -1, 8));
         assert result.equals(List.of(4, 0, 8, -2, -1));
         System.out.println(result);

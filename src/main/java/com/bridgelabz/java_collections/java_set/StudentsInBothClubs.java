@@ -23,6 +23,7 @@ public class StudentsInBothClubs {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = common(List.of("Anu", "Ravi", "Anu", "Mira"), List.of("Mira", "Anu"));
         assert List.copyOf(result).equals(List.of("Anu", "Mira"));
         System.out.println(result);

@@ -1,3 +1,6 @@
+/*
+ * Demonstrates handling exceptions in nested try blocks.
+ */
 package com.bridgelabz.java_exceptions;
 
 import java.util.Scanner;
@@ -6,6 +9,7 @@ public class Nested {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         int[] arr = {10, 20, 30, 40, 50};

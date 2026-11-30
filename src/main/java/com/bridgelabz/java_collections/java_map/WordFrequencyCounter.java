@@ -1,3 +1,6 @@
+/*
+ * Counts how often each word occurs using a map.
+ */
 package com.bridgelabz.java_collections.java_map;
 import java.util.HashMap;
 import java.util.Map;
@@ -6,6 +9,7 @@ public class WordFrequencyCounter {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         String text = "Hello world, hello Java!";
 
         // Convert to lowercase
@@ -19,6 +23,7 @@ public class WordFrequencyCounter {
 
         Map<String, Integer> map = new HashMap<>();
 
+        // Visit each word in the words.
         for (String word : words) {
 
             if (map.containsKey(word)) {

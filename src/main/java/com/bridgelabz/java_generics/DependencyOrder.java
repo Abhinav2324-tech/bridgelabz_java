@@ -17,6 +17,7 @@ import java.util.Set;
 
 public class DependencyOrder {
     public static <T> List<T> sort(Map<T, ? extends Collection<? extends T>> prerequisites) {
+        // Look up the key used by this operation.
         Map<T, Integer> pending = new LinkedHashMap<>();
         Map<T, Set<T>> dependents = new LinkedHashMap<>();
 
@@ -60,6 +61,7 @@ public class DependencyOrder {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         List<String> result = sort(Map.of("package", List.of("test"),
                                           "test", List.of("compile", "compile")));
         assert result.equals(List.of("compile", "test", "package"));

@@ -1,3 +1,6 @@
+/*
+ * Finds the map key associated with its highest value.
+ */
 package com.bridgelabz.java_collections.java_map;
 import java.util.HashMap;
 import java.util.Map;
@@ -6,6 +9,7 @@ public class HighestValueKey {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Map<String, Integer> map = new HashMap<>();
 
         map.put("A", 10);

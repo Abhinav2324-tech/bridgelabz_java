@@ -21,6 +21,7 @@ public class GenericHashJoin {
             Iterable<? extends L> left, Iterable<? extends R> right,
             Function<? super L, ? extends K> leftKey, Function<? super R, ? extends K> rightKey,
             BiFunction<? super L, ? super R, ? extends O> project) {
+        // Look up the or default used by this operation.
         Map<K, List<R>> rightIndex = new HashMap<>();
         // Keep each key's right-side rows in their original order.
         for (R row : right) {
@@ -38,6 +39,7 @@ public class GenericHashJoin {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         List<Member> members = List.of(new Member(2, "Mira"), new Member(1, "Dev"), new Member(3, "Ira"));
         List<Loan> loans = List.of(new Loan(1, "Networks"), new Loan(2, "Java"), new Loan(2, "Algorithms"));
         List<String> result = join(members, loans, Member::id, Loan::memberId,

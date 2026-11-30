@@ -1,3 +1,6 @@
+/*
+ * Demonstrates when a finally block runs around exception handling.
+ */
 package com.bridgelabz.java_exceptions;
 
 import java.util.Scanner;
@@ -10,6 +13,7 @@ public class Finally {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         try {

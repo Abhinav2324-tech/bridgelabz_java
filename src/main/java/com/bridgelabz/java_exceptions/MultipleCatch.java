@@ -1,3 +1,7 @@
+/*
+ * Uses separate handlers for different exceptions that can arise in one
+ * operation.
+ */
 package com.bridgelabz.java_exceptions;
 
 public class MultipleCatch {
@@ -8,6 +12,7 @@ public class MultipleCatch {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         int[] arr = {10, 20, 30, 40, 50};
         int index = 7;
 

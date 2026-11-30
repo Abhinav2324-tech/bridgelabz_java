@@ -10,6 +10,7 @@ import java.util.List;
 
 public class ServiceCounterQueue {
     static Queue<String> serve(Queue<String> waiting, int limit) {
+        // Reject the invalid input before it reaches the calculation.
         if (limit < 0) {
             throw new IllegalArgumentException("Limit must be nonnegative");
         }
@@ -22,6 +23,7 @@ public class ServiceCounterQueue {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Queue<String> waiting = new ArrayDeque<>(List.of("Anu", "Ravi", "Mira"));
         Queue<String> served = serve(waiting, 2);
         assert List.copyOf(served).equals(List.of("Anu", "Ravi")) && waiting.element().equals("Mira");

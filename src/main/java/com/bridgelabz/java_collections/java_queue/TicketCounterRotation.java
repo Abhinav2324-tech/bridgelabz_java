@@ -10,9 +10,11 @@ import java.util.List;
 
 public class TicketCounterRotation {
     static void rotate(Queue<Integer> tickets, int moves) {
+        // Reject the invalid input before it reaches the calculation.
         if (moves < 0) {
             throw new IllegalArgumentException("Moves must be nonnegative");
         }
+        // Handle the tickets empty-value check before processing the input.
         if (tickets.isEmpty()) {
             return;
         }
@@ -24,6 +26,7 @@ public class TicketCounterRotation {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Queue<Integer> tickets = new ArrayDeque<>(List.of(10, 11, 12, 13));
         rotate(tickets, 6);
         assert List.copyOf(tickets).equals(List.of(12, 13, 10, 11));

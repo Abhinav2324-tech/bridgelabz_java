@@ -1,3 +1,6 @@
+/*
+ * Demonstrates writing text to a file.
+ */
 package com.bridgelabz.java_inputoutput;
 
 import java.io.*;
@@ -9,6 +12,7 @@ public class FileWriter {
 
     public static void main(String[] args) throws IOException {
 
+        // Run the sample and display the result at the command line.
         FileWriter fw = new FileWriter("student.txt");
 
         fw.write("Name: Rahul\n");

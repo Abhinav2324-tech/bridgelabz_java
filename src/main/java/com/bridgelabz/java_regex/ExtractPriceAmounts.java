@@ -22,6 +22,7 @@ public class ExtractPriceAmounts {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = amounts("Pen Rs. 25.50 and notebook Rs. 80");
         assert result.equals(List.of("25.50", "80"));
         System.out.println(result);

@@ -27,6 +27,7 @@ public class GroupReduce {
             Function<? super T, ? extends V> valueOf,
             BiFunction<? super V, ? super V, ? extends V> combine) {
         Map<K, V> totals = new LinkedHashMap<>();
+        // Visit each item in the items.
         for (T item : items) {
             // Aggregate in input order so reducers may depend on encounter order.
             K key = keyOf.apply(item);
@@ -37,6 +38,7 @@ public class GroupReduce {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         List<Sale> sales = List.of(new OnlineSale("West", 4), new StoreSale("East", 2),
                                    new StoreSale("West", 3));
         Map<String, Integer> result = reduce(sales, Sale::region, Sale::units, Integer::sum);

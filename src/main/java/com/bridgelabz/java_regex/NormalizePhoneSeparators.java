@@ -15,6 +15,7 @@ public class NormalizePhoneSeparators {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         String result = normalize("98765- 43210");
         assert result.equals("9876543210");
         System.out.println(result);

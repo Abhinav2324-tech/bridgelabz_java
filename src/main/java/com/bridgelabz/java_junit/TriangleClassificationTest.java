@@ -21,6 +21,7 @@ public class TriangleClassificationTest {
 
     @Test
     void classifiesValidTriangles() {
+        // Exercise classifies valid triangles and check the expected outcome.
         Assertions.assertEquals("Equilateral", type(4, 4, 4));
         Assertions.assertEquals("Isosceles", type(5, 5, 3));
         Assertions.assertEquals("Scalene", type(3, 4, 5));
@@ -28,6 +29,7 @@ public class TriangleClassificationTest {
 
     @Test
     void rejectsSidesThatCannotFormATriangle() {
+        // Check that the code rejects sides that cannot form a triangle.
         Assertions.assertEquals("Invalid", type(1, 2, 3));
         Assertions.assertEquals("Invalid", type(-1, 2, 2));
     }

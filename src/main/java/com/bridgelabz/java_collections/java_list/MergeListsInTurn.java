@@ -23,6 +23,7 @@ public class MergeListsInTurn {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var result = merge(List.of("pen", "book", "bag"), List.of("red", "blue"));
         assert result.equals(List.of("pen", "red", "book", "blue", "bag"));
         System.out.println(result);

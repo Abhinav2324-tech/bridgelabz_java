@@ -10,6 +10,7 @@ import java.util.Map;
 
 public class ClassMarksByName {
     static Map<String, Integer> passing(Map<String, Integer> marks, int threshold) {
+        // Look up the value used by this operation.
         Map<String, Integer> selected = new LinkedHashMap<>();
         // Copy only the entries that meet the passing mark.
         for (var entry : marks.entrySet()) {
@@ -21,6 +22,7 @@ public class ClassMarksByName {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Map<String, Integer> marks = new LinkedHashMap<>();
         marks.put("Mira", 78);
         marks.put("Anu", 49);

@@ -1,3 +1,6 @@
+/*
+ * Reverses the order of the values originally stored in a queue.
+ */
 package com.bridgelabz.java_collections.java_queue;import java.util.LinkedList;
 import java.util.Queue;
 
@@ -22,6 +25,7 @@ public class ReverseQueue {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Queue<Integer> queue = new LinkedList<>();
 
         queue.add(10);

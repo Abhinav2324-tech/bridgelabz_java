@@ -22,6 +22,7 @@ public class AppendAttendanceEntries {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Path sample = Files.createTempFile("exercise-", ".txt");
         try {
             Files.writeString(sample, "Anu\n");

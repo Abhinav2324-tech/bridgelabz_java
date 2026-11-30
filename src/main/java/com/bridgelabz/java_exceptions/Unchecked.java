@@ -1,3 +1,6 @@
+/*
+ * Demonstrates handling an unchecked exception raised during an operation.
+ */
 package com.bridgelabz.java_exceptions;
 
 import java.util.InputMismatchException;
@@ -11,6 +14,7 @@ public class Unchecked {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         try {

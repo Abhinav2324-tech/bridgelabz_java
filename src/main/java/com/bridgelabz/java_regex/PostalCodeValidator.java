@@ -14,6 +14,7 @@ public class PostalCodeValidator {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         assert valid("560001") && !valid("060001");
         System.out.println("560001" + ": " + valid("560001"));
         System.out.println("060001" + ": " + valid("060001"));

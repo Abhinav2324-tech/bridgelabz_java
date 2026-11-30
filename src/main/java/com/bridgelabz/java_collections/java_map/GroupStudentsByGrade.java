@@ -11,6 +11,7 @@ import java.util.ArrayList;
 
 public class GroupStudentsByGrade {
     static Map<String, List<String>> group(Map<String, String> grades) {
+        // Look up the value used by this operation.
         Map<String, List<String>> groups = new LinkedHashMap<>();
         // Add a list only the first time a grade is encountered.
         for (var entry : grades.entrySet()) {
@@ -21,6 +22,7 @@ public class GroupStudentsByGrade {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Map<String, String> grades = new LinkedHashMap<>();
         grades.put("Anu", "A");
         grades.put("Ravi", "B");

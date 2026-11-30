@@ -15,6 +15,7 @@ public class StudentIdValidator {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         assert valid("STU-1023B") && !valid("STU-102B");
         System.out.println("STU-1023B" + ": " + valid("STU-1023B"));
         System.out.println("STU-102B" + ": " + valid("STU-102B"));

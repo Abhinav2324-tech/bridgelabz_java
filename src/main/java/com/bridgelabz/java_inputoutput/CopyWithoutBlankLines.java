@@ -10,10 +10,12 @@ import java.nio.file.Path;
 
 public class CopyWithoutBlankLines {
     static long copy(Path source, Path target) throws IOException {
+        // Look up the line used by this operation.
         if (Files.exists(target) && Files.isSameFile(source, target)) {
             throw new IllegalArgumentException("Choose a different destination");
         }
         long copied = 0;
+        // Keep the file resource in this block so it is closed when processing ends.
         try (var reader = Files.newBufferedReader(source); var writer = Files.newBufferedWriter(target)) {
             String line;
             // Write only lines that contain at least one visible character.
@@ -29,6 +31,7 @@ public class CopyWithoutBlankLines {
     }
 
     public static void main(String[] args) throws IOException {
+        // Run the sample and display the result at the command line.
         Path sample = Files.createTempFile("exercise-", ".txt");
         try {
             Files.writeString(sample, "one\n  \n  two\n");

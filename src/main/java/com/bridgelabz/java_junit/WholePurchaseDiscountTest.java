@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Assertions;
 
 public class WholePurchaseDiscountTest {
     static int payable(int amount) {
+        // Exercise payable and check the expected outcome.
         if (amount < 0) {
             throw new IllegalArgumentException("Invalid amount");
         }
@@ -18,6 +19,7 @@ public class WholePurchaseDiscountTest {
 
     @Test
     void appliesDiscountAtTheThreshold() {
+        // Exercise applies discount at the threshold and check the expected outcome.
         Assertions.assertEquals(499, payable(499));
         Assertions.assertEquals(450, payable(500));
         Assertions.assertEquals(458, payable(508));
@@ -25,6 +27,7 @@ public class WholePurchaseDiscountTest {
 
     @Test
     void rejectsNegativeAmount() {
+        // Check that the code rejects negative amount.
         Assertions.assertThrows(IllegalArgumentException.class, () -> payable(-1));
     }
 }

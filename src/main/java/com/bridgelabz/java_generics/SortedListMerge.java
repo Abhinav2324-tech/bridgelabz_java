@@ -23,6 +23,7 @@ public class SortedListMerge {
 
         // Start with the first element from each nonempty source.
         int sourceIndex = 0;
+        // Visit each source in the sources.
         for (List<? extends T> source : sources) {
             Iterator<? extends T> remaining = source.iterator();
             if (remaining.hasNext()) {
@@ -33,6 +34,7 @@ public class SortedListMerge {
 
         // Advance only the source whose head was just emitted.
         List<T> merged = new ArrayList<>();
+        // Keep reading while the exercise's input condition allows another value.
         while (!heads.isEmpty()) {
             Head<T> head = heads.remove();
             merged.add(head.value());
@@ -44,6 +46,7 @@ public class SortedListMerge {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         List<List<String>> sources = List.of(List.of("a", "dd"), List.of(), List.of("b", "cc"));
         List<String> result = merge(sources, Comparator.comparingInt(String::length));
         assert result.equals(List.of("a", "b", "dd", "cc"));

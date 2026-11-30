@@ -13,6 +13,7 @@ import java.util.PriorityQueue;
 public class TopKElements {
     public static <T> List<T> topK(Iterable<? extends T> values, int k,
                                    Comparator<? super T> order) {
+        // Reject the invalid input before it reaches the calculation.
         if (k < 0) {
             throw new IllegalArgumentException("k must be nonnegative");
         }
@@ -22,6 +23,7 @@ public class TopKElements {
 
         // The heap head is the lowest-ranked candidate kept so far.
         PriorityQueue<T> candidates = new PriorityQueue<>(order);
+        // Visit each value in the values.
         for (T value : values) {
             if (candidates.size() < k) {
                 candidates.add(value);
@@ -38,6 +40,7 @@ public class TopKElements {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Comparator<Number> byValue = Comparator.comparingDouble(Number::doubleValue);
         List<Integer> result = topK(List.of(4, 9, 2, 9, 6), 3, byValue);
         assert result.equals(List.of(9, 9, 6));

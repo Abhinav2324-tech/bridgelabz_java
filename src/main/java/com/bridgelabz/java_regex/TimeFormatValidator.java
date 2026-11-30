@@ -15,6 +15,7 @@ public class TimeFormatValidator {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         assert valid("23:59") && !valid("24:00");
         System.out.println("23:59" + ": " + valid("23:59"));
         System.out.println("24:00" + ": " + valid("24:00"));
