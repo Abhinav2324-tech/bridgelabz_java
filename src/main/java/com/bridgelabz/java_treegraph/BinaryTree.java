@@ -1,3 +1,7 @@
+/*
+ * Represents nodes in a binary tree and demonstrates the supported tree
+ * operations.
+ */
 package com.bridgelabz.java_treegraph;
 public class BinaryTree {
 
@@ -6,11 +10,13 @@ public class BinaryTree {
         Node left, right;
 
         Node(int data) {
+            // Store the values needed by the node.
             this.data = data;
         }
     }
 
     static void inorder(Node root) {
+        // Handle the missing root before the normal processing path.
         if (root == null) {
             return;
         }
@@ -21,6 +27,7 @@ public class BinaryTree {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Node root = new Node(10);
         root.left = new Node(20);
         root.right = new Node(30);

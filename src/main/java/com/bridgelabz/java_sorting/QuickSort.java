@@ -1,7 +1,11 @@
+/*
+ * Partitions the array around a pivot before sorting the smaller ranges.
+ */
 package com.bridgelabz.java_sorting;
 
 public class QuickSort {
     public void quickSort(int[] arr,int low,int high){
+        // Partition the current range before sorting the two smaller ranges.
         if(low<high){
             int pivotIndex=partition(arr,low,high);
             quickSort(arr,low,pivotIndex-1);
@@ -9,6 +13,7 @@ public class QuickSort {
         }
     }
     public int partition(int[] arr,int low, int high){
+        // Separate values around the pivot and return its final position.
         int pivot=arr[high];
         int i=low-1;
         for(int j=low;j<high;j++){
@@ -26,6 +31,7 @@ public class QuickSort {
     }
     public void display(int[] arr) {
 
+        // Print the fields that describe the current object.
         for (int i = 0; i < arr.length; i++) {
             System.out.print(arr[i] + " ");
         }
@@ -33,6 +39,7 @@ public class QuickSort {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         QuickSort obj = new QuickSort();
 
         int[] arr = {4, 2, 7, 3, 1, 6};

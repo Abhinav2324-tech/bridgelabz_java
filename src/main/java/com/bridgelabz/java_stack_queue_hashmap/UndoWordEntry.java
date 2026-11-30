@@ -22,6 +22,7 @@ public class UndoWordEntry {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         String sentence = edit(new String[]{"We", "learn", "Python", "UNDO", "Java"});
         assert sentence.equals("We learn Java");
         System.out.println(sentence);

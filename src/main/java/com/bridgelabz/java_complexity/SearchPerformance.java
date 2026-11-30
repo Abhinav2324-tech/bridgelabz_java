@@ -1,3 +1,6 @@
+/*
+ * Measures linear and binary search on the same data for comparison.
+ */
 package com.bridgelabz.java_complexity;
 import java.util.Arrays;
 import java.util.Random;
@@ -32,6 +35,7 @@ public class SearchPerformance {
      */
     public static int binarySearch(int[] arr, int target) {
 
+        // Use the midpoint to discard the half that cannot contain the target.
         int left = 0;
         int right = arr.length - 1;
 
@@ -72,6 +76,7 @@ public class SearchPerformance {
 
         // Fill the array with random numbers
         for (int i = 0; i < size; i++) {
+            // Store the input value in the array at the current position.
             data[i] = random.nextInt(size * 10);
         }
 

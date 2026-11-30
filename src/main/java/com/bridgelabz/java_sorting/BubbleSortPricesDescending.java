@@ -26,6 +26,7 @@ public class BubbleSortPricesDescending {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] prices = {45, 10, 20, 45, 5};
         sort(prices);
         assert Arrays.equals(prices, new int[]{45, 45, 20, 10, 5});

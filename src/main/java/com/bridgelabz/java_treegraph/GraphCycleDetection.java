@@ -1,3 +1,6 @@
+/*
+ * Walks the graph and checks for a connection that closes a cycle.
+ */
 package com.bridgelabz.java_treegraph;
 import java.util.*;
 
@@ -6,6 +9,7 @@ public class GraphCycleDetection {
     static boolean dfs(ArrayList<ArrayList<Integer>> graph,
                        int current, int parent, boolean[] visited) {
 
+        // Follow unvisited neighbors before returning to the current vertex.
         visited[current] = true;
 
         for (int neighbour : graph.get(current)) {
@@ -23,6 +27,7 @@ public class GraphCycleDetection {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
 
         for (int i = 0; i < 3; i++) {

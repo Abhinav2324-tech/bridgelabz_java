@@ -1,3 +1,6 @@
+/*
+ * Computes binary tree height from the heights of its two subtrees.
+ */
 package com.bridgelabz.java_treegraph;
 public class TreeHeight {
 
@@ -6,11 +9,13 @@ public class TreeHeight {
         Node left, right;
 
         Node(int data) {
+            // Store the values needed by the node.
             this.data = data;
         }
     }
 
     static int height(Node root) {
+        // Handle the missing root before the normal processing path.
         if (root == null) {
             return 0;
         }
@@ -22,6 +27,7 @@ public class TreeHeight {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Node root = new Node(10);
         root.left = new Node(20);
         root.right = new Node(30);

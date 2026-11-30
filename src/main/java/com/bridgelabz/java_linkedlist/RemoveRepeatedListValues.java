@@ -10,6 +10,7 @@ public class RemoveRepeatedListValues {
         Node next;
 
         Node(int number, Node next) {
+            // Store the values needed by the node.
             this.number = number;
             this.next = next;
         }
@@ -28,9 +29,11 @@ public class RemoveRepeatedListValues {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Node list = new Node(1, new Node(1, new Node(2, new Node(3, new Node(3, null)))));
         removeDuplicates(list);
         assert list.next.number == 2 && list.next.next.number == 3 && list.next.next.next == null;
+        // Follow the links from one node to the next.
         for (Node node = list; node != null; node = node.next) {
             System.out.println(node.number);
         }

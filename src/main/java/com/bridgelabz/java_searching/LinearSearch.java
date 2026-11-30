@@ -1,3 +1,6 @@
+/*
+ * Scans an array from the start until it finds the requested value.
+ */
 package com.bridgelabz.java_searching;
 
 public class LinearSearch {
@@ -16,6 +19,7 @@ public class LinearSearch {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         LinearSearch obj = new LinearSearch();
 
         int[] arr = {10, 30, 50, 20, 40};

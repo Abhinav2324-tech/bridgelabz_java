@@ -12,6 +12,7 @@ import java.util.Queue;
 
 public class QueueTicketTotals {
     static Map<String, Integer> process(Queue<String> tickets) {
+        // Look up the or default used by this operation.
         Map<String, Integer> totals = new LinkedHashMap<>();
         // Each queue removal handles the oldest unprocessed ticket.
         while (!tickets.isEmpty()) {
@@ -22,6 +23,7 @@ public class QueueTicketTotals {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Queue<String> tickets = new ArrayDeque<>(List.of("A", "B", "A", "C", "B"));
         var result = process(tickets);
         assert result.equals(Map.of("A", 2, "B", 2, "C", 1)) && tickets.isEmpty();

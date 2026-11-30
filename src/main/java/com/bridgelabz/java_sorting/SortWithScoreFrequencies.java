@@ -9,6 +9,7 @@ import java.util.Arrays;
 public class SortWithScoreFrequencies {
     static void sort(int[] marks) {
         int[] counts = new int[101];
+        // Visit each mark in the marks.
         for (int mark : marks) {
             if (mark < 0 || mark > 100) {
                 throw new IllegalArgumentException("Marks must be 0 to 100");
@@ -25,6 +26,7 @@ public class SortWithScoreFrequencies {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] marks = {70, 30, 100, 70, 0};
         sort(marks);
         assert Arrays.equals(marks, new int[]{0, 30, 70, 70, 100});

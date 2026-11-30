@@ -25,6 +25,7 @@ public class LastMatchingRoom {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] rooms = {10, 12, 12, 20, 20, 20};
         assert last(rooms, 20) == 5 && last(rooms, 9) == -1;
         System.out.println("Last position: " + last(rooms, 20));

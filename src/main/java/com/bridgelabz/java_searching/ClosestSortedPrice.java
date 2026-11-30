@@ -29,6 +29,7 @@ public class ClosestSortedPrice {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] prices = {10, 20, 30, 40};
         assert closest(prices, 25) == 20 && closest(prices, 38) == 40 && closest(prices, 8) == 10;
         System.out.println("Closest price: " + closest(prices, 25));

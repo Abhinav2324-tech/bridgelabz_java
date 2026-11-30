@@ -25,6 +25,7 @@ public class MeasureNestedLoopGrowth {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         for (int size : new int[]{5, 10, 20}) {
             System.out.println(size + ": " + singleVisits(size) + " vs " + nestedVisits(size));
         }

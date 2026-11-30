@@ -1,7 +1,12 @@
+/*
+ * Finds the start of a circular route that can be completed with the
+ * available fuel.
+ */
 package com.bridgelabz.java_stack_queue_hashmap;
 
 public class CircularTour {
     public int findStartingPetrolPump(int[] petrol,int[] distance){
+        // Search the supplied values for the starting petrol pump.
         int totalPetrol=0;
         int currentPetrol=0;
         int start=0;
@@ -22,6 +27,7 @@ public class CircularTour {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         CircularTour obj=new CircularTour();
         int[] petrol = {4, 6, 7, 4};
         int[] distance = {6, 5, 3, 5};

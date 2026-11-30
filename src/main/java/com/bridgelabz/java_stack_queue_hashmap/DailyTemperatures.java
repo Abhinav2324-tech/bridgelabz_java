@@ -1,8 +1,12 @@
+/*
+ * Uses stored day indices to find the next warmer temperature.
+ */
 package com.bridgelabz.java_stack_queue_hashmap;
 public class DailyTemperatures {
 
     public int[] findDailyTemperatures(int[] temperature) {
 
+        // Search the supplied values for the daily temperatures.
         int n = temperature.length;
 
         int[] stack = new int[n];
@@ -32,6 +36,7 @@ public class DailyTemperatures {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         DailyTemperatures d = new DailyTemperatures();
 
         int[] temperature =

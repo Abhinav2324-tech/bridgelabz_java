@@ -30,6 +30,7 @@ public class CountReachableVertices {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var graph = List.of(List.of(1, 2), List.of(0), List.of(0), List.<Integer>of());
         assert count(graph, 0) == 3 && count(graph, 3) == 1;
         System.out.println("Reachable from 0: " + count(graph, 0));

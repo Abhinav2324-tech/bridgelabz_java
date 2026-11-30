@@ -1,3 +1,6 @@
+/*
+ * Compares the execution time of the sorting approaches in the exercise.
+ */
 package com.bridgelabz.java_complexity;
 import java.util.Arrays;
 import java.util.Random;
@@ -14,6 +17,7 @@ public class SortingPerformance {
      */
     public static void bubbleSort(int[] arr) {
 
+        // Make passes over the unsorted range and swap neighbors that are out of order.
         int n = arr.length;
 
         // Perform multiple passes through the array
@@ -141,6 +145,7 @@ public class SortingPerformance {
      */
     public static void quickSort(int[] arr, int low, int high) {
 
+        // Partition the current range before sorting the two smaller ranges.
         if (low < high) {
 
             // Partition the array and get pivot position
@@ -199,6 +204,7 @@ public class SortingPerformance {
 
         // Generate random values
         for (int i = 0; i < size; i++) {
+            // Store the input value in the array at the current position.
             data[i] = random.nextInt(1_000_000);
         }
 

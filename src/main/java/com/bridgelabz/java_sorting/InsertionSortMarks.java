@@ -21,6 +21,7 @@ public class InsertionSortMarks {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] marks = {70, 50, 90, 50, 60};
         sort(marks);
         assert Arrays.equals(marks, new int[]{50, 50, 60, 70, 90});

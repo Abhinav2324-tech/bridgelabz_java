@@ -1,3 +1,7 @@
+/*
+ * Stores graph connections in adjacency lists and shows the neighbors of
+ * each vertex.
+ */
 package com.bridgelabz.java_treegraph;
 
 import java.util.*;
@@ -5,6 +9,7 @@ import java.util.*;
 public class GraphAdjacencyList {
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int vertices = 4;
 
         ArrayList<ArrayList<Integer>> graph = new ArrayList<>();

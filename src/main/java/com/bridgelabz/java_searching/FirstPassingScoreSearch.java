@@ -21,6 +21,7 @@ public class FirstPassingScoreSearch {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] marks = {20, 40, 49, 50, 50, 65};
         assert firstPassing(marks, 50) == 3 && firstPassing(marks, 80) == -1;
         System.out.println("First passing index: " + firstPassing(marks, 50));

@@ -19,6 +19,7 @@ public class SearchMatrixByRows {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[][] rows = {{1, 4, 8}, {2, 5, 9}, {7, 10}};
         int[] result = find(rows, 9);
         assert Arrays.equals(result, new int[]{1, 2});

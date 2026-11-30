@@ -10,12 +10,14 @@ public class CountLeavesAndBranches {
         final Node right;
 
         Node(Node left, Node right) {
+            // Store the values needed by the node.
             this.left = left;
             this.right = right;
         }
     }
 
     static int leafCount(Node node) {
+        // Handle the missing node before the normal processing path.
         if (node == null) {
             return 0;
         }
@@ -27,6 +29,7 @@ public class CountLeavesAndBranches {
     }
 
     static int nodeCount(Node node) {
+        // Handle the missing node before the normal processing path.
         if (node == null) {
             return 0;
         }
@@ -34,6 +37,7 @@ public class CountLeavesAndBranches {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Node leaf = new Node(null, null);
         Node tree = new Node(new Node(null, null), new Node(leaf, new Node(null, null)));
         int leaves = leafCount(tree);

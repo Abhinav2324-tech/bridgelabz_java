@@ -10,7 +10,9 @@ public class FactorSearchSteps {
             throw new IllegalArgumentException("Enter a positive number");
         }
         int count = 0;
+        // Use the remainder to identify the values that satisfy the divisibility check.
         for (long divisor = 1; divisor <= number; divisor++) {
+            // Count this divisor because it leaves no remainder.
             if (number % divisor == 0) {
                 count++;
             }
@@ -27,6 +29,7 @@ public class FactorSearchSteps {
         // Add a divisor and its partner together, counting a square root only once.
         for (int divisor = 1; divisor <= number / divisor; divisor++) {
             checks++;
+            // Count this divisor because it leaves no remainder.
             if (number % divisor == 0) {
                 count += divisor == number / divisor ? 1 : 2;
             }
@@ -35,6 +38,7 @@ public class FactorSearchSteps {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int number = 36;
         int[] result = factorsByPairs(number);
         assert result[0] == factorsFull(number) && result[0] == 9 && result[1] == 6;

@@ -21,6 +21,7 @@ public class RecursiveBookIdSearch {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] ids = {5, 15, 21, 38, 49};
         int result = search(ids, 38, 0, ids.length - 1);
         assert result == 3 && search(ids, 20, 0, ids.length - 1) == -1;

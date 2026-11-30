@@ -10,6 +10,7 @@ public class LibraryWaitingList {
         Node next;
 
         Node(String name) {
+            // Store the values needed by the node.
             this.name = name;
         }
     }
@@ -29,6 +30,7 @@ public class LibraryWaitingList {
     }
 
     String serve() {
+        // Handle the missing head before the normal processing path.
         if (head == null) {
             return null;
         }
@@ -41,6 +43,7 @@ public class LibraryWaitingList {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var waiting = new LibraryWaitingList();
         waiting.add("Anu");
         waiting.add("Ravi");

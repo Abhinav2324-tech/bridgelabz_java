@@ -25,6 +25,7 @@ public class FirstMatchingPrice {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] prices = {10, 20, 20, 20, 30, 40};
         assert first(prices, 20) == 1 && first(prices, 25) == -1;
         System.out.println("First index: " + first(prices, 20));

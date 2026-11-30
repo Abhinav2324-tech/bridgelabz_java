@@ -10,6 +10,7 @@ public class SearchStudentByRollNumber {
         final String name;
 
         Student(int rollNumber, String name) {
+            // Store the values needed by the student.
             this.rollNumber = rollNumber;
             this.name = name;
         }
@@ -26,6 +27,7 @@ public class SearchStudentByRollNumber {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Student[] students = {new Student(12, "Anu"), new Student(5, "Ravi"), new Student(7, "Mira")};
         Student found = find(students, 7);
         assert found.name.equals("Mira") && find(students, 3) == null;

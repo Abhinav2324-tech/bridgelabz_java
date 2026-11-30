@@ -1,3 +1,6 @@
+/*
+ * Compares the time taken by the file-reading approaches in the exercise.
+ */
 package com.bridgelabz.java_complexity;
 
 import java.io.FileInputStream;
@@ -15,8 +18,10 @@ public class LargeFileReadingPerformance {
      */
     public static long readUsingFileReader(String filePath) {
 
+        // Look up the message used by this operation.
         long startTime = System.nanoTime();
 
+        // Keep the file resource in this block so it is closed when processing ends.
         try (FileReader reader = new FileReader(filePath)) {
 
             char[] buffer = new char[8192];
@@ -52,6 +57,7 @@ public class LargeFileReadingPerformance {
      */
     public static long readUsingInputStreamReader(String filePath) {
 
+        // Look up the message used by this operation.
         long startTime = System.nanoTime();
 
         /*
@@ -93,6 +99,7 @@ public class LargeFileReadingPerformance {
      */
     public static void compareReaders(String filePath) {
 
+        // Look up the using file reader used by this operation.
         long fileReaderTime =
                 readUsingFileReader(filePath);
 

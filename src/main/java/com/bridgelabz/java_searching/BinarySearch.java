@@ -1,3 +1,7 @@
+/*
+ * Searches an ordered array by repeatedly narrowing the range around its
+ * midpoint.
+ */
 package com.bridgelabz.java_searching;
 public class BinarySearch {
 
@@ -26,6 +30,7 @@ public class BinarySearch {
 
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         BinarySearch obj = new BinarySearch();
 
         int[] arr = {10, 20, 30, 40, 50, 60, 70};

@@ -1,15 +1,20 @@
+/*
+ * Traverses reachable graph vertices in breadth-first order using a queue.
+ */
 package com.bridgelabz.java_treegraph;
 import java.util.*;
 
 public class GraphBFS {
 
     static void bfs(ArrayList<ArrayList<Integer>> graph, int start) {
+        // Use a queue so vertices are visited in increasing distance from the start.
         boolean[] visited = new boolean[graph.size()];
         Queue<Integer> queue = new LinkedList<>();
 
         visited[start] = true;
         queue.add(start);
 
+        // Process the item at the head of the queue before moving to the next waiting item.
         while (!queue.isEmpty()) {
             int current = queue.poll();
 
@@ -25,6 +30,7 @@ public class GraphBFS {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
 
         for (int i = 0; i < 5; i++) {

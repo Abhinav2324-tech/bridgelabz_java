@@ -1,3 +1,6 @@
+/*
+ * Uses linked records to add, remove, find, and display movies.
+ */
 package com.bridgelabz.java_linkedlist;
 
 public class MovieManagement {
@@ -9,6 +12,7 @@ public class MovieManagement {
         Node next;
         Node prev;
         Node(String movieTitle, String director, int yearOfRelease, double rating){
+            // Store the values needed by the node.
             this.movieTitle=movieTitle;
             this.director=director;
             this.yearOfRelease=yearOfRelease;
@@ -22,6 +26,7 @@ public class MovieManagement {
 
         Node newNode = new Node(movieTitle, director, yearOfRelease, rating);
 
+        // Handle the missing head before the normal processing path.
         if(head == null){
             head = newNode;
             tail = newNode;
@@ -37,6 +42,7 @@ public class MovieManagement {
 
         Node newNode = new Node(movieTitle, director, yearOfRelease, rating);
 
+        // Handle the missing head before the normal processing path.
         if(head == null){
             head = newNode;
             tail = newNode;
@@ -50,6 +56,7 @@ public class MovieManagement {
     public void addAtPosition(String movieTitle, String director, int yearOfRelease, double rating, int position){
         Node newNode=new Node(movieTitle, director, yearOfRelease, rating);
         if(position==1){
+            // Handle the missing head before the normal processing path.
             if(head == null){
                 head=newNode;
                 tail=newNode;
@@ -63,9 +70,11 @@ public class MovieManagement {
             return;
         }
         Node current=head;
+        // Follow the links from one node to the next.
         for(int i=1;i<position-1&&current!=null;i++){
             current=current.next;
         }
+        // Handle the missing current before the normal processing path.
         if (current == null) {
             System.out.println("Invalid position");
             return;
@@ -84,15 +93,18 @@ public class MovieManagement {
         current.next=newNode;
     }
     public void removeMovie(String title){
+        // Handle the missing head before the normal processing path.
         if(head==null){
             System.out.println("Movie not found");
 
             return;
         }
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null && !current.movieTitle.equalsIgnoreCase(title)){
             current=current.next;
         }
+        // Handle the missing current before the normal processing path.
         if(current==null){
             System.out.println("Movie not found");
             return;
@@ -119,6 +131,7 @@ public class MovieManagement {
     public void searchMovie(double rating){
         Node current=head;
 
+        // Follow the links from one node to the next.
         while(current!=null){
             if(current.rating==rating){
                     displayMovie(current);
@@ -128,8 +141,11 @@ public class MovieManagement {
         }
     }
     public void updateRating(String title,double newRating){
+        // Update rating using the current state and supplied values.
         Node current=head;
+        // Follow the links from one node to the next.
         while (current!=null){
+            // Use the comparison result to select the matching case.
             if(current.movieTitle.equalsIgnoreCase(title)){
                 current.rating=newRating;
                 System.out.println("Rating updated Successfully");
@@ -140,17 +156,20 @@ public class MovieManagement {
         System.out.println("Movie not found");
     }
     public void displayForward(){
+        // Handle the missing head before the normal processing path.
         if(head==null){
             System.out.println("Movie not found");
             return;
         }
         Node current= head;
+        // Follow the links from one node to the next.
         while (current!=null){
             displayMovie(current);
             current=current.next;
         }
     }
     public void displayReverse(){
+        // Handle the missing tail before the normal processing path.
         if(tail==null){
             System.out.println("Movie not found");
             return;
@@ -162,6 +181,7 @@ public class MovieManagement {
         }
     }
     public void displayMovie(Node current){
+        // Send the selected text and values to the console.
         System.out.println("------------------------");
         System.out.println("Movie Title: " + current.movieTitle);
         System.out.println("Director: " + current.director);
@@ -170,6 +190,7 @@ public class MovieManagement {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         MovieManagement movies=new MovieManagement();
         movies.addAtBeginning(
                 "Inception",

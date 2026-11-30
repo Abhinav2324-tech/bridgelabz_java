@@ -12,6 +12,7 @@ public class SortStudentsByMarks {
         final int marks;
 
         Student(String name, int marks) {
+            // Store the values needed by the student.
             this.name = name;
             this.marks = marks;
         }
@@ -26,9 +27,11 @@ public class SortStudentsByMarks {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Student[] students = {new Student("Ravi", 90), new Student("Anu", 90), new Student("Mira", 80)};
         sort(students);
         assert students[0].name.equals("Anu") && students[2].name.equals("Mira");
+        // Visit each student in the students.
         for (Student student : students) {
             System.out.println(student.name + ": " + student.marks);
         }

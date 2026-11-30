@@ -1,3 +1,6 @@
+/*
+ * Compares lookup time using different data structures.
+ */
 package com.bridgelabz.java_complexity;
 
 import java.util.HashSet;

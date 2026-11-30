@@ -1,3 +1,6 @@
+/*
+ * Implements first-in, first-out queue behavior with stacks.
+ */
 package com.bridgelabz.java_stack_queue_hashmap;
 
 public class QueueUsingStack {
@@ -24,6 +27,7 @@ public class QueueUsingStack {
         return value;
     }
     public void enqueue(int value){
+        // Add the new item using the structure that preserves first-in, first-out order.
         if(top1==stack1.length-1){
             System.out.println("Queue is full");
             return;
@@ -31,6 +35,7 @@ public class QueueUsingStack {
         push1(value);
     }
     public int dequeue(){
+        // Remove the earliest item still waiting in the queue.
         if(top1==-1&&top2==-1){
             System.out.println("Queue is empty");
             return -1;
@@ -44,6 +49,7 @@ public class QueueUsingStack {
     }
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         QueueUsingStack obj = new QueueUsingStack();
 
         obj.enqueue(10);

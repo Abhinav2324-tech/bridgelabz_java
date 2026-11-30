@@ -10,6 +10,7 @@ public class InsertInSortedList {
         Node next;
 
         Node(int value, Node next) {
+            // Store the values needed by the node.
             this.value = value;
             this.next = next;
         }
@@ -29,11 +30,13 @@ public class InsertInSortedList {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Node head = insert(null, 30);
         head = insert(head, 10);
         head = insert(head, 40);
         head = insert(head, 20);
         assert head.value == 10 && head.next.value == 20 && head.next.next.next.value == 40;
+        // Follow the links from one node to the next.
         for (Node node = head; node != null; node = node.next) {
             System.out.println(node.value);
         }

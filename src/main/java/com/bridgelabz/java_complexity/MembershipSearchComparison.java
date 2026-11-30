@@ -14,6 +14,7 @@ public class MembershipSearchComparison {
         int comparisons = 0;
         // Each query scans until a matching item is found.
         for (int query : queries) {
+            // Visit each item in the items.
             for (int item : items) {
                 comparisons++;
                 if (item == query) {
@@ -27,10 +28,12 @@ public class MembershipSearchComparison {
 
     static int findWithSet(int[] items, int[] queries) {
         Set<Integer> available = new HashSet<>();
+        // Visit each item in the items.
         for (int item : items) {
             available.add(item);
         }
         int found = 0;
+        // Visit each query in the queries.
         for (int query : queries) {
             if (available.contains(query)) {
                 found++;
@@ -40,6 +43,7 @@ public class MembershipSearchComparison {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         int[] values = {4, 10, 16, 20};
         int[] queries = {20, 7, 4};
         int[] result = scan(values, queries);

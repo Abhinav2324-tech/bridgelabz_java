@@ -1,3 +1,6 @@
+/*
+ * Uses linked records to manage and display inventory items.
+ */
 package com.bridgelabz.java_linkedlist;
 
 public class Inventory {
@@ -8,6 +11,7 @@ public class Inventory {
         double price;
         Node next;
         Node(String itemName, int itemID, int quantity, double price){
+            // Store the values needed by the node.
             this.itemName=itemName;
             this.itemID=itemID;
             this.quantity=quantity;
@@ -23,6 +27,7 @@ public class Inventory {
     }
     public void addAtEnd(String itemName, int itemID, int quantity, double price){
         Node newNode=new Node(itemName,itemID,quantity,price);
+        // Handle the missing head before the normal processing path.
         if(head==null){
             head=newNode;
             return;
@@ -41,7 +46,9 @@ public class Inventory {
             return;
         }
         Node current=head;
+        // Follow the links from one node to the next.
         for(int i=1;i<position-1;i++){
+            // Handle the missing current before the normal processing path.
             if(current==null){
                 System.out.println("Invalid Position");
                 return;
@@ -55,6 +62,7 @@ public class Inventory {
         current.next=newNode;
     }
     public void deleteItem(int itemId){
+        // Delete item using the current state and supplied values.
         if(head==null){
             System.out.println("Item not found");
             return;
@@ -64,6 +72,7 @@ public class Inventory {
             System.out.println("Item deleted successfully");
         }
         Node current=head;
+        // Follow the links from one node to the next.
         while(current.next!=null&&current.next.itemID!=itemId){
             current=current.next;
         }
@@ -74,7 +83,9 @@ public class Inventory {
         System.out.println("Student deleted successfully");
     }
     public void updateItem(int itemId, int newQuantity){
+        // Update item using the current state and supplied values.
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
             if(current.itemID==itemId){
                 current.quantity=newQuantity;
@@ -87,6 +98,7 @@ public class Inventory {
     }
     public void searchItem(int itemId){
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
             if(current.itemID==itemId){
                 displayItem(current);
@@ -97,8 +109,10 @@ public class Inventory {
         System.out.println("Item not found");
     }
     public double calculateTotal(){
+        // Use the supplied values to calculate the total.
         Node current=head;
         double total=0;
+        // Follow the links from one node to the next.
         while (current!=null){
             total=total+(current.price*current.quantity);
             current=current.next;
@@ -106,6 +120,7 @@ public class Inventory {
         return total;
     }
     public void displayItem(Node current){
+        // Send the selected text and values to the console.
         System.out.println("-------------------------");
         System.out.println("Item Name : " + current.itemName);
         System.out.println("Item ID   : " + current.itemID);
@@ -114,6 +129,7 @@ public class Inventory {
     }
 
     public void displayInventory(){
+        // Handle the missing head before the normal processing path.
         if (head == null) {
             System.out.println("Inventory is empty");
             return;
@@ -121,6 +137,7 @@ public class Inventory {
 
         Node current = head;
 
+        // Follow the links from one node to the next.
         while (current != null) {
 
             displayItem(current);
@@ -130,6 +147,7 @@ public class Inventory {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Inventory inventory=new Inventory();
         inventory.addAtBeginning(
                 "Laptop", 101, 5, 50000);

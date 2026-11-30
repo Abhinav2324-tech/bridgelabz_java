@@ -1,3 +1,6 @@
+/*
+ * Represents a student record and the fields used by the exercise.
+ */
 package com.bridgelabz.java_linkedlist;
 
 public class Student {
@@ -9,6 +12,7 @@ public class Student {
         Node next;
 
         public Node(int rollNumber, String name, int age, String grade) {
+            // Store the values needed by the node.
             this.rollNumber = rollNumber;
             this.name = name;
             this.age = age;
@@ -27,12 +31,15 @@ public class Student {
     }
 
     public void insertAtEnd(int rollNumber, String name, int age, String grade) {
+        // Find the end of the list before linking the new node.
         Node newNode = new Node(rollNumber, name, age, grade);
+        // Handle the missing head before the normal processing path.
         if (head == null) {
             head = newNode;
             return;
         }
         Node current = head;
+        // Follow the links from one node to the next.
         while (current.next != null) {
             current = current.next;
         }
@@ -41,6 +48,7 @@ public class Student {
 
     public void insertAtPosition(int rollNumber, String name, int age,
                               String grade, int position) {
+        // Locate the insertion point and reconnect its neighboring nodes.
         Node newNode = new Node(rollNumber, name, age, grade);
 
         if (position == 1) {
@@ -49,8 +57,10 @@ public class Student {
             return;
         }
         Node current = head;
+        // Follow the links from one node to the next.
         for (int i = 1; i < position - 1; i++) {
 
+            // Handle the missing current before the normal processing path.
             if (current == null) {
                 System.out.println("Invalid position");
                 return;
@@ -69,6 +79,7 @@ public class Student {
     }
     public void deleteByRollNumber(int rollNumber) {
 
+        // Delete by roll number using the current state and supplied values.
         if (head == null) {
             System.out.println("List is empty");
             return;
@@ -82,6 +93,7 @@ public class Student {
 
         Node current = head;
 
+        // Follow the links from one node to the next.
         while (current.next != null &&
                 current.next.rollNumber != rollNumber) {
 
@@ -102,6 +114,7 @@ public class Student {
 
         Node current = head;
 
+        // Follow the links from one node to the next.
         while (current != null) {
 
             if (current.rollNumber == rollNumber) {
@@ -122,8 +135,10 @@ public class Student {
     }
     public void updateGrade(int rollNumber, String newGrade) {
 
+        // Update grade using the current state and supplied values.
         Node current = head;
 
+        // Follow the links from one node to the next.
         while (current != null) {
 
             if (current.rollNumber == rollNumber) {
@@ -141,6 +156,7 @@ public class Student {
     }
     public void displayStudents() {
 
+        // Handle the missing head before the normal processing path.
         if (head == null) {
             System.out.println("No student records available");
             return;
@@ -148,6 +164,7 @@ public class Student {
 
         Node current = head;
 
+        // Follow the links from one node to the next.
         while (current != null) {
 
             System.out.println("----------------------");
@@ -161,6 +178,7 @@ public class Student {
     }
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Student list = new Student();
 
         list.insertAtBeginning(101, "Abhinav", 20, "A");

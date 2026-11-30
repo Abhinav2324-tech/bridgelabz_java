@@ -1,3 +1,6 @@
+/*
+ * Uses linked records to organize books in a library.
+ */
 package com.bridgelabz.java_linkedlist;
 
 public class LibraryManagement {
@@ -11,6 +14,7 @@ public class LibraryManagement {
         Node next;
         Node prev;
         Node(String title, String author, String genre,int bookId,boolean availability){
+            // Store the values needed by the node.
             this.title=title;
             this.author=author;
             this.genre=genre;
@@ -22,6 +26,7 @@ public class LibraryManagement {
     Node tail;
     public void addAtBeginning(String title, String author, String genre,int bookId,boolean availability){
         Node newNode=new Node(title,author,genre,bookId,availability);
+        // Handle the missing head before the normal processing path.
         if(head==null){
             head=newNode;
             tail=newNode;
@@ -33,6 +38,7 @@ public class LibraryManagement {
     }
     public void addAtEnd(String title, String author, String genre,int bookId,boolean availability){
         Node newNode=new Node(title,author,genre,bookId,availability);
+        // Handle the missing head before the normal processing path.
         if(head==null){
             head=newNode;
             tail=newNode;
@@ -57,9 +63,11 @@ public class LibraryManagement {
             return;
         }
         Node current=head;
+        // Follow the links from one node to the next.
         for(int i=1;i<position-1 && current!=null;i++){
             current=current.next;
         }
+        // Handle the missing current before the normal processing path.
         if (current == null) {
             System.out.println("Invalid position");
             return;
@@ -78,13 +86,16 @@ public class LibraryManagement {
         current.next=newNode;
     }
     public void removeBook(int id) {
+        // Handle the missing head before the normal processing path.
         if (head == null) {
             System.out.println("Library is empty");
             return;
         }
         Node current = head;
+        // Follow the links from one node to the next.
         while (current != null && current.bookId != id) {
             current = current.next;
+            // Handle the missing current before the normal processing path.
             if (current == null) {
                 System.out.println("Book not found");
                 return;
@@ -109,7 +120,9 @@ public class LibraryManagement {
     }
     public void searchBook(String title){
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
+            // Use the comparison result to select the matching case.
             if(current.title.equalsIgnoreCase(title)){
                 displayBook(current);
             }
@@ -117,7 +130,9 @@ public class LibraryManagement {
         }
     }
     public void updateStatus(int id,boolean newStatus ){
+        // Update status using the current state and supplied values.
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
             if(current.bookId==id){
                 current.availability=newStatus;
@@ -129,17 +144,20 @@ public class LibraryManagement {
         System.out.println("Book not found");
     }
     public void displayForward(){
+        // Handle the missing head before the normal processing path.
         if(head==null){
             System.out.println("Library is empty");
             return;
         }
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
             displayBook(current);
             current=current.next;
         }
     }
     public void displayReverse(){
+        // Handle the missing tail before the normal processing path.
         if(tail==null){
             System.out.println("Library is empty");
             return;
@@ -153,6 +171,7 @@ public class LibraryManagement {
     public int countBooks(){
         int count=0;
         Node current=head;
+        // Follow the links from one node to the next.
         while(current!=null){
             count++;
             current=current.next;
@@ -160,6 +179,7 @@ public class LibraryManagement {
         return count;
     }
     public void displayBook(Node current){
+        // Send the selected text and values to the console.
         System.out.println("----------------------");
         System.out.println("Book Title: " + current.title);
         System.out.println("Author: " + current.author);
@@ -177,6 +197,7 @@ public class LibraryManagement {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         LibraryManagement library =
                 new LibraryManagement();
 

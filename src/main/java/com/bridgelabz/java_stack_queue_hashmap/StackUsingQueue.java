@@ -1,3 +1,6 @@
+/*
+ * Implements last-in, first-out stack behavior using a queue.
+ */
 package com.bridgelabz.java_stack_queue_hashmap;
 
 public class StackUsingQueue {
@@ -76,6 +79,7 @@ public class StackUsingQueue {
     }
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         StackUsingQueue obj = new StackUsingQueue();
 
         obj.push(10);
