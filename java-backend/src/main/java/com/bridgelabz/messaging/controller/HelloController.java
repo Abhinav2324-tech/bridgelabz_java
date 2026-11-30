@@ -1,3 +1,6 @@
+/*
+ * Defines the message endpoints used by the Spring Boot hello example.
+ */
 package com.bridgelabz.messaging.controller;
 
 import com.bridgelabz.messaging.dto.User;
@@ -18,6 +21,7 @@ import static org.springframework.http.MediaType.TEXT_PLAIN_VALUE;
 @RestController
 @RequestMapping(path = "/hello", produces = TEXT_PLAIN_VALUE)
 public class HelloController {
+    // This signature is part of the contract implemented by the application layer.
     @GetMapping
     public String hello() {
         return "Hello from BridgeLabz";

@@ -1,4 +1,8 @@
 <!doctype html>
+<!--
+  Serves the nginx demo page and links to the Java HTTP server through the
+  proxy.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,6 +13,7 @@
 <main>
     <h1>BridgeLabz nginx demo</h1>
     <p>This page is served directly by nginx.</p>
+    <!-- Send this route through nginx to the standalone Java HTTP server. -->
     <a href="/http-demo/">Open the proxied Java HTTP server</a>
 </main>
 </body>

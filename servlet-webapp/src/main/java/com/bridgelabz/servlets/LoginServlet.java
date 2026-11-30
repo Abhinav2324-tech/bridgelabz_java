@@ -1,3 +1,7 @@
+/*
+ * Processes login requests and selects the result view according to the
+ * account check.
+ */
 package com.bridgelabz.servlets;
 
 import jakarta.servlet.ServletException;
@@ -13,6 +17,7 @@ public class LoginServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        // Handle the GET request and prepare the text or view returned to the browser.
         response.setHeader("Cache-Control", "no-store");
         request.getRequestDispatcher("/WEB-INF/login.jsp").forward(request, response);
     }
@@ -20,6 +25,7 @@ public class LoginServlet extends HttpServlet {
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        // Read the fields submitted by the form before selecting a response.
         request.setCharacterEncoding("UTF-8");
         response.setHeader("Cache-Control", "no-store");
         String name = request.getParameter("user");
@@ -44,6 +50,7 @@ public class LoginServlet extends HttpServlet {
 
     private void showError(HttpServletRequest request, HttpServletResponse response, int status, String message)
             throws ServletException, IOException {
+        // Set the error status and message before forwarding back to the form.
         response.setStatus(status);
         request.setAttribute("errorMessage", message);
         request.getRequestDispatcher("/WEB-INF/login.jsp").forward(request, response);

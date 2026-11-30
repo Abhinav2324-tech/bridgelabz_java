@@ -1,3 +1,6 @@
+/*
+ * Stores and looks up the servlet application's account details.
+ */
 package com.bridgelabz.servlets;
 
 import javax.crypto.SecretKeyFactory;
@@ -15,6 +18,7 @@ final class AccountStore {
     private final ConcurrentMap<String, Credentials> accounts = new ConcurrentHashMap<>();
 
     private AccountStore() {
+        // Store the values needed by the account store.
         register("Narayan", "BridgeLabz1!");
     }
 
@@ -34,6 +38,7 @@ final class AccountStore {
     }
 
     private static byte[] deriveHash(String password, byte[] salt) {
+        // Look up the encoded used by this operation.
         char[] characters = password.toCharArray();
         PBEKeySpec spec = new PBEKeySpec(characters, salt, 600_000, 256);
         try {

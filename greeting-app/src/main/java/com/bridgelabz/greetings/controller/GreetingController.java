@@ -1,3 +1,6 @@
+/*
+ * Maps greeting HTTP requests to greeting service operations.
+ */
 package com.bridgelabz.greetings.controller;
 
 import com.bridgelabz.greetings.dto.GreetingResponse;
@@ -26,6 +29,7 @@ public class GreetingController {
     private final GreetingService greetingService;
 
     public GreetingController(GreetingService greetingService) {
+        // Store the values needed by the greeting controller.
         this.greetingService = greetingService;
     }
 
@@ -37,9 +41,11 @@ public class GreetingController {
 
     @PostMapping
     public ResponseEntity<GreetingResponse> create(@RequestBody(required = false) GreetingRequest request) {
+        // Build the HTTP response from the result of this operation.
         GreetingResponse greeting = greetingService.create(request);
         URI location = ServletUriComponentsBuilder.fromCurrentRequest()
                 .path("/{id}").buildAndExpand(greeting.id()).toUri();
+        // Build the HTTP response from the operation's result.
         return ResponseEntity.created(location).body(greeting);
     }
 
@@ -60,7 +66,9 @@ public class GreetingController {
 
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> delete(@PathVariable long id) {
+        // Build the HTTP response from the result of this operation.
         greetingService.delete(id);
+        // Build the HTTP response from the operation's result.
         return ResponseEntity.noContent().build();
     }
 }

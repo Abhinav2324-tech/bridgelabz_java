@@ -1,3 +1,6 @@
+/*
+ * Handles the basic servlet demonstration request.
+ */
 package com.bridgelabz.servlets;
 
 import jakarta.servlet.annotation.WebServlet;
@@ -11,6 +14,7 @@ import java.io.IOException;
 public class FirstServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
+        // Handle the GET request and prepare the text or view returned to the browser.
         response.setContentType("text/html;charset=UTF-8");
         response.getWriter().print("""
                 <!doctype html>

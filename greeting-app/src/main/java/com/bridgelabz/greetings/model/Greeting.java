@@ -1,3 +1,6 @@
+/*
+ * Represents the greeting fields persisted by the greeting application.
+ */
 package com.bridgelabz.greetings.model;
 
 import jakarta.persistence.Column;
@@ -23,6 +26,7 @@ public class Greeting {
     }
 
     public Greeting(String message) {
+        // Store the values needed by the greeting.
         this.message = message;
     }
 
