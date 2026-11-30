@@ -11,6 +11,7 @@ public class RestaurantTableReservations {
         boolean reserved;
 
         Table(int number, int seats) {
+            // Store the values needed by the table.
             this.number = number;
             this.seats = seats;
         }
@@ -21,6 +22,7 @@ public class RestaurantTableReservations {
     }
 
     static Table reserve(Table[] tables, int partySize) {
+        // Reject the invalid input before it reaches the calculation.
         if (partySize <= 0) {
             throw new IllegalArgumentException("Party size must be positive");
         }
@@ -38,6 +40,7 @@ public class RestaurantTableReservations {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Table[] tables = {new Table(1, 6), new Table(2, 2), new Table(3, 4)};
         Table first = reserve(tables, 3);
         Table second = reserve(tables, 4);

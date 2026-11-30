@@ -9,10 +9,12 @@ public class GymMembership {
     private final int months;
 
     GymMembership() {
+        // Store the values needed by the gym membership.
         this("Guest", 1);
     }
 
     GymMembership(String member, int months) {
+        // Store the values needed by the gym membership.
         if (months < 1) {
             throw new IllegalArgumentException("At least one unit is required");
         }
@@ -30,6 +32,7 @@ public class GymMembership {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var guest = new GymMembership();
         var original = new GymMembership("Anu", 3);
         var copy = new GymMembership(original);

@@ -12,12 +12,14 @@ public class MobilePhone {
     private double price;
 
     public MobilePhone(String brand, String model, double price) {
+        // Store the values needed by the mobile phone.
         this.brand = brand;
         this.model = model;
         this.price = price;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Brand: " + brand);
         System.out.println("Model: " + model);
         System.out.println("Price: " + price);
@@ -25,6 +27,7 @@ public class MobilePhone {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.print("Enter phone brand: ");

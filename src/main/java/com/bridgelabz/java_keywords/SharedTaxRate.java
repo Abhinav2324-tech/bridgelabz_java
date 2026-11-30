@@ -10,6 +10,7 @@ public class SharedTaxRate {
     private final int amount;
 
     SharedTaxRate(int number, int amount) {
+        // Store the values needed by the shared tax rate.
         this.number = number;
         this.amount = amount;
     }
@@ -27,6 +28,7 @@ public class SharedTaxRate {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var first = new SharedTaxRate(1, 200);
         var second = new SharedTaxRate(2, 300);
         setTax(10);

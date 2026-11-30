@@ -1,3 +1,6 @@
+/*
+ * Represents a student record and the fields used by the exercise.
+ */
 package com.bridgelabz.java_constructors.Level_2;
 import java.util.Scanner;
 
@@ -6,6 +9,7 @@ import java.util.Scanner;
     protected String name;
     private double cgpa;
     public Student(int rollNumber,String name,double cgpa){
+        // Store the values needed by the student.
         this.name=name;
         this.rollNumber=rollNumber;
         this.cgpa=cgpa;
@@ -17,6 +21,7 @@ import java.util.Scanner;
         this.cgpa=cgpa;
     }
     public void displayDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Name:"+name);
         System.out.println("RollNumber:"+rollNumber);
         System.out.println("CGPA"+cgpa);
@@ -24,6 +29,7 @@ import java.util.Scanner;
 }
  class PostGraduateStudent extends Student{
         public PostGraduateStudent(int rollNumber,String name,double cgpa){
+            // Store the values needed by the post graduate student.
             super(rollNumber, name, cgpa);
         }
         public void displayProtectedName(){
@@ -31,6 +37,7 @@ import java.util.Scanner;
         }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter roll number:");
         int rollNumber = input.nextInt();

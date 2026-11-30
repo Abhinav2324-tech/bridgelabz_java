@@ -11,6 +11,7 @@ public class EquipmentBookingTypes {
         protected final int rate;
 
         Equipment(String name, int rate) {
+            // Store the values needed by the equipment.
             this.name = name;
             this.rate = rate;
         }
@@ -20,12 +21,14 @@ public class EquipmentBookingTypes {
         }
 
         void display() {
+            // Print the fields that describe the current object.
             System.out.println(name + ": " + amount());
         }
     }
 
     static class Projector extends Equipment {
         Projector(int rate) {
+            // Store the values needed by the projector.
             super("Projector", rate);
         }
 
@@ -37,6 +40,7 @@ public class EquipmentBookingTypes {
 
     static class Speaker extends Equipment {
         Speaker(int rate) {
+            // Store the values needed by the speaker.
             super("Speaker", rate);
         }
 
@@ -47,6 +51,7 @@ public class EquipmentBookingTypes {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Equipment[] examples = {new Projector(120), new Speaker(120)};
         // The overridden method is selected using each object's subclass.
         for (Equipment example : examples) {

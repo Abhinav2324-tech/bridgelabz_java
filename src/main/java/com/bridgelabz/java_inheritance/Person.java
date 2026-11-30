@@ -1,3 +1,7 @@
+/*
+ * Represents a person and demonstrates how their information is set or
+ * extended in this exercise.
+ */
 package com.bridgelabz.java_inheritance;
 /*
 This program demonstrates hierarchical inheritance using a school system.
@@ -14,11 +18,13 @@ class Person {
     protected int age;
 
     public Person(String name, int age) {
+        // Store the values needed by the person.
         this.name = name;
         this.age = age;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
     }
@@ -33,6 +39,7 @@ class Teacher extends Person {
     private String subject;
 
     public Teacher(String name, int age, String subject) {
+        // Store the values needed by the teacher.
         super(name, age);
         this.subject = subject;
     }
@@ -44,6 +51,7 @@ class Teacher extends Person {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Subject: " + subject);
     }
@@ -54,6 +62,7 @@ class Student extends Person {
     private String grade;
 
     public Student(String name, int age, String grade) {
+        // Store the values needed by the student.
         super(name, age);
         this.grade = grade;
     }
@@ -65,6 +74,7 @@ class Student extends Person {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Grade: " + grade);
     }
@@ -75,6 +85,7 @@ class Staff extends Person {
     private String department;
 
     public Staff(String name, int age, String department) {
+        // Store the values needed by the staff.
         super(name, age);
         this.department = department;
     }
@@ -86,12 +97,14 @@ class Staff extends Person {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Department: " + department);
     }
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Teacher name:");

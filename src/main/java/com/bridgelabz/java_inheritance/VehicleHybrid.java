@@ -1,3 +1,7 @@
+/*
+ * Shows how vehicle classes combine inherited behavior with implementation
+ * of an interface.
+ */
 package com.bridgelabz.java_inheritance;
 import java.util.Scanner;
 
@@ -5,16 +9,19 @@ class VehicleHybrid {
     protected int maxSpeed;
     protected String model;
     public VehicleHybrid(int maxSpeed,String model){
+        // Store the values needed by the vehicle hybrid.
         this.maxSpeed=maxSpeed;
         this.model=model;
     }
     public void displayDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Max Speed is: "+maxSpeed);
         System.out.println("Model is: "+model);
     }
 }
 class ElectricVehicle extends VehicleHybrid{
     ElectricVehicle(int maxSpeed,String model){
+        // Store the values needed by the electric vehicle.
         super(maxSpeed, model);
     }
     public void charge(){
@@ -26,6 +33,7 @@ interface Refuelable{
 }
 class PetrolVehicle extends VehicleHybrid implements Refuelable{
     PetrolVehicle(int maxSpeed, String model){
+        // Store the values needed by the petrol vehicle.
         super(maxSpeed, model);
     }
     public void refuel(){
@@ -33,6 +41,7 @@ class PetrolVehicle extends VehicleHybrid implements Refuelable{
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
         System.out.println("Enter electric vehicle model:");
         String evModel=input.nextLine();

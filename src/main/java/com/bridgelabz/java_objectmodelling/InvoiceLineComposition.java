@@ -14,6 +14,7 @@ public class InvoiceLineComposition {
         final int quantity;
 
         Line(String name, int price, int quantity) {
+            // Store the values needed by the line.
             this.name = name;
             this.price = price;
             this.quantity = quantity;
@@ -39,6 +40,7 @@ public class InvoiceLineComposition {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var invoice = new InvoiceLineComposition();
         invoice.add("Pen", 20, 3);
         invoice.add("Book", 100, 2);

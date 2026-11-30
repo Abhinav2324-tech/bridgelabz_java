@@ -1,3 +1,7 @@
+/*
+ * Represents an account balance and the banking operations offered by the
+ * exercise.
+ */
 package com.bridgelabz.java_inheritance;
 /*
 This program demonstrates hierarchical inheritance using a banking system.
@@ -14,11 +18,13 @@ class BankAccount {
     protected double balance;
 
     public BankAccount(long accountNumber, double balance) {
+        // Store the values needed by the bank account.
         this.accountNumber = accountNumber;
         this.balance = balance;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Account Number: " + accountNumber);
         System.out.println("Balance: " + balance);
     }
@@ -33,6 +39,7 @@ class SavingsAccount extends BankAccount {
     private double interestRate;
 
     public SavingsAccount(long accountNumber, double balance, double interestRate) {
+        // Store the values needed by the savings account.
         super(accountNumber, balance);
         this.interestRate = interestRate;
     }
@@ -44,6 +51,7 @@ class SavingsAccount extends BankAccount {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Interest Rate: " + interestRate + "%");
     }
@@ -54,6 +62,7 @@ class CheckingAccount extends BankAccount {
     private double withdrawalLimit;
 
     public CheckingAccount(long accountNumber, double balance, double withdrawalLimit) {
+        // Store the values needed by the checking account.
         super(accountNumber, balance);
         this.withdrawalLimit = withdrawalLimit;
     }
@@ -65,6 +74,7 @@ class CheckingAccount extends BankAccount {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Withdrawal Limit: " + withdrawalLimit);
     }
@@ -75,6 +85,7 @@ class FixedDepositAccount extends BankAccount {
     private int depositPeriod;
 
     public FixedDepositAccount(long accountNumber, double balance, int depositPeriod) {
+        // Store the values needed by the fixed deposit account.
         super(accountNumber, balance);
         this.depositPeriod = depositPeriod;
     }
@@ -86,12 +97,14 @@ class FixedDepositAccount extends BankAccount {
 
     @Override
     public void displayDetails() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayDetails();
         System.out.println("Deposit Period: " + depositPeriod + " years");
     }
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Savings Account Number:");

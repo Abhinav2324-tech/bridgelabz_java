@@ -10,9 +10,11 @@ public class StudentResultManagement {
         private final int[] marks;
 
         Student(String name, int... marks) {
+            // Store the values needed by the student.
             if (marks.length != 5) {
                 throw new IllegalArgumentException("Exactly five marks are required");
             }
+            // Visit each mark in the marks.
             for (int mark : marks) {
                 if (mark < 0 || mark > 100) {
                     throw new IllegalArgumentException("Marks must be between 0 and 100");
@@ -48,6 +50,7 @@ public class StudentResultManagement {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Student[] students = {
                 new Student("Anu", 80, 88, 91, 85, 90),
                 new Student("Mira", 90, 95, 94, 89, 92),
@@ -56,6 +59,7 @@ public class StudentResultManagement {
                 new Student("Kabir", 70, 72, 68, 74, 76)
         };
         Student topper = students[0];
+        // Visit each student in the students.
         for (Student student : students) {
             System.out.printf("%s: %d, %.1f%%, grade %s%n",
                     student.name, student.total(), student.average(), student.grade());

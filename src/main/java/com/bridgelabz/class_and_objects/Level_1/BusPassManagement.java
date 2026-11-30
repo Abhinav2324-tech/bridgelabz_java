@@ -10,6 +10,7 @@ public class BusPassManagement {
     private int rides;
 
     BusPassManagement(String passenger, int rides, int lastValidDay) {
+        // Store the values needed by the bus pass management.
         if (rides < 0 || lastValidDay < 1) {
             throw new IllegalArgumentException("Invalid pass");
         }
@@ -28,9 +29,11 @@ public class BusPassManagement {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         BusPassManagement[] passes = {new BusPassManagement("Anu", 2, 12),
                 new BusPassManagement("Ravi", 3, 8), new BusPassManagement("Neha", 0, 15)};
         int accepted = 0;
+        // Visit each pass in the passes.
         for (var pass : passes) {
             boolean used = pass.use(10);
             accepted += used ? 1 : 0;

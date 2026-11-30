@@ -10,10 +10,12 @@ public class WorkshopEnrollmentCount {
     private final int days;
 
     WorkshopEnrollmentCount(String attendee) {
+        // Store the values needed by the workshop enrollment count.
         this(attendee, 1);
     }
 
     WorkshopEnrollmentCount(String attendee, int days) {
+        // Store the values needed by the workshop enrollment count.
         if (attendee.isBlank() || days < 1) {
             throw new IllegalArgumentException("Invalid booking");
         }
@@ -28,6 +30,7 @@ public class WorkshopEnrollmentCount {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var first = new WorkshopEnrollmentCount("Anu");
         var second = new WorkshopEnrollmentCount("Mira", 3);
         assert bookingCount == 2 && first.fee() == 200 && second.fee() == 600;

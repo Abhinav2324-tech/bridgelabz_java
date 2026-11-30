@@ -9,10 +9,12 @@ public class EquipmentRental {
     private final int days;
 
     EquipmentRental() {
+        // Store the values needed by the equipment rental.
         this("Guest", 1);
     }
 
     EquipmentRental(String renter, int days) {
+        // Store the values needed by the equipment rental.
         if (days < 1) {
             throw new IllegalArgumentException("At least one unit is required");
         }
@@ -30,6 +32,7 @@ public class EquipmentRental {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var guest = new EquipmentRental();
         var original = new EquipmentRental("Neha", 2);
         var copy = new EquipmentRental(original);

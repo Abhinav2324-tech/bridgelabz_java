@@ -24,6 +24,7 @@ public class CourierChargeOptions {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Parcel[] options = {new LocalParcel(), new ExpressParcel()};
         int kilograms = 4;
         // Call the same cost method for both types through the abstract class.

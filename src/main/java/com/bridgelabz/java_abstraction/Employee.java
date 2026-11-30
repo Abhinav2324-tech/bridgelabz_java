@@ -1,3 +1,7 @@
+/*
+ * Represents employee data and applies the employee behavior for this OOP
+ * example.
+ */
 package com.bridgelabz.java_abstraction;
 import java.util.Scanner;
 
@@ -10,6 +14,7 @@ abstract class Employee implements Department{
     private String name;
     private double baseSalary;
     Employee(int employeeID,String name,double baseSalary){
+        // Store the values needed by the employee.
         this.employeeID=employeeID;
         this.name=name;
         this.baseSalary=baseSalary;
@@ -34,6 +39,7 @@ abstract class Employee implements Department{
     }
     public abstract double calculateSalary();
     public void displayDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Employee ID: "+employeeID);
         System.out.println("Employee name: "+name);
         System.out.println("Employee salary: "+baseSalary);
@@ -43,6 +49,7 @@ abstract class Employee implements Department{
 class FullTimeEmployee extends Employee{
     private String department;
     FullTimeEmployee(int employeeID,String name,double baseSalary){
+        // Store the values needed by the full time employee.
         super(employeeID, name, baseSalary);
     }
     public void assignDepartment(String department){
@@ -54,6 +61,7 @@ class FullTimeEmployee extends Employee{
         System.out.println("Department is: "+department);
     }
     public double calculateSalary(){
+        // Use the supplied values to calculate the salary.
         return getBaseSalary();
     }
 }
@@ -61,12 +69,14 @@ class PartTimeEmployee extends Employee{
     private String department;
     private int workHours;
     PartTimeEmployee(int employeeID, String name, double baseSalary,int workHours){
+        // Store the values needed by the part time employee.
         super(employeeID, name, baseSalary);
         this.workHours=workHours;
     }
 
     @Override
     public double calculateSalary() {
+        // Use the supplied values to calculate the salary.
         return getBaseSalary()*workHours;
     }
     public void assignDepartment(String Department){
@@ -77,6 +87,7 @@ class PartTimeEmployee extends Employee{
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
         System.out.println("Enter full time employee ID:");
         int fullTimeID=input.nextInt();

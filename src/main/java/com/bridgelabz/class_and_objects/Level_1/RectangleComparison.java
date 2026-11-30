@@ -9,10 +9,12 @@ public class RectangleComparison {
     private final int width;
 
     RectangleComparison() {
+        // Store the values needed by the rectangle comparison.
         this(1, 1);
     }
 
     RectangleComparison(int length, int width) {
+        // Store the values needed by the rectangle comparison.
         if (length <= 0 || width <= 0) {
             throw new IllegalArgumentException("Sides must be positive");
         }
@@ -21,6 +23,7 @@ public class RectangleComparison {
     }
 
     RectangleComparison(RectangleComparison other) {
+        // Store the values needed by the rectangle comparison.
         this(other.length, other.width);
     }
 
@@ -37,6 +40,7 @@ public class RectangleComparison {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         RectangleComparison wide = new RectangleComparison(6, 3);
         RectangleComparison[] examples = {new RectangleComparison(), wide,
                 new RectangleComparison(wide), new RectangleComparison(4, 4)};

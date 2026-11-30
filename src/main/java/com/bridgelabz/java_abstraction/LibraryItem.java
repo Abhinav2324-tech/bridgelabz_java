@@ -1,3 +1,6 @@
+/*
+ * Models reservable library items with item-specific loan periods.
+ */
 package com.bridgelabz.java_abstraction;
 /*
 This program demonstrates a Library Management System using
@@ -24,6 +27,7 @@ abstract class LibraryItem implements Reservable {
     private boolean available;
 
     public LibraryItem(int itemId, String title, String author) {
+        // Store the values needed by the library item.
         this.itemId = itemId;
         this.title = title;
         this.author = author;
@@ -73,6 +77,7 @@ abstract class LibraryItem implements Reservable {
     public abstract int getLoanDuration();
 
     public void getItemDetails() {
+        // Look up the loan duration used by this operation.
         System.out.println("Item ID: " + itemId);
         System.out.println("Title: " + title);
         System.out.println("Author: " + author);
@@ -84,6 +89,7 @@ abstract class LibraryItem implements Reservable {
 class Book extends LibraryItem {
 
     public Book(int itemId, String title, String author) {
+        // Store the values needed by the book.
         super(itemId, title, author);
     }
 
@@ -94,6 +100,7 @@ class Book extends LibraryItem {
 
     @Override
     public void reserveItem(String borrowerName) {
+        // Check the availability before continuing with the operation.
         if (checkAvailability()) {
             setBorrowerName(borrowerName);
             setAvailable(false);
@@ -112,6 +119,7 @@ class Book extends LibraryItem {
 class Magazine extends LibraryItem {
 
     public Magazine(int itemId, String title, String author) {
+        // Store the values needed by the magazine.
         super(itemId, title, author);
     }
 
@@ -122,6 +130,7 @@ class Magazine extends LibraryItem {
 
     @Override
     public void reserveItem(String borrowerName) {
+        // Check the availability before continuing with the operation.
         if (checkAvailability()) {
             setBorrowerName(borrowerName);
             setAvailable(false);
@@ -140,6 +149,7 @@ class Magazine extends LibraryItem {
 class DVD extends LibraryItem {
 
     public DVD(int itemId, String title, String author) {
+        // Store the values needed by the dvd.
         super(itemId, title, author);
     }
 
@@ -150,6 +160,7 @@ class DVD extends LibraryItem {
 
     @Override
     public void reserveItem(String borrowerName) {
+        // Check the availability before continuing with the operation.
         if (checkAvailability()) {
             setBorrowerName(borrowerName);
             setAvailable(false);
@@ -169,6 +180,7 @@ class DVD extends LibraryItem {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Book ID:");

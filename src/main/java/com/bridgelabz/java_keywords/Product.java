@@ -1,3 +1,7 @@
+/*
+ * Represents a product, its details, and the class behavior used in the
+ * exercise.
+ */
 package com.bridgelabz.java_keywords;
 
 /*
@@ -19,6 +23,7 @@ public class Product {
     private static double discount = 10.0;
 
     public Product(String productName, double price, int quantity, int productID) {
+        // Store the values needed by the product.
         this.productName = productName;
         this.price = price;
         this.quantity = quantity;
@@ -30,7 +35,9 @@ public class Product {
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         double totalPrice = price * quantity;
+        // Calculate the discount amount from the values prepared above.
         double discountAmount = totalPrice * discount / 100;
         double finalPrice = totalPrice - discountAmount;
 
@@ -44,6 +51,7 @@ public class Product {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter product ID:");

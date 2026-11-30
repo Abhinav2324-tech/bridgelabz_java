@@ -12,6 +12,7 @@ public class SportsTeamRoster {
         final String name;
 
         Player(String name) {
+            // Store the values needed by the player.
             this.name = name;
         }
     }
@@ -21,6 +22,7 @@ public class SportsTeamRoster {
         private final List<Player> players = new ArrayList<>();
 
         Team(String name) {
+            // Store the values needed by the team.
             this.name = name;
         }
 
@@ -37,6 +39,7 @@ public class SportsTeamRoster {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Player first = new Player("Anu");
         Team a = new Team("Blue");
         Team b = new Team("Red");

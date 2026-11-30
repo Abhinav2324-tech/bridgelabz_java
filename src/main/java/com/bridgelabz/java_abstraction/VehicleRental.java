@@ -1,3 +1,6 @@
+/*
+ * Shows how different vehicles implement their own rental cost calculation.
+ */
 package com.bridgelabz.java_abstraction;
 /*
 This program demonstrates a Vehicle Rental Management System using
@@ -24,6 +27,7 @@ abstract class Vehicle implements Insurable {
 
     public Vehicle(String vehicleNumber, String type, double rentalRate,
                    String insurancePolicyNumber) {
+        // Store the values needed by the vehicle.
         this.vehicleNumber = vehicleNumber;
         this.type = type;
         this.rentalRate = rentalRate;
@@ -65,6 +69,7 @@ abstract class Vehicle implements Insurable {
     public abstract double calculateRentalCost(int days);
 
     public void displayDetails(int days) {
+        // Print the fields that describe the current object.
         System.out.println("Vehicle Number: " + vehicleNumber);
         System.out.println("Vehicle Type: " + type);
         System.out.println("Rental Rate: " + rentalRate);
@@ -78,21 +83,25 @@ class Car extends Vehicle {
 
     public Car(String vehicleNumber, double rentalRate,
                String insurancePolicyNumber) {
+        // Store the values needed by the car.
         super(vehicleNumber, "Car", rentalRate, insurancePolicyNumber);
     }
 
     @Override
     public double calculateRentalCost(int days) {
+        // Use the supplied values to calculate the rental cost.
         return getRentalRate() * days;
     }
 
     @Override
     public double calculateInsurance() {
+        // Use the supplied values to calculate the insurance.
         return getRentalRate() * 0.10;
     }
 
     @Override
     public void getInsuranceDetails() {
+        // Look up the insurance policy number used by this operation.
         System.out.println("Insurance Policy Number: "
                 + getInsurancePolicyNumber());
     }
@@ -102,21 +111,25 @@ class Bike extends Vehicle {
 
     public Bike(String vehicleNumber, double rentalRate,
                 String insurancePolicyNumber) {
+        // Store the values needed by the bike.
         super(vehicleNumber, "Bike", rentalRate, insurancePolicyNumber);
     }
 
     @Override
     public double calculateRentalCost(int days) {
+        // Use the supplied values to calculate the rental cost.
         return getRentalRate() * days;
     }
 
     @Override
     public double calculateInsurance() {
+        // Use the supplied values to calculate the insurance.
         return getRentalRate() * 0.05;
     }
 
     @Override
     public void getInsuranceDetails() {
+        // Look up the insurance policy number used by this operation.
         System.out.println("Insurance Policy Number: "
                 + getInsurancePolicyNumber());
     }
@@ -126,21 +139,25 @@ class Truck extends Vehicle {
 
     public Truck(String vehicleNumber, double rentalRate,
                  String insurancePolicyNumber) {
+        // Store the values needed by the truck.
         super(vehicleNumber, "Truck", rentalRate, insurancePolicyNumber);
     }
 
     @Override
     public double calculateRentalCost(int days) {
+        // Use the supplied values to calculate the rental cost.
         return getRentalRate() * days;
     }
 
     @Override
     public double calculateInsurance() {
+        // Use the supplied values to calculate the insurance.
         return getRentalRate() * 0.15;
     }
 
     @Override
     public void getInsuranceDetails() {
+        // Look up the insurance policy number used by this operation.
         System.out.println("Insurance Policy Number: "
                 + getInsurancePolicyNumber());
     }
@@ -150,6 +167,7 @@ public class VehicleRental {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Car Vehicle Number:");

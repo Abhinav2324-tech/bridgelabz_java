@@ -10,6 +10,7 @@ public class CourseSeatLimit {
     private int enrolled;
 
     CourseSeatLimit(String name) {
+        // Store the values needed by the course seat limit.
         this.name = name;
     }
 
@@ -23,6 +24,7 @@ public class CourseSeatLimit {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var java = new CourseSeatLimit("Java");
         var sql = new CourseSeatLimit("SQL");
         boolean added = java.add(28);

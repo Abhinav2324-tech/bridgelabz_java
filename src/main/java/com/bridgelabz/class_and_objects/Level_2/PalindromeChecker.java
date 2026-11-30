@@ -1,3 +1,6 @@
+/*
+ * Checks whether the supplied text reads the same in both directions.
+ */
 package com.bridgelabz.class_and_objects.Level_2;
 /*
 This program creates a PalindromeChecker class with text as an attribute.
@@ -12,11 +15,13 @@ public class PalindromeChecker {
     private String text;
 
     public PalindromeChecker(String text) {
+        // Store the values needed by the palindrome checker.
         this.text = text;
     }
 
     public boolean isPalindrome() {
 
+        // Evaluate the conditions together before returning the decision.
         String reverse = "";
 
         for (int i = text.length() - 1; i >= 0; i--) {
@@ -36,6 +41,7 @@ public class PalindromeChecker {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter a string:");

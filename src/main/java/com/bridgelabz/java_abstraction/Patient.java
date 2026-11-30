@@ -1,3 +1,6 @@
+/*
+ * Models patient data and the patient behavior defined by the exercise.
+ */
 package com.bridgelabz.java_abstraction;
 /*
 This program demonstrates a Hospital Patient Management System using
@@ -24,6 +27,7 @@ abstract class Patient implements MedicalRecord {
     private String medicalHistory;
 
     public Patient(int patientId, String name, int age) {
+        // Store the values needed by the patient.
         this.patientId = patientId;
         this.name = name;
         this.age = age;
@@ -72,6 +76,7 @@ abstract class Patient implements MedicalRecord {
     public abstract double calculateBill();
 
     public void getPatientDetails() {
+        // Resolve the patient details from the values available to this method.
         System.out.println("Patient ID: " + patientId);
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
@@ -87,6 +92,7 @@ class InPatient extends Patient {
 
     public InPatient(int patientId, String name, int age,
                      int numberOfDays, double roomChargePerDay) {
+        // Store the values needed by the in patient.
         super(patientId, name, age);
         this.numberOfDays = numberOfDays;
         this.roomChargePerDay = roomChargePerDay;
@@ -94,6 +100,7 @@ class InPatient extends Patient {
 
     @Override
     public double calculateBill() {
+        // Use the supplied values to calculate the bill.
         return numberOfDays * roomChargePerDay;
     }
 
@@ -105,6 +112,7 @@ class InPatient extends Patient {
 
     @Override
     public void viewRecords() {
+        // Look up the diagnosis used by this operation.
         System.out.println("Diagnosis: " + getDiagnosis());
         System.out.println("Medical History: " + getMedicalHistory());
     }
@@ -117,6 +125,7 @@ class OutPatient extends Patient {
 
     public OutPatient(int patientId, String name, int age,
                       double consultationFee, double medicineCharge) {
+        // Store the values needed by the out patient.
         super(patientId, name, age);
         this.consultationFee = consultationFee;
         this.medicineCharge = medicineCharge;
@@ -124,6 +133,7 @@ class OutPatient extends Patient {
 
     @Override
     public double calculateBill() {
+        // Use the supplied values to calculate the bill.
         return consultationFee + medicineCharge;
     }
 
@@ -135,6 +145,7 @@ class OutPatient extends Patient {
 
     @Override
     public void viewRecords() {
+        // Look up the diagnosis used by this operation.
         System.out.println("Diagnosis: " + getDiagnosis());
         System.out.println("Medical History: " + getMedicalHistory());
     }
@@ -142,6 +153,7 @@ class OutPatient extends Patient {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter InPatient ID:");

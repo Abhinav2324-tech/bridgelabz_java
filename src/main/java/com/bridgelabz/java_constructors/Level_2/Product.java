@@ -1,3 +1,7 @@
+/*
+ * Represents a product, its details, and the class behavior used in the
+ * exercise.
+ */
 package com.bridgelabz.java_constructors.Level_2;
 import java.util.Scanner;
 
@@ -6,11 +10,13 @@ public class Product {
     private double price;
     private static int totalProducts = 0;
     public Product(String productName,double price){
+        // Store the values needed by the product.
         this.productName=productName;
         this.price=price;
         totalProducts++;
     }
     public void displayProductDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Name of the product is:"+productName);
         System.out.println("Price of the product is:"+price);
     }
@@ -19,6 +25,7 @@ public class Product {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter product 1 name:");
         String name1=input.nextLine();

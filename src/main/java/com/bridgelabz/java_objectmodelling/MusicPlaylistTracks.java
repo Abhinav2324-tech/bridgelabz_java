@@ -12,6 +12,7 @@ public class MusicPlaylistTracks {
         final String name;
 
         Track(String name) {
+            // Store the values needed by the track.
             this.name = name;
         }
     }
@@ -21,6 +22,7 @@ public class MusicPlaylistTracks {
         private final List<Track> tracks = new ArrayList<>();
 
         Playlist(String name) {
+            // Store the values needed by the playlist.
             this.name = name;
         }
 
@@ -37,6 +39,7 @@ public class MusicPlaylistTracks {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Track first = new Track("Warmup");
         Playlist a = new Playlist("Morning");
         Playlist b = new Playlist("Evening");

@@ -10,6 +10,7 @@ public class ParcelTypeLabels {
         final int pages;
 
         Letter(int trackingId, int pages) {
+            // Store the values needed by the letter.
             this.trackingId = trackingId;
             this.pages = pages;
         }
@@ -20,6 +21,7 @@ public class ParcelTypeLabels {
         final int kilograms;
 
         Box(int trackingId, int kilograms) {
+            // Store the values needed by the box.
             this.trackingId = trackingId;
             this.kilograms = kilograms;
         }
@@ -37,6 +39,7 @@ public class ParcelTypeLabels {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         String letter = label(new Letter(101, 5));
         String box = label(new Box(102, 3));
         assert letter.equals("101: 5 pages") && box.equals("102: 3 kg");

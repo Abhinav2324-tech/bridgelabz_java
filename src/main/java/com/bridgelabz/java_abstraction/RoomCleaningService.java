@@ -39,6 +39,7 @@ public class RoomCleaningService {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Cleaning basic = new Standard();
         Cleaning deep = new DeepCleaning();
         assert basic.quote(2) == 400 && deep.quote(2) == 800;

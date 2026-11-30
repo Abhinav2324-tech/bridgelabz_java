@@ -8,10 +8,12 @@ public class FamilyTicketOptions {
     private final long total;
 
     FamilyTicketOptions(int adults) {
+        // Store the values needed by the family ticket options.
         this(adults, 0);
     }
 
     FamilyTicketOptions(int adults, int children) {
+        // Store the values needed by the family ticket options.
         if (adults < 0 || children < 0 || adults == 0 && children == 0) {
             throw new IllegalArgumentException("Enter a nonempty group");
         }
@@ -20,6 +22,7 @@ public class FamilyTicketOptions {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var single = new FamilyTicketOptions(1);
         var family = new FamilyTicketOptions(2, 3);
         assert single.total == 150 && family.total == 570;

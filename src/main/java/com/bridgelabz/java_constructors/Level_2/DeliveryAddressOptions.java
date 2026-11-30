@@ -9,14 +9,17 @@ public class DeliveryAddressOptions {
     private final long total;
 
     DeliveryAddressOptions(int subtotal) {
+        // Store the values needed by the delivery address options.
         this(subtotal, "Pickup counter", 0);
     }
 
     DeliveryAddressOptions(int subtotal, String address) {
+        // Store the values needed by the delivery address options.
         this(subtotal, address, 40);
     }
 
     private DeliveryAddressOptions(int subtotal, String address, int fee) {
+        // Store the values needed by the delivery address options.
         if (subtotal < 0 || address.isBlank()) {
             throw new IllegalArgumentException("Invalid order");
         }
@@ -26,6 +29,7 @@ public class DeliveryAddressOptions {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var pickup = new DeliveryAddressOptions(300);
         var delivery = new DeliveryAddressOptions(300, "12 Main Road");
         assert pickup.total == 300 && delivery.total == 340;

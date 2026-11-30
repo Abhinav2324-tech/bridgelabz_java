@@ -11,6 +11,7 @@ public class StoreInventoryManagement {
         private int stock;
 
         Item(String name, int price, int stock) {
+            // Store the values needed by the item.
             if (price < 0 || stock < 0) {
                 throw new IllegalArgumentException("Invalid item figures");
             }
@@ -28,6 +29,7 @@ public class StoreInventoryManagement {
         }
 
         void restock(int quantity) {
+            // Reject the invalid input before it reaches the calculation.
             if (quantity <= 0) {
                 throw new IllegalArgumentException("Quantity must be positive");
             }
@@ -48,6 +50,7 @@ public class StoreInventoryManagement {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Item pens = new Item("Pen", 10, 8);
         Item books = new Item("Book", 50, 5);
         boolean sold = pens.sell(6);

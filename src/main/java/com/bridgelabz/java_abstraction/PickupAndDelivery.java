@@ -19,6 +19,7 @@ public class PickupAndDelivery {
         private final int kilometers;
 
         HomeDelivery(int kilometers) {
+            // Store the values needed by the home delivery.
             if (kilometers < 0 || kilometers > 100) {
                 throw new IllegalArgumentException("Distance must be between 0 and 100 km");
             }
@@ -36,6 +37,7 @@ public class PickupAndDelivery {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         long collected = total(300, new Pickup());
         long delivered = total(300, new HomeDelivery(5));
         assert collected == 300 && delivered == 350;

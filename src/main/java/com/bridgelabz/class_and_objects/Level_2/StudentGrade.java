@@ -1,3 +1,7 @@
+/*
+ * Calculates percentages from subject marks and assigns grades using score
+ * thresholds.
+ */
 package com.bridgelabz.class_and_objects.Level_2;
 import java.util.Scanner;
 
@@ -6,11 +10,13 @@ public class StudentGrade {
     int rollNumber;
     int marks;
     public StudentGrade(String name,int rollNumber,int marks){
+        // Store the values needed by the student grade.
         this.name=name;
         this.rollNumber=rollNumber;
         this.marks=marks;
     }
     public String calculateGrade(){
+        // Use the supplied values to calculate the grade.
         if(marks>=90){
             return "A";
         }
@@ -28,6 +34,7 @@ public class StudentGrade {
         }
     }
     public void displayDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Name of the student is:"+name);
         System.out.println("Roll Number of the student is:"+rollNumber);
         System.out.println("Marks of the student is:"+marks);
@@ -35,6 +42,7 @@ public class StudentGrade {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the name of the student:");
         String name=input.nextLine();

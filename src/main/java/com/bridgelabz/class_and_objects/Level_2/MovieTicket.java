@@ -1,3 +1,7 @@
+/*
+ * Represents a movie reservation and the ticket operations offered by the
+ * example.
+ */
 package com.bridgelabz.class_and_objects.Level_2;
 /*
 This program creates a MovieTicket class with movie name,
@@ -14,6 +18,7 @@ public class MovieTicket {
     private double price;
 
     public MovieTicket(String movieName) {
+        // Store the values needed by the movie ticket.
         this.movieName = movieName;
     }
 
@@ -24,6 +29,7 @@ public class MovieTicket {
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Movie Name: " + movieName);
         System.out.println("Seat Number: " + seatNumber);
         System.out.println("Ticket Price: " + price);
@@ -31,6 +37,7 @@ public class MovieTicket {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter movie name:");

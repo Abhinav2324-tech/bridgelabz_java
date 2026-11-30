@@ -24,6 +24,7 @@ public class MuseumAdmissionTypes {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Admission[] options = {new StudentAdmission(), new VisitorAdmission()};
         int tickets = 4;
         // Call the same cost method for both types through the abstract class.

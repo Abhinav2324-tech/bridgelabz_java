@@ -1,3 +1,7 @@
+/*
+ * Represents course information and the course operations demonstrated in
+ * this example.
+ */
 package com.bridgelabz.java_constructors.Level_2;
 import java.util.Scanner;
 
@@ -7,11 +11,13 @@ public class Course {
     private double fee;
     private static String instituteName="Bridgelabz";
     public Course(String courseName,int duration,double fee){
+        // Store the values needed by the course.
         this.courseName=courseName;
         this.duration=duration;
         this.fee=fee;
     }
     public void displayCourseDetails(){
+        // Send the selected text and values to the console.
         System.out.println("Name of the course:"+courseName);
         System.out.println("Duration of the course:"+duration);
         System.out.println("Fee:"+fee);
@@ -22,6 +28,7 @@ public class Course {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the name of course 1:");
         String name1=input.nextLine();

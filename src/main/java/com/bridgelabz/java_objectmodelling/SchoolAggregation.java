@@ -1,3 +1,6 @@
+/*
+ * Models a school and the students or classes it groups together.
+ */
 package com.bridgelabz.java_objectmodelling;
 
 import java.util.*;
@@ -7,6 +10,7 @@ class Course {
     ArrayList<Student> students = new ArrayList<>();
 
     Course(String name) {
+        // Store the values needed by the course.
         this.name = name;
     }
 
@@ -19,6 +23,7 @@ class Course {
     void displayStudents() {
         System.out.println("Course: " + name);
 
+        // Visit each student in the students.
         for (Student student : students) {
             System.out.println(student.name);
         }
@@ -30,6 +35,7 @@ class Student {
     ArrayList<Course> courses = new ArrayList<>();
 
     Student(String name) {
+        // Store the values needed by the student.
         this.name = name;
     }
 
@@ -43,6 +49,7 @@ class Student {
     void displayCourses() {
         System.out.println("Student: " + name);
 
+        // Visit each course in the courses.
         for (Course course : courses) {
             System.out.println(course.name);
         }
@@ -54,6 +61,7 @@ class School {
     ArrayList<Student> students = new ArrayList<>();
 
     School(String name) {
+        // Store the values needed by the school.
         this.name = name;
     }
 
@@ -65,6 +73,7 @@ class School {
 public class SchoolAggregation {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         School school = new School("ABC School");
 
         Student s1 = new Student("Rahul");

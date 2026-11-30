@@ -1,3 +1,7 @@
+/*
+ * Represents an account balance and the banking operations offered by the
+ * exercise.
+ */
 package com.bridgelabz.class_and_objects.Level_2;
 import java.util.Scanner;
 
@@ -6,6 +10,7 @@ public class BankAccount {
     long accountNumber;
     double balance;
     public BankAccount(String accountHolder,long accountNumber,double balance){
+        // Store the values needed by the bank account.
         this.accountHolder=accountHolder;
         this.accountNumber=accountNumber;
         this.balance=balance;
@@ -24,12 +29,14 @@ public class BankAccount {
         }
     }
     public void displayDetails(){
+        // Print the fields that describe the current object.
         System.out.println("Account holder name:"+accountHolder);
         System.out.println("Account number:"+accountNumber);
         System.out.println("Account Balance:"+balance);
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the account holder name:");
         String name=input.nextLine();

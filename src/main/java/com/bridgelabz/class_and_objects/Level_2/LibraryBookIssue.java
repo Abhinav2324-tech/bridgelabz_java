@@ -14,6 +14,7 @@ public class LibraryBookIssue {
         boolean issued;
 
         Book(int id, String title) {
+            // Store the values needed by the book.
             this.id = id;
             this.title = title;
         }
@@ -42,6 +43,7 @@ public class LibraryBookIssue {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Library library = new Library();
         library.add(new Book(1, "Java Basics"));
         boolean duplicate = library.add(new Book(1, "Another Book"));

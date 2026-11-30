@@ -10,10 +10,12 @@ public class ProductPriceOptions {
     private final int discount;
 
     ProductPriceOptions(String name, int price) {
+        // Store the values needed by the product price options.
         this(name, price, 0);
     }
 
     ProductPriceOptions(String name, int price, int discount) {
+        // Store the values needed by the product price options.
         if (price < 0 || discount < 0 || discount > price) {
             throw new IllegalArgumentException("Invalid price or discount");
         }
@@ -28,6 +30,7 @@ public class ProductPriceOptions {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var bag = new ProductPriceOptions("Bag", 500, 50);
         var pen = new ProductPriceOptions("Pen", 25);
         assert bag.salePrice() == 450 && pen.salePrice() == 25;

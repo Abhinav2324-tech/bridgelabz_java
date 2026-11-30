@@ -1,3 +1,7 @@
+/*
+ * Uses a shared order type and specialized order types to demonstrate
+ * inheritance.
+ */
 package com.bridgelabz.java_inheritance;
 /*
 This program demonstrates multilevel inheritance using an Order system.
@@ -14,6 +18,7 @@ class Order {
     protected String orderDate;
 
     public Order(int orderId, String orderDate) {
+        // Store the values needed by the order.
         this.orderId = orderId;
         this.orderDate = orderDate;
     }
@@ -23,6 +28,7 @@ class Order {
     }
 
     public void displayInfo() {
+        // Print the fields that describe the current object.
         System.out.println("Order ID: " + orderId);
         System.out.println("Order Date: " + orderDate);
     }
@@ -33,6 +39,7 @@ class ShippedOrder extends Order {
     protected String trackingNumber;
 
     public ShippedOrder(int orderId, String orderDate, String trackingNumber) {
+        // Store the values needed by the shipped order.
         super(orderId, orderDate);
         this.trackingNumber = trackingNumber;
     }
@@ -44,6 +51,7 @@ class ShippedOrder extends Order {
 
     @Override
     public void displayInfo() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayInfo();
         System.out.println("Tracking Number: " + trackingNumber);
     }
@@ -55,6 +63,7 @@ class DeliveredOrder extends ShippedOrder {
 
     public DeliveredOrder(int orderId, String orderDate,
                           String trackingNumber, String deliveryDate) {
+        // Store the values needed by the delivered order.
         super(orderId, orderDate, trackingNumber);
         this.deliveryDate = deliveryDate;
     }
@@ -66,12 +75,14 @@ class DeliveredOrder extends ShippedOrder {
 
     @Override
     public void displayInfo() {
+        // Print the shared parent details before adding the fields specific to this subtype.
         super.displayInfo();
         System.out.println("Delivery Date: " + deliveryDate);
     }
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Order ID:");

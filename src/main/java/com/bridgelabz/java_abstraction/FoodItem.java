@@ -1,3 +1,7 @@
+/*
+ * Models different food items through a shared class and price calculation
+ * contract.
+ */
 package com.bridgelabz.java_abstraction;
 import java.util.Scanner;
 
@@ -10,6 +14,7 @@ abstract class FoodItem implements Discountable{
     private int quantity;
     private double price;
     FoodItem(String itemName,int quantity,double price){
+        // Store the values needed by the food item.
         this.itemName=itemName;
         this.quantity=quantity;
         this.price=price;
@@ -34,6 +39,7 @@ abstract class FoodItem implements Discountable{
     }
     public abstract double calculateTotalPrice();
     public void getItemDetails(){
+        // Display the name, quantity, price, and discount details for this food item.
         System.out.println("Item name: "+itemName);
         System.out.println("Item quantity: "+quantity);
         System.out.println("Item price: "+price);
@@ -44,11 +50,13 @@ abstract class FoodItem implements Discountable{
 }
 class VegItem extends FoodItem{
     VegItem(String itemName,int quantity,double price){
+        // Store the values needed by the veg item.
         super(itemName, quantity, price);
     }
 
     @Override
     public double calculateTotalPrice() {
+        // Use the supplied values to calculate the total price.
         return getQuantity()*getPrice();
     }
 
@@ -65,11 +73,13 @@ class VegItem extends FoodItem{
 }
 class NonVegItem extends FoodItem{
     NonVegItem(String itemName,int quantity,double price){
+        // Store the values needed by the non veg item.
         super(itemName, quantity, price);
     }
 
     @Override
     public double calculateTotalPrice() {
+        // Use the supplied values to calculate the total price.
         double totalPrice=getQuantity()*getPrice();
         return totalPrice + (totalPrice*0.10);
     }
@@ -84,6 +94,7 @@ class NonVegItem extends FoodItem{
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         System.out.println("Enter veg item name:");
         String vegName=input.nextLine();

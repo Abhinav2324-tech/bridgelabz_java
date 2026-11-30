@@ -12,6 +12,7 @@ public class SchoolBagCopy {
     private final List<String> books;
 
     SchoolBagCopy(String owner, List<String> books) {
+        // Store the values needed by the school bag copy.
         this.owner = owner;
         this.books = new ArrayList<>(books);
     }
@@ -26,6 +27,7 @@ public class SchoolBagCopy {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var original = new SchoolBagCopy("Anu", List.of("Math", "English"));
         var copy = new SchoolBagCopy(original);
         original.add("Science");

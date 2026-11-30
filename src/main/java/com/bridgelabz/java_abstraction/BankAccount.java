@@ -1,3 +1,7 @@
+/*
+ * Represents an account balance and the banking operations offered by the
+ * exercise.
+ */
 package com.bridgelabz.java_abstraction;
 /*
 This program demonstrates a Banking System using abstraction,
@@ -22,6 +26,7 @@ abstract class BankAccount implements Loanable {
     private double balance;
 
     public BankAccount(long accountNumber, String holderName, double balance) {
+        // Store the values needed by the bank account.
         this.accountNumber = accountNumber;
         this.holderName = holderName;
         this.balance = balance;
@@ -68,6 +73,7 @@ abstract class BankAccount implements Loanable {
     public abstract double calculateInterest();
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Account Number: " + accountNumber);
         System.out.println("Holder Name: " + holderName);
         System.out.println("Balance: " + balance);
@@ -81,17 +87,20 @@ class SavingsAccount extends BankAccount {
 
     public SavingsAccount(long accountNumber, String holderName,
                           double balance, double interestRate) {
+        // Store the values needed by the savings account.
         super(accountNumber, holderName, balance);
         this.interestRate = interestRate;
     }
 
     @Override
     public double calculateInterest() {
+        // Use the supplied values to calculate the interest.
         return getBalance() * interestRate / 100;
     }
 
     @Override
     public boolean calculateLoanEligibility() {
+        // Use the supplied values to calculate the loan eligibility.
         return getBalance() >= 50000;
     }
 
@@ -111,17 +120,20 @@ class CurrentAccount extends BankAccount {
 
     public CurrentAccount(long accountNumber, String holderName,
                           double balance, double interestRate) {
+        // Store the values needed by the current account.
         super(accountNumber, holderName, balance);
         this.interestRate = interestRate;
     }
 
     @Override
     public double calculateInterest() {
+        // Use the supplied values to calculate the interest.
         return getBalance() * interestRate / 100;
     }
 
     @Override
     public boolean calculateLoanEligibility() {
+        // Use the supplied values to calculate the loan eligibility.
         return getBalance() >= 100000;
     }
 
@@ -139,6 +151,7 @@ class CurrentAccount extends BankAccount {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter Savings Account Number:");

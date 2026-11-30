@@ -1,3 +1,7 @@
+/*
+ * Represents a person and demonstrates how their information is set or
+ * extended in this exercise.
+ */
 package com.bridgelabz.java_constructors.Level_1;
 /*
 This program creates a Person class with name and age.
@@ -13,22 +17,26 @@ public class Person {
     private int age;
 
     public Person(String name, int age) {
+        // Store the values needed by the person.
         this.name = name;
         this.age = age;
     }
 
     public Person(Person person) {
+        // Store the values needed by the person.
         this.name = person.name;
         this.age = person.age;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
     }
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter person name:");

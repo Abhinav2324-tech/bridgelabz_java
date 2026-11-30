@@ -1,3 +1,6 @@
+/*
+ * Models associations between doctors and patients who exist independently.
+ */
 package com.bridgelabz.java_objectmodelling;
 import java.util.*;
 
@@ -6,12 +9,14 @@ class Patient {
     ArrayList<Doctor> doctors = new ArrayList<>();
 
     Patient(String name) {
+        // Store the values needed by the patient.
         this.name = name;
     }
 
     void displayDoctors() {
         System.out.println("Patient: " + name);
 
+        // Visit each doctor in the doctors.
         for (Doctor doctor : doctors) {
             System.out.println("Consulted: " + doctor.name);
         }
@@ -23,6 +28,7 @@ class Doctor {
     ArrayList<Patient> patients = new ArrayList<>();
 
     Doctor(String name) {
+        // Store the values needed by the doctor.
         this.name = name;
     }
 
@@ -40,6 +46,7 @@ class Doctor {
     void displayPatients() {
         System.out.println("Doctor: " + name);
 
+        // Visit each patient in the patients.
         for (Patient patient : patients) {
             System.out.println(patient.name);
         }
@@ -52,6 +59,7 @@ class Hospital {
     ArrayList<Patient> patients = new ArrayList<>();
 
     Hospital(String name) {
+        // Store the values needed by the hospital.
         this.name = name;
     }
 
@@ -67,6 +75,7 @@ class Hospital {
 public class HospitalAssociation {
     public static void main(String[] args) {
 
+        // Run the sample and display the result at the command line.
         Hospital hospital = new Hospital("City Hospital");
 
         Doctor d1 = new Doctor("Kumar");

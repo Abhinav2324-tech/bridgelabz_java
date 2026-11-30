@@ -1,3 +1,6 @@
+/*
+ * Represents a student record and the fields used by the exercise.
+ */
 package com.bridgelabz.java_keywords;
 /*
 This program creates a Student class to demonstrate static, this,
@@ -18,6 +21,7 @@ public class Student {
     private static int totalStudents = 0;
 
     public Student(String name, int rollNumber, String grade) {
+        // Store the values needed by the student.
         this.name = name;
         this.rollNumber = rollNumber;
         this.grade = grade;
@@ -29,6 +33,7 @@ public class Student {
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("University Name: " + universityName);
         System.out.println("Student Name: " + name);
         System.out.println("Roll Number: " + rollNumber);
@@ -41,6 +46,7 @@ public class Student {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter student name:");

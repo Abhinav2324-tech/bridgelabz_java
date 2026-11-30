@@ -9,6 +9,7 @@ public class AccountTransfers {
     private long balance;
 
     AccountTransfers(String holder, long balance) {
+        // Store the values needed by the account transfers.
         if (balance < 0) {
             throw new IllegalArgumentException("Invalid opening balance");
         }
@@ -17,6 +18,7 @@ public class AccountTransfers {
     }
 
     void deposit(long amount) {
+        // Require a positive deposit before adding the amount to the balance.
         if (amount <= 0) {
             throw new IllegalArgumentException("Amount must be positive");
         }
@@ -24,6 +26,7 @@ public class AccountTransfers {
     }
 
     boolean withdraw(long amount) {
+        // Check the amount and available balance before subtracting the withdrawal.
         if (amount <= 0 || amount > balance) {
             return false;
         }
@@ -41,6 +44,7 @@ public class AccountTransfers {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var first = new AccountTransfers("Anu", 1000);
         var second = new AccountTransfers("Ravi", 400);
         boolean moved = first.transferTo(second, 350);

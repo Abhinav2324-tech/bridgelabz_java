@@ -10,16 +10,19 @@ public class EmployeeDetails {
     int id;
     double salary;
             public EmployeeDetails(String name,int id,double salary){
+        // Store the values needed by the employee details.
         this.name=name;
         this.id=id;
         this.salary=salary;
             }
             public void displayDetails(){
+                // Print the fields that describe the current object.
                 System.out.println("The name of the Employee is:"+name);
                 System.out.println("The id of the Employee is:"+id);
                 System.out.println( "The salary of the Employee is:"+salary);
             }
     public static void main(String[] args) {
+// Open the console input used by this example.
 Scanner input=new Scanner(System.in);
         System.out.print("Enter employee name: ");
         String name = input.nextLine();

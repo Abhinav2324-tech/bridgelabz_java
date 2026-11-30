@@ -13,6 +13,7 @@ public class ShoppingCartDiscount {
         final int price;
 
         Product(String name, int price) {
+            // Store the values needed by the product.
             if (price < 0) {
                 throw new IllegalArgumentException("Price must be nonnegative");
             }
@@ -25,6 +26,7 @@ public class ShoppingCartDiscount {
         private final Map<Product, Integer> items = new LinkedHashMap<>();
 
         void setQuantity(Product item, int quantity) {
+            // Reject the invalid input before it reaches the calculation.
             if (quantity < 0) {
                 throw new IllegalArgumentException("Quantity must be nonnegative");
             }
@@ -36,6 +38,7 @@ public class ShoppingCartDiscount {
         }
 
         double total() {
+            // Look up the key used by this operation.
             long subtotal = 0;
             // Multiply each price by its quantity before applying the cart discount.
             for (var entry : items.entrySet()) {
@@ -46,6 +49,7 @@ public class ShoppingCartDiscount {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Product bag = new Product("Bag", 600);
         Product notebook = new Product("Notebook", 250);
         Cart cart = new Cart();

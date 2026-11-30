@@ -11,6 +11,7 @@ public class StaffBonusTypes {
         protected final int rate;
 
         Staff(String name, int rate) {
+            // Store the values needed by the staff.
             this.name = name;
             this.rate = rate;
         }
@@ -20,12 +21,14 @@ public class StaffBonusTypes {
         }
 
         void display() {
+            // Print the fields that describe the current object.
             System.out.println(name + ": " + amount());
         }
     }
 
     static class Teacher extends Staff {
         Teacher(int rate) {
+            // Store the values needed by the teacher.
             super("Teacher", rate);
         }
 
@@ -37,6 +40,7 @@ public class StaffBonusTypes {
 
     static class OfficeAssistant extends Staff {
         OfficeAssistant(int rate) {
+            // Store the values needed by the office assistant.
             super("OfficeAssistant", rate);
         }
 
@@ -47,6 +51,7 @@ public class StaffBonusTypes {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Staff[] examples = {new Teacher(1000), new OfficeAssistant(1000)};
         // The overridden method is selected using each object's subclass.
         for (Staff example : examples) {

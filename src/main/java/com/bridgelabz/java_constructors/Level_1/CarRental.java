@@ -1,3 +1,6 @@
+/*
+ * Creates a car rental object and calculates the cost of renting it.
+ */
 package com.bridgelabz.java_constructors.Level_1;
 /*
 This program creates a CarRental class with customer name,
@@ -17,6 +20,7 @@ public class CarRental {
     public CarRental(String customerName, String carModel,
                      int rentalDays, double costPerDay) {
 
+        // Store the values needed by the car rental.
         this.customerName = customerName;
         this.carModel = carModel;
         this.rentalDays = rentalDays;
@@ -24,10 +28,12 @@ public class CarRental {
     }
 
     public double calculateTotalCost() {
+        // Use the supplied values to calculate the total cost.
         return rentalDays * costPerDay;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Customer Name: " + customerName);
         System.out.println("Car Model: " + carModel);
         System.out.println("Rental Days: " + rentalDays);
@@ -37,6 +43,7 @@ public class CarRental {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter customer name:");

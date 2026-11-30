@@ -9,6 +9,7 @@ public class BusFleetRegistration {
     private final int registration;
 
     BusFleetRegistration(int registration) {
+        // Store the values needed by the bus fleet registration.
         this.registration = registration;
     }
 
@@ -22,6 +23,7 @@ public class BusFleetRegistration {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         var first = new BusFleetRegistration(101);
         var second = new BusFleetRegistration(102);
         System.out.println(first.details());

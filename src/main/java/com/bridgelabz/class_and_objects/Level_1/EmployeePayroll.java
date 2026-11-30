@@ -13,6 +13,7 @@ public class EmployeePayroll {
         final int taxPercent;
 
         Employee(String name, int basicPay, int allowancePercent, int taxPercent) {
+            // Store the values needed by the employee.
             if (basicPay < 0 || allowancePercent < 0 || taxPercent < 0 || taxPercent > 100) {
                 throw new IllegalArgumentException("Invalid salary details");
             }
@@ -34,9 +35,11 @@ public class EmployeePayroll {
     }
 
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         Employee[] staff = {new Employee("Anu", 28000, 10, 5),
                 new Employee("Ravi", 31000, 15, 5), new Employee("Mira", 30000, 10, 8)};
         Employee highest = staff[0];
+        // Visit each employee in the staff.
         for (Employee employee : staff) {
             System.out.printf("%s: gross %.2f, net %.2f%n", employee.name, employee.gross(), employee.net());
             if (employee.net() > highest.net()) {

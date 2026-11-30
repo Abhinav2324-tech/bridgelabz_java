@@ -1,3 +1,7 @@
+/*
+ * Tracks a product's cart quantity and uses its price to calculate the item
+ * total.
+ */
 package com.bridgelabz.class_and_objects.Level_2;
 /*
 This program creates a CartItem class with item name, price,
@@ -14,6 +18,7 @@ public class CartItem {
     private int quantity;
 
     public CartItem(String itemName, double price, int quantity) {
+        // Store the values needed by the cart item.
         this.itemName = itemName;
         this.price = price;
         this.quantity = quantity;
@@ -32,6 +37,7 @@ public class CartItem {
     }
 
     public void displayTotalCost() {
+        // Calculate the total cost from the values prepared above.
         double totalCost = price * quantity;
 
         System.out.println("Item Name: " + itemName);
@@ -42,6 +48,7 @@ public class CartItem {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter item name:");

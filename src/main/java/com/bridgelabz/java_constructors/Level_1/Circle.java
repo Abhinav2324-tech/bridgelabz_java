@@ -1,3 +1,6 @@
+/*
+ * Represents a circle with a radius and calculates its measurements.
+ */
 package com.bridgelabz.java_constructors.Level_1;
 /*
 This program creates a Circle class with radius as an attribute.
@@ -12,20 +15,24 @@ public class Circle {
     private double radius;
 
     public Circle() {
+        // Store the values needed by the circle.
         this(1.0);
     }
 
     public Circle(double radius) {
+        // Store the values needed by the circle.
         this.radius = radius;
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("Radius: " + radius);
         System.out.println("Area: " + Math.PI * radius * radius);
     }
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         Circle circle1 = new Circle();

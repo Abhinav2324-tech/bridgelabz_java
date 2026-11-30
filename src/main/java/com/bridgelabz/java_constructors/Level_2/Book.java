@@ -1,3 +1,7 @@
+/*
+ * Represents a book and displays or compares its details as required by the
+ * exercise.
+ */
 package com.bridgelabz.java_constructors.Level_2;
 /*
 This program demonstrates access modifiers using a Book class.
@@ -15,6 +19,7 @@ public class Book {
     private String author;
 
     public Book(String ISBN, String title, String author) {
+        // Store the values needed by the book.
         this.ISBN = ISBN;
         this.title = title;
         this.author = author;
@@ -32,10 +37,12 @@ public class Book {
 class EBook extends Book {
 
     public EBook(String ISBN, String title, String author) {
+        // Store the values needed by the e book.
         super(ISBN, title, author);
     }
 
     public void displayDetails() {
+        // Print the fields that describe the current object.
         System.out.println("ISBN: " + ISBN);
         System.out.println("Title: " + title);
         System.out.println("Author: " + getAuthor());
@@ -43,6 +50,7 @@ class EBook extends Book {
 
     public static void main(String[] args) {
 
+        // Open the console input used by this example.
         Scanner input = new Scanner(System.in);
 
         System.out.println("Enter ISBN:");
