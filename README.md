@@ -91,3 +91,30 @@
 | 26-11-2026 | Practiced using dictionaries and sets in Python. | None |
 | 27-11-2026 | Practiced creating Python classes and objects. | None |
 | 28-11-2026 | Practiced inheritance and polymorphism in Python. | None |
+| 30-11-2026 | Studied Python database connectors and how cursor-based queries read and update records. | None |
+| 01-12-2026 | Reviewed SQLAlchemy and how an ORM maps Python objects to database tables. | None |
+| 02-12-2026 | Practiced calling APIs with Python requests and reading JSON responses. | None |
+| 03-12-2026 | Revisited HTTP methods, headers, status codes, and basic API error handling. | None |
+| 04-12-2026 | Studied generative AI, language models, and the basics of transformer-based text generation. | None |
+| 05-12-2026 | Practiced clear instructions, zero-shot, one-shot, and few-shot prompting. | None |
+| 07-12-2026 | Reviewed hallucinations and why AI answers need reliable source information. | None |
+| 08-12-2026 | Compared common GenAI use cases such as summarizing, inferring, and rewriting text. | None |
+| 09-12-2026 | Studied LangChain models, prompt templates, and output parsers. | None |
+| 10-12-2026 | Practiced connecting LangChain components into a simple chain with LCEL. | None |
+| 11-12-2026 | Reviewed conversation context and how prompts carry earlier messages into a reply. | None |
+| 12-12-2026 | Studied embeddings and vector stores for finding related text. | None |
+| 14-12-2026 | Learned how vector databases compare a question with stored document chunks. | None |
+| 15-12-2026 | Reviewed the RAG flow: load documents, split text, index chunks, and retrieve evidence. | None |
+| 16-12-2026 | Studied chunk size, overlap, and how these choices affect retrieval quality. | None |
+| 17-12-2026 | Practiced building answers from retrieved context instead of relying on model memory alone. | None |
+| 18-12-2026 | Studied how AI agents use tools and follow a workflow beyond a single prompt. | None |
+| 19-12-2026 | Reviewed Google ADK agents and how they pass results between steps. | None |
+| 21-12-2026 | Compared CrewAI multi-agent roles with a sequential Google ADK workflow. | None |
+| 22-12-2026 | Reviewed structured agent outputs and Pydantic validation for support-assistant responses. | None |
+| 23-12-2026 | Broke the DocuMind project into backend, document processing, retrieval, and frontend tasks. | None |
+| 24-12-2026 | Set up the DocuMind Spring Boot and MySQL foundation and reviewed its API structure. | None |
+| 26-12-2026 | Reviewed the document and chat workflow and prepared the next integration tasks. | None |
+| 28-12-2026 | Studied cloud deployment and AWS EC2 while integrating DocuMind's Python RAG service. | None |
+| 29-12-2026 | Reviewed Docker images and Compose; deployed the BookStore frontend and backend, and DocuMind frontend, on Render. | None |
+| 30-12-2026 | Reviewed CI/CD, deployed DocuMind's backend on EC2, and worked on the CrewAI and Google ADK support assistant. | None |
+| 31-12-2026 | Checked deployed application links and API behavior, then updated DocuMind deployment documentation. | None |
